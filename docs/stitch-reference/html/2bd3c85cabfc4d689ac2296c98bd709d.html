@@ -1,0 +1,197 @@
+<!DOCTYPE html><html dir="rtl" lang="ar"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>اعرف مقاسك - الخطوة 1 من 3</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "primary-fixed-dim": "#c6c6c6",
+                      "surface-variant": "#e2e2e2",
+                      "surface-container": "#eeeeee",
+                      "primary": "#000000",
+                      "secondary-container": "#ffa26a",
+                      "error": "#ba1a1a",
+                      "outline": "#7e7576",
+                      "surface-container-low": "#f3f3f3",
+                      "tertiary-fixed-dim": "#c6c6c6",
+                      "on-tertiary-container": "#848484",
+                      "on-primary-container": "#848484",
+                      "secondary-fixed-dim": "#ffb68c",
+                      "on-tertiary-fixed-variant": "#474747",
+                      "error-container": "#ffdad6",
+                      "on-secondary-fixed-variant": "#753401",
+                      "on-primary": "#ffffff",
+                      "surface-dim": "#dadada",
+                      "on-secondary-fixed": "#321200",
+                      "surface-container-high": "#e8e8e8",
+                      "surface-tint": "#5e5e5e",
+                      "on-surface-variant": "#4c4546",
+                      "inverse-surface": "#303030",
+                      "inverse-on-surface": "#f1f1f1",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-container-highest": "#e2e2e2",
+                      "on-error": "#ffffff",
+                      "tertiary-fixed": "#e2e2e2",
+                      "on-background": "#1b1b1b",
+                      "inverse-primary": "#c6c6c6",
+                      "primary-fixed": "#e2e2e2",
+                      "tertiary-container": "#1b1b1b",
+                      "secondary-fixed": "#ffdbc9",
+                      "tertiary": "#000000",
+                      "secondary": "#934b19",
+                      "primary-container": "#1b1b1b",
+                      "background": "#f9f9f9",
+                      "outline-variant": "#cfc4c5",
+                      "on-tertiary-fixed": "#1b1b1b",
+                      "on-surface": "#1b1b1b",
+                      "on-primary-fixed-variant": "#474747",
+                      "on-error-container": "#93000a",
+                      "on-secondary-container": "#783603",
+                      "on-tertiary": "#ffffff",
+                      "on-primary-fixed": "#1b1b1b",
+                      "surface-bright": "#f9f9f9",
+                      "on-secondary": "#ffffff",
+                      "surface": "#f9f9f9"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "xl": "64px",
+                      "gutter-desktop": "24px",
+                      "lg": "48px",
+                      "md": "24px",
+                      "margin-desktop": "auto",
+                      "sm": "12px",
+                      "xs": "4px",
+                      "margin-mobile": "16px",
+                      "base": "8px",
+                      "gutter-mobile": "16px",
+                      "container-max": "1280px"
+              },
+              "fontFamily": {
+                      "title-lg": ["Alexandria"],
+                      "label-sm": ["Alexandria"],
+                      "headline-lg-mobile": ["Alexandria"],
+                      "headline-md": ["Alexandria"],
+                      "display-lg": ["Alexandria"],
+                      "body-md": ["Alexandria"],
+                      "body-lg": ["Alexandria"],
+                      "label-md": ["Alexandria"],
+                      "headline-lg": ["Alexandria"]
+              },
+              "fontSize": {
+                      "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "500"}],
+                      "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                      "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                      "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                      "display-lg": ["40px", {"lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "label-md": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                      "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}]
+              }
+            }
+          }
+        }
+    </script>
+<style>
+        body { font-family: 'Alexandria', sans-serif; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface flex flex-col min-h-screen antialiased md:hidden">
+<!-- Top Navigation (Contextual: Size Finder) -->
+<header class="bg-surface border-b border-outline-variant flex justify-between items-center w-full px-margin-mobile h-xl sticky top-0 z-50">
+<button class="text-on-surface-variant hover:text-primary transition-colors flex items-center justify-center w-12 h-12">
+<span class="material-symbols-outlined" data-icon="close">close</span>
+</button>
+<h1 class="font-title-lg text-title-lg text-primary text-center absolute left-1/2 -translate-x-1/2 w-3/4 truncate">مساعد Eldawody</h1>
+<div class="w-12 h-12"></div> <!-- Spacer for alignment -->
+</header>
+<!-- Main Content Area -->
+<main class="flex-grow flex flex-col px-margin-mobile py-md pb-xl">
+<!-- Progress Header -->
+<div class="mb-lg">
+<div class="flex justify-between items-center mb-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant">الخطوة 1 من 3</span>
+<span class="font-label-sm text-label-sm text-primary">33%</span>
+</div>
+<!-- Progress Bar -->
+<div class="w-full bg-surface-container-high h-2 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full w-1/3 transition-all duration-300"></div>
+</div>
+</div>
+<!-- Section Title & Explanation -->
+<section class="mb-lg text-center">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-primary mb-sm">اعرف مقاسك</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">هنساعدك تحدد المقاس الأقرب ليك في خطوات بسيطة.</p>
+</section>
+<!-- Question -->
+<section class="mb-lg">
+<h3 class="font-title-lg text-title-lg text-primary mb-md text-center">بتدور على أي نوع حذاء؟</h3>
+<!-- Choices Grid -->
+<div class="grid grid-cols-2 gap-sm">
+<!-- Choice 1: Classic -->
+<label class="cursor-pointer relative group">
+<input class="peer sr-only" name="shoe_type" type="radio" value="classic">
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-md flex flex-col items-center justify-center h-32 peer-checked:border-primary peer-checked:bg-surface-container-low transition-all duration-200">
+<img src="https://lh3.googleusercontent.com/aida/AP1WRLtQLx9qW5H4xbybPUlXjScNzEuth9AuboXA1RUhUlABr6jQ3ptGusICFgmh5VnBTGTEhu5GJa7k3PpH6XKFTqDLi-6PZXkWik9KdpjT0y1kP7_DLYyjk03FkVm00fpGxtmns_C9r5xWv2dDIAygx6snq6h_y2JXnwXEp1Bb0VkiUSVn2zRVcRUaHZirww7N1FLqbSSn7kGNQnZ7UTqnf2-XIlSzRZwrr7Yak92Ipx6yqvl-SCy9rPyPeg9i" alt="كلاسيك" class="w-12 h-12 mb-sm object-contain">
+<span class="font-label-md text-label-md text-on-surface group-hover:text-primary peer-checked:text-primary transition-colors">كلاسيك</span>
+</div>
+</label>
+<!-- Choice 2: Loafer -->
+<label class="cursor-pointer relative group">
+<input class="peer sr-only" name="shoe_type" type="radio" value="loafer">
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-md flex flex-col items-center justify-center h-32 peer-checked:border-primary peer-checked:bg-surface-container-low transition-all duration-200">
+<img src="https://lh3.googleusercontent.com/aida/AP1WRLvLcohTspQQ2sk3LlFcw-iZb6DGannQLc2p53WuXLVwnAsG35eYCvvPN1m9V4KZbwFJYtTJh6P9-XTRFzpxKWiSdKaMOITg1y2AvUa3qQgQvq82KUBrsabE8ZlNNhAMC-3qC1UhEE_jHvnbNDW6lDaLtCgAjcRj1pm5ibiyQpvIESqUVMUSaAxDdjTcQq4I3lAmUZvOFmOgpAalKKKfROqtJ1d5HfcK6Bu2-FST5JZXtwL34fGdUMw7368" alt="لوفر" class="w-12 h-12 mb-sm object-contain">
+<span class="font-label-md text-label-md text-on-surface group-hover:text-primary peer-checked:text-primary transition-colors">لوفر</span>
+</div>
+</label>
+<!-- Choice 3: Casual -->
+<label class="cursor-pointer relative group">
+<input class="peer sr-only" name="shoe_type" type="radio" value="casual">
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-md flex flex-col items-center justify-center h-32 peer-checked:border-primary peer-checked:bg-surface-container-low transition-all duration-200">
+<img src="https://lh3.googleusercontent.com/aida/AP1WRLsaZbxUHAL9nvSFDVqtLW4p5Y9olFirYTADw_7FD94ezDrlleBJz2sAz-Lx-6UAh0TGOCm6lMdNsGylo2_zaYHFVfzYaq0K2MSI-kOylBTHXGMm3TPDYN7QqujvRke2_UPw--AhUuxUxGpg4QYpn1HPypTaK_3b6D5hMMXl7pHCPNOIKDFR0aKPvfVhhFrwjayt7QwfAbk52Ir5LqBLjAEs38Zs5uojbPU8bIHSmz6SmCw7ZMYEB_wO8tgr" alt="كاجوال" class="w-12 h-12 mb-sm object-contain">
+<span class="font-label-md text-label-md text-on-surface group-hover:text-primary peer-checked:text-primary transition-colors">كاجوال</span>
+</div>
+</label>
+<!-- Choice 4: Sporty -->
+<label class="cursor-pointer relative group">
+<input class="peer sr-only" name="shoe_type" type="radio" value="sport">
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-md flex flex-col items-center justify-center h-32 peer-checked:border-primary peer-checked:bg-surface-container-low transition-all duration-200">
+<img src="https://lh3.googleusercontent.com/aida/AP1WRLvFFuf6FC3DWVlZMayvqOePPjCbrxANZx-b6bi_NAbbzABmypHg0nBPXw2I6_3AC3hbRYCRG4Dduu3AR3ZlY38qLX85WZHu2jdmBmlTktlIh47uvsTq9bNnrdmd1UYixH6Pq2Kuy5IhUsk80VoP6upvmRqoKvR51gDm5P7Ul8DSrBi5iZO4_5MJ2vNhGZ4DmfYleZAAPre1RmAm2NK5E6kpvAX0jjP_cwEwNUKqxCbD24W07vD9An_UI-M" alt="رياضي" class="w-12 h-12 mb-sm object-contain">
+<span class="font-label-md text-label-md text-on-surface group-hover:text-primary peer-checked:text-primary transition-colors">رياضي</span>
+</div>
+</label>
+</div>
+</section>
+</main>
+<!-- Bottom Actions (Fixed) -->
+<footer class="fixed bottom-0 left-0 w-full bg-surface border-t border-outline-variant px-margin-mobile py-md z-50">
+<button class="w-full bg-primary text-on-primary font-label-md text-label-md py-4 rounded-full mb-sm flex justify-center items-center gap-2 hover:bg-inverse-surface transition-colors">
+            التالي
+            <span class="material-symbols-outlined text-sm" data-icon="arrow_forward" dir="ltr">arrow_forward</span>
+</button>
+<button class="w-full bg-transparent text-on-surface-variant font-label-md text-label-md py-4 rounded-full border border-outline-variant hover:bg-surface-container-low transition-colors">
+            تخطّي واستخدم جدول المقاسات
+        </button>
+</footer>
+<!-- Spacer to ensure content isn't hidden behind fixed footer -->
+<div class="h-32"></div>
+
+
+
+
+
+
+</body></html>

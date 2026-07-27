@@ -1,0 +1,262 @@
+<!DOCTYPE html><html dir="rtl" lang="ar"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>سلة التسوق - Eldawody</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed-dim": "#c6c6c6",
+                    "surface-variant": "#e2e2e2",
+                    "surface-container": "#eeeeee",
+                    "primary": "#000000",
+                    "secondary-container": "#ffa26a",
+                    "error": "#ba1a1a",
+                    "outline": "#7e7576",
+                    "surface-container-low": "#f3f3f3",
+                    "tertiary-fixed-dim": "#c6c6c6",
+                    "on-tertiary-container": "#848484",
+                    "on-primary-container": "#848484",
+                    "secondary-fixed-dim": "#ffb68c",
+                    "on-tertiary-fixed-variant": "#474747",
+                    "error-container": "#ffdad6",
+                    "on-secondary-fixed-variant": "#753401",
+                    "on-primary": "#ffffff",
+                    "surface-dim": "#dadada",
+                    "on-secondary-fixed": "#321200",
+                    "surface-container-high": "#e8e8e8",
+                    "surface-tint": "#5e5e5e",
+                    "on-surface-variant": "#4c4546",
+                    "inverse-surface": "#303030",
+                    "inverse-on-surface": "#f1f1f1",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-highest": "#e2e2e2",
+                    "on-error": "#ffffff",
+                    "tertiary-fixed": "#e2e2e2",
+                    "on-background": "#1b1b1b",
+                    "inverse-primary": "#c6c6c6",
+                    "primary-fixed": "#e2e2e2",
+                    "tertiary-container": "#1b1b1b",
+                    "secondary-fixed": "#ffdbc9",
+                    "tertiary": "#000000",
+                    "secondary": "#934b19",
+                    "primary-container": "#1b1b1b",
+                    "background": "#f9f9f9",
+                    "outline-variant": "#cfc4c5",
+                    "on-tertiary-fixed": "#1b1b1b",
+                    "on-surface": "#1b1b1b",
+                    "on-primary-fixed-variant": "#474747",
+                    "on-error-container": "#93000a",
+                    "on-secondary-container": "#783603",
+                    "on-tertiary": "#ffffff",
+                    "on-primary-fixed": "#1b1b1b",
+                    "surface-bright": "#f9f9f9",
+                    "on-secondary": "#ffffff",
+                    "surface": "#f9f9f9"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "xl": "64px",
+                    "gutter-desktop": "24px",
+                    "lg": "48px",
+                    "md": "24px",
+                    "margin-desktop": "auto",
+                    "sm": "12px",
+                    "xs": "4px",
+                    "margin-mobile": "16px",
+                    "base": "8px",
+                    "gutter-mobile": "16px",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "title-lg": ["Alexandria"],
+                    "label-sm": ["Alexandria"],
+                    "headline-lg-mobile": ["Alexandria"],
+                    "headline-md": ["Alexandria"],
+                    "display-lg": ["Alexandria"],
+                    "body-md": ["Alexandria"],
+                    "body-lg": ["Alexandria"],
+                    "label-md": ["Alexandria"],
+                    "headline-lg": ["Alexandria"]
+            },
+            "fontSize": {
+                    "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "500"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                    "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "display-lg": ["40px", {"lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Alexandria', sans-serif; }
+    </style>
+</head>
+<body class="bg-background text-on-surface pb-32 md:pb-0">
+<!-- Mobile Header -->
+<header class="sticky top-0 z-40 bg-surface border-b border-outline-variant px-margin-mobile h-[56px] flex items-center justify-between md:hidden">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-surface-container-high active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-on-surface">arrow_forward</span>
+</button>
+<h1 class="font-title-lg text-title-lg">سلة التسوق</h1>
+<div class="w-10"></div> <!-- Spacer for centering -->
+</header>
+<main class="px-margin-mobile py-md flex flex-col gap-lg max-w-container-max mx-auto">
+<!-- Free Shipping Progress -->
+<section class="bg-surface-container-low p-md rounded-xl border border-outline-variant flex flex-col gap-sm">
+<div class="flex justify-between items-center">
+<span class="font-label-md text-label-md text-on-surface-variant">متبقي 450 ج.م لشحن مجاني</span>
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">local_shipping</span>
+</div>
+<div class="w-full h-2 bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 75%;"></div>
+</div>
+</section>
+<!-- Cart Items -->
+<section class="flex flex-col gap-md">
+<!-- Item 1 -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant p-sm flex gap-md relative">
+<button class="absolute top-sm left-sm w-8 h-8 flex items-center justify-center text-on-surface-variant hover:text-error transition-colors">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+<div class="w-[100px] h-[100px] rounded-lg overflow-hidden bg-surface-container flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="A highly detailed close-up of a premium men's classic leather oxford shoe in deep burgundy. The shoe is presented on a minimalist, off-white pedestal, bathed in soft, diffused studio lighting that highlights the rich texture and immaculate stitching of the leather. The overall mood is sophisticated, luxurious, and classically masculine, emphasizing high-quality craftsmanship in a modern retail setting." src="https://lh3.googleusercontent.com/aida/AP1WRLsbc4lYnFH1JwMgGZltsthqJHXJaEJJO-Tcg5sDXtiiZLH9PCqD3MnC8BWWwECUEcBaHUTh4frVajFydw3MpX__ygeJjssuwdrvCoRJUofp7U3jX2J9ohj8RIrlgjN3pDH21mxHLg9icNDKRCsye773nQ4roeSuJxmeAYk3d8FBH2RaV2wcq7itMUg0j1pvmILDP6u2W27IVMVh2EPCSVbO77xnzvhzfYIsGCZcr2UHB9YMQcoiQmtErmxC">
+</div>
+<div class="flex flex-col justify-between flex-grow py-xs">
+<div>
+<h3 class="font-label-md text-label-md text-on-surface line-clamp-1">حذاء كلاسيك أكسفورد</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-xs">اللون: بورجوندي | المقاس: 42</p>
+</div>
+<div class="flex justify-between items-end mt-sm">
+<span class="font-label-md text-label-md font-bold text-secondary">1,450 ج.م</span>
+<div class="flex items-center bg-surface-container-high rounded-full px-sm py-xs gap-sm border border-outline-variant">
+<button class="material-symbols-outlined text-[16px] text-on-surface-variant">remove</button>
+<span class="font-label-sm text-label-sm w-4 text-center">1</span>
+<button class="material-symbols-outlined text-[16px] text-on-surface-variant">add</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant p-sm flex gap-md relative">
+<button class="absolute top-sm left-sm w-8 h-8 flex items-center justify-center text-on-surface-variant hover:text-error transition-colors">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+<div class="w-[100px] h-[100px] rounded-lg overflow-hidden bg-surface-container flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="A detailed product shot of a modern men's leather loafer in rich tan brown. The shoe is angled slightly to show the slip-on design and subtle stitching details. It sits on a pristine light gray surface with a soft, almost imperceptible shadow, under clear, bright studio lighting. The aesthetic is clean, premium, and focused entirely on the high-quality material and construction." src="https://lh3.googleusercontent.com/aida/AP1WRLtCGLGtvd6GvFUlIln24KF0KSH0Ku0WzwmwivaBpXUBNtQKqAsWedhCj9z5IQzl_dgAvy0rTVuLY10N8PRU2vtHqcs6rFQc0SG1Mnqo7SRB9J07_jWPT6f-KmoQg2EILiQ8Fd8eswoKRS69pCDGZN2tvdgUaYhleDSOGasotgeUAVXKUL4uWR3pU0f5vXefSmCMdsdV1YUYU20K_tNTaiJT1fESjM2yVx6KV0CZVKnlaeQO_bde_U6sfFUs">
+</div>
+<div class="flex flex-col justify-between flex-grow py-xs">
+<div>
+<h3 class="font-label-md text-label-md text-on-surface line-clamp-1">حذاء لوفر جلد طبيعي</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-xs">اللون: هافان | المقاس: 43</p>
+</div>
+<div class="flex justify-between items-end mt-sm">
+<span class="font-label-md text-label-md font-bold text-secondary">1,200 ج.م</span>
+<div class="flex items-center bg-surface-container-high rounded-full px-sm py-xs gap-sm border border-outline-variant">
+<button class="material-symbols-outlined text-[16px] text-on-surface-variant">remove</button>
+<span class="font-label-sm text-label-sm w-4 text-center">1</span>
+<button class="material-symbols-outlined text-[16px] text-on-surface-variant">add</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Order Summary -->
+<section class="bg-surface-container-lowest rounded-xl border border-outline-variant p-md flex flex-col gap-sm">
+<h2 class="font-title-lg text-title-lg mb-xs">ملخص الطلب</h2>
+<div class="flex justify-between items-center py-xs">
+<span class="font-body-md text-body-md text-on-surface-variant">المجموع الفرعي</span>
+<span class="font-body-md text-body-md text-on-surface">2,650 ج.م</span>
+</div>
+<div class="flex justify-between items-center py-xs">
+<span class="font-body-md text-body-md text-on-surface-variant">الشحن</span>
+<span class="font-body-md text-body-md text-on-surface">50 ج.م</span>
+</div>
+<div class="flex justify-between items-center py-xs text-secondary">
+<span class="font-body-md text-body-md">خصم (NEW10)</span>
+<span class="font-body-md text-body-md">- 265 ج.م</span>
+</div>
+<div class="h-px w-full bg-outline-variant my-sm"></div>
+<div class="flex justify-between items-center">
+<span class="font-title-lg text-title-lg">الإجمالي</span>
+<span class="font-headline-md text-headline-md font-bold text-primary">2,435 ج.م</span>
+</div>
+</section>
+<!-- Promo Code -->
+<section class="flex gap-sm">
+<input class="flex-grow bg-surface-container-low border border-outline-variant rounded-lg px-md font-body-md text-body-md focus:border-primary focus:ring-0" placeholder="كود الخصم" type="text">
+<button class="bg-surface-container-high text-on-surface px-md py-sm rounded-lg font-label-md text-label-md border border-outline-variant active:bg-surface-variant transition-colors">تطبيق</button>
+</section>
+<!-- Suggested Products -->
+<section class="flex flex-col gap-md pt-lg">
+<h2 class="font-title-lg text-title-lg">قد يعجبك أيضاً</h2>
+<div class="flex gap-md overflow-x-auto pb-sm snap-x">
+<div class="min-w-[140px] bg-surface-container-lowest rounded-xl border border-outline-variant overflow-hidden snap-start"><div class="h-[120px] bg-surface-container relative"><img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLuUaWw54JSMSGekIAXP8whGTmnytK-gZTTJc9hC-Xq1loGX7watMcv4gTPaOeH41eNzjrFO1W_ekD8u5FDNeiaE7rs2xl3gfirxQ_ZTPWM5jv_Bud57hpeNk1Lglfy6yz-EoxSsQmVu6UpXbTwLAEwffabGyX6p_-XR5avGTyO_ljHuPaO-w7LDeaFZrv5DfQjqSDrVq1cRLfphw6blwZzRGC-HmXKAu6BfnQCUEMMD4fPZZvOjEW01Ptbs" alt="سنيكرز رجالي رمادي"><button class="absolute top-xs left-xs w-8 h-8 flex items-center justify-center bg-surface-container-lowest/80 backdrop-blur rounded-full text-on-surface"><span class="material-symbols-outlined text-[18px]">add_shopping_cart</span></button></div><div class="p-sm flex flex-col gap-xs"><h4 class="font-label-sm text-label-sm text-on-surface line-clamp-2">سنيكرز رجالي رمادي</h4><span class="font-label-md text-label-md text-secondary mt-auto">1,250 ج.م</span></div></div>
+<div class="min-w-[140px] bg-surface-container-lowest rounded-xl border border-outline-variant overflow-hidden snap-start"><div class="h-[120px] bg-surface-container relative"><img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLufw19Mfl-Je1ohJJlFi39nzNCiAuhcV85mswS-iglKXmk8txX4TgYSqA8y6CLgGaayfFzC3vZtRwJIBgRQlMmvmT8Bup3VxBN_xcgS70gClNBFArs0VGIADXJR4SffSbfMc26GniNgY2y-DfTNNjRFQj9GPZh2Y_pZQI873ICE4Bywv6xSDOdnlQBq_-O6xA4pH8RhYfvMopmzFNZqYUMpKR94wx857GUdtd9aNfHjkeyEPlXgwIG06HQ" alt="سليب أون رجالي صيفي كحلي"><button class="absolute top-xs left-xs w-8 h-8 flex items-center justify-center bg-surface-container-lowest/80 backdrop-blur rounded-full text-on-surface"><span class="material-symbols-outlined text-[18px]">add_shopping_cart</span></button></div><div class="p-sm flex flex-col gap-xs"><h4 class="font-label-sm text-label-sm text-on-surface line-clamp-2">سليب أون رجالي صيفي كحلي</h4><span class="font-label-md text-label-md text-secondary mt-auto">850 ج.م</span></div></div>
+<div class="min-w-[140px] bg-surface-container-lowest rounded-xl border border-outline-variant overflow-hidden snap-start">
+<div class="h-[120px] bg-surface-container relative">
+<img class="w-full h-full object-cover" data-alt="Close up of a dark blue, premium men's casual leather shoe with subtle stitching. The shoe is lit with a soft spotlight against a neutral, light background, creating a calm, high-quality aesthetic. The focus is on the unique color and supple material." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDukNBvqrUjtl_v_bLk9JHgKxIlAtf6_h-66kAsIW5uMmtTTzccqRxfNw2NdedPGH_rDbdhXUGbHhJyeNsWoBkFqTdDo03ajMbBH4Mty2bTsvoB1_D__3ajg9_c0UU_2xD25PzOEpOqfT_sLgs8i9HG8sr3FD2qCvLGabm7ZJN9Yha8R9oGBK4SmcvUKzUCym-L4phHcKn4aQpnJmKpcLB_EeIaSBqt1vEjAcPgbKFgFR5M2c76fotSGw">
+<button class="absolute top-xs left-xs w-8 h-8 flex items-center justify-center bg-surface-container-lowest/80 backdrop-blur rounded-full text-on-surface">
+<span class="material-symbols-outlined text-[18px]">add_shopping_cart</span>
+</button>
+</div>
+<div class="p-sm flex flex-col gap-xs">
+<h4 class="font-label-sm text-label-sm text-on-surface line-clamp-2">حذاء كاجوال كحلي</h4>
+<span class="font-label-md text-label-md text-secondary mt-auto">950 ج.م</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Sticky CTA Mobile -->
+<div class="fixed bottom-[64px] left-0 w-full bg-surface/90 backdrop-blur border-t border-outline-variant p-margin-mobile md:hidden z-40">
+<button class="w-full bg-primary text-on-primary font-label-md text-label-md h-[48px] rounded-lg flex items-center justify-center gap-sm active:scale-95 transition-transform">
+<span class="">إتمام الطلب</span>
+<span class="material-symbols-outlined text-[20px]">arrow_back</span>
+</button>
+</div>
+<!-- BottomNavBar (Shared Component) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-lg bg-surface border-t border-outline-variant shadow-sm md:hidden">
+<!-- Inactive: Shop -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant active:bg-surface-container-high scale-110 transition-all duration-200 p-sm rounded-lg" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-sm text-label-sm mt-xs">Shop</span>
+</a>
+<!-- Inactive: Branches -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant active:bg-surface-container-high scale-110 transition-all duration-200 p-sm rounded-lg" href="#">
+<span class="material-symbols-outlined">location_on</span>
+<span class="font-label-sm text-label-sm mt-xs">Branches</span>
+</a>
+<!-- Inactive: Search -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant active:bg-surface-container-high scale-110 transition-all duration-200 p-sm rounded-lg" href="#">
+<span class="material-symbols-outlined">search</span>
+<span class="font-label-sm text-label-sm mt-xs">Search</span>
+</a>
+<!-- Active: Account (Cart is loosely related to account/user session in this context if no direct match, but it's transactional. However, instructions say "If designing a user settings page, Profile is active." Cart is often tied to Shop or Account. We'll leave all inactive or pick the closest intent. Let's make Shop active as they are 'shopping') -->
+<a class="flex flex-col items-center justify-center text-primary dark:text-primary-fixed font-bold active:bg-surface-container-high scale-110 transition-all duration-200 p-sm rounded-lg" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">shopping_cart</span>
+<span class="font-label-sm text-label-sm mt-xs">Cart</span>
+</a>
+</nav>
+
+
+
+
+</body></html>

@@ -1,0 +1,249 @@
+<!DOCTYPE html><html dir="rtl" lang="ar"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Eldawody - Chat Support</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-high": "#e8e8e8",
+                        "primary-fixed-dim": "#c6c6c6",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed-dim": "#c6c6c6",
+                        "inverse-primary": "#c6c6c6",
+                        "secondary": "#934b19",
+                        "primary-fixed": "#e2e2e2",
+                        "surface-container-highest": "#e2e2e2",
+                        "primary-container": "#1b1b1b",
+                        "surface-dim": "#dadada",
+                        "error-container": "#ffdad6",
+                        "background": "#f9f9f9",
+                        "surface-container-low": "#f3f3f3",
+                        "on-surface-variant": "#4c4546",
+                        "surface-variant": "#e2e2e2",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed-variant": "#753401",
+                        "tertiary": "#000000",
+                        "on-tertiary-container": "#848484",
+                        "on-surface": "#1b1b1b",
+                        "surface-container": "#eeeeee",
+                        "on-primary-fixed": "#1b1b1b",
+                        "tertiary-container": "#1b1b1b",
+                        "on-error": "#ffffff",
+                        "on-secondary-container": "#783603",
+                        "on-error-container": "#93000a",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-container": "#ffa26a",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "inverse-on-surface": "#f1f1f1",
+                        "on-primary-fixed-variant": "#474747",
+                        "on-secondary": "#ffffff",
+                        "outline": "#7e7576",
+                        "on-primary-container": "#848484",
+                        "surface-tint": "#5e5e5e",
+                        "surface": "#f9f9f9",
+                        "secondary-fixed": "#ffdbc9",
+                        "primary": "#000000",
+                        "outline-variant": "#cfc4c5",
+                        "secondary-fixed-dim": "#ffb68c",
+                        "tertiary-fixed": "#e2e2e2",
+                        "on-secondary-fixed": "#321200",
+                        "on-primary": "#ffffff",
+                        "inverse-surface": "#303030",
+                        "on-tertiary-fixed": "#1b1b1b",
+                        "surface-bright": "#f9f9f9",
+                        "on-background": "#1b1b1b"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "xs": "4px",
+                        "margin-mobile": "16px",
+                        "sm": "12px",
+                        "lg": "48px",
+                        "gutter-desktop": "24px",
+                        "gutter-mobile": "16px",
+                        "md": "24px",
+                        "margin-desktop": "auto",
+                        "container-max": "1280px",
+                        "xl": "64px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Alexandria"],
+                        "headline-lg-mobile": ["Alexandria"],
+                        "label-sm": ["Alexandria"],
+                        "headline-lg": ["Alexandria"],
+                        "title-lg": ["Alexandria"],
+                        "headline-md": ["Alexandria"],
+                        "display-lg": ["Alexandria"],
+                        "label-md": ["Alexandria"],
+                        "body-lg": ["Alexandria"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "500" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "display-lg": ["40px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Alexandria', sans-serif; }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen relative overflow-hidden">
+<!-- Blurred Background Context (Website beneath) -->
+<div class="absolute inset-0 z-0 opacity-40 blur-sm pointer-events-none">
+<div class="w-full h-full" data-alt="A blurred background image showing a modern, premium men's footwear retail website. The layout features elegant leather shoes arranged in a minimalist grid pattern. The color palette is predominantly off-white and deep black, with rich leather brown accents. The lighting is soft and high-key, conveying a sense of luxury and traditional craftsmanship blended with modern e-commerce design." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCQetO9xiZtGcythf2KePK39hrWeiB5-N-rjfpyumxuJ_DVLL19d5LXwNcG4pvyyksdyj4Ik5NXXc7fwMSTyWGjmL7dHPVs3N6li13DWQl56z8NgSwtuy8KSE8UvqjAJ_9ODig5q_NY0j-M1xuNxijNejES_uy9-TjTumG0XulMyB6_JTAwPfzx1M-mKmg6TWMXyVIoMTjv2BlXNIt82p9JYn3BL9UOiTZoOkOIB1zHrfjlJfY-ezPX7Q')"></div>
+</div>
+<!-- Floating Chat Panel -->
+<div class="fixed bottom-0 md:bottom-md right-0 md:right-md w-full md:w-[450px] h-[1024px] md:h-[700px] max-h-screen bg-surface flex flex-col shadow-[0_4px_20px_rgba(0,0,0,0.15)] z-50 md:rounded-xl overflow-hidden border border-outline-variant">
+<!-- Header (Human Handoff State) -->
+<header class="bg-surface-container flex items-center justify-between px-md py-sm border-b border-outline-variant shrink-0">
+<div class="flex items-center gap-sm">
+<div class="relative">
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center overflow-hidden border border-outline-variant">
+<img alt="Support Agent Avatar" class="w-full h-full object-cover" data-alt="A professional headshot of a friendly male customer support agent in his early 30s. He is wearing a crisp black polo shirt with a subtle leather patch logo. The background is a clean, well-lit modern office space with a slightly blurred focus. The lighting is soft and flattering, creating an approachable and competent demeanor suitable for a premium brand representative." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnEb3bn3t77o9avXclqLRH-ZjIKflB6Z2xuFPhlO3B4gfVALDm1f98xNhSnxz4EPE-UIZDH2rszSR0rTIoEpejN_MTR74yxv7-hyzJLh7gsLL0cvk4ZsPqzdR9C9aT2y86HoORIFyVi4SMNdLQOk_1vY16SNOiFqiguXiaNSGRcChX_tMBjPrRhAxMuZMcLHY84HjDWrH3KsB-aWoRQFYP_s5Hu1loZBIAncEncSxsZmzFOQRvQUIpOQ">
+</div>
+<!-- Online Indicator -->
+<div class="absolute bottom-0 right-0 w-3 h-3 bg-green-500 border-2 border-surface-container rounded-full"></div>
+</div>
+<div>
+<h2 class="text-title-lg font-title-lg text-primary m-0 p-0 leading-tight">أحمد</h2>
+<p class="text-label-sm font-label-sm text-on-surface-variant flex items-center gap-xs m-0 p-0">
+<span class="material-symbols-outlined text-[14px]">support_agent</span>
+                        ممثل خدمة العملاء
+                    </p>
+</div>
+</div>
+<div class="flex items-center gap-xs">
+<button aria-label="Minimize" class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined">minimize</span>
+</button>
+<button aria-label="Close" class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+</header>
+<!-- Product Context Card (Sticky below header) -->
+<div class="bg-surface-container-lowest p-sm border-b border-outline-variant shrink-0 shadow-sm z-10">
+<div class="flex items-center gap-sm">
+<div class="w-16 h-16 bg-surface-container-high rounded-md overflow-hidden shrink-0 border border-outline-variant">
+<img alt="Oxford Classic Leather Shoe" class="w-full h-full object-cover" data-alt="A close-up product shot of a premium men's classic Oxford shoe made of rich, dark brown genuine leather. The shoe is presented against a pure white background with subtle, high-end studio lighting highlighting the impeccable stitching and polished finish. The aesthetic is sophisticated, masculine, and focused on showcasing traditional craftsmanship." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjgzSdBM7q4a4FRVG8fms8RdYJV38ixJTT4npzNhor5vN-PN-8VWczSI-KwNNhtrr3NlZiUhYsQOTPOfgmrXORq-OuUkfcS5pD-hYCQZbl-n1YmHcL9bVggPT5MViVs421gKxh8aVBIqRHpMPAbxvvYfq-_0Qm1VRRhwBbyvOA25xFbdTpBo4KJ2OIEkGOAN97_f8mtFK5lvrwRPCuY0rr8gloQiVoFSWanJRnAllCIaPTS5lbK-n-gQ">
+</div>
+<div class="flex-1">
+<div class="text-label-sm font-label-sm text-on-surface-variant mb-1">استفسار بخصوص:</div>
+<div class="text-label-md font-label-md text-primary truncate">حذاء أكسفورد كلاسيك - جلد طبيعي</div>
+<div class="text-label-md font-label-md text-secondary mt-1">2,450 ج.م</div>
+</div>
+</div>
+</div>
+<!-- Chat Area -->
+<div class="flex-1 overflow-y-auto p-md flex flex-col gap-md bg-background scroll-smooth">
+<!-- System Message (Handoff) -->
+<div class="flex justify-center my-2">
+<div class="bg-surface-container-high text-on-surface-variant text-label-sm font-label-sm py-1 px-3 rounded-full flex items-center gap-2 border border-outline-variant">
+<span class="material-symbols-outlined text-[16px]">swap_horiz</span>
+                    تم تحويل المحادثة إلى ممثل خدمة العملاء
+                </div>
+</div>
+<!-- Customer Message 1 -->
+<div class="flex flex-col items-end gap-1">
+<div class="bg-primary text-on-primary rounded-2xl rounded-tl-sm px-4 py-2 max-w-[85%] text-body-md font-body-md shadow-sm">
+                    السلام عليكم، هل هذا الحذاء متوفر مقاس 43 في فرع دسوق؟
+                </div>
+<span class="text-label-sm font-label-sm text-on-surface-variant px-1">10:42 ص</span>
+</div>
+<!-- Agent Typing Indicator -->
+<div class="flex gap-2 items-end mb-2 hidden" id="typing-indicator">
+<div class="w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center shrink-0 border border-outline-variant overflow-hidden">
+<img alt="Agent Avatar Small" class="w-full h-full object-cover" data-alt="A small thumbnail portrait of a male customer support agent in a black polo shirt, identical to the main header avatar, shot against a bright, modern office background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAASti4YJYzBNoeciWS-gvY80xjbzI5UigZ5A2xOqvnmpNg2aGWmeanVwE_h_QgPAp3lNxhnKWMprX-zYUrr37DWgVQEO8eKKr5ZsTPosoAnrkAVNQu5TH_6kSM7qSVRfsG5FrAjbE7jMWZ8qYrEqbmrU0uir2Qn1Nfp_Qtx9rIRwbAJytiw4vua5ntoAet3GJM8hR5wM-INNEG5YzcCmJQu7nNsPtM3_FKGZ31DDYrlzVayGTs8xqCbw">
+</div>
+<div class="bg-surface-container rounded-2xl rounded-tr-sm px-4 py-3 border border-outline-variant flex items-center gap-1 shadow-sm">
+<div class="w-2 h-2 bg-on-surface-variant rounded-full animate-bounce" style="animation-delay: 0ms;"></div>
+<div class="w-2 h-2 bg-on-surface-variant rounded-full animate-bounce" style="animation-delay: 150ms;"></div>
+<div class="w-2 h-2 bg-on-surface-variant rounded-full animate-bounce" style="animation-delay: 300ms;"></div>
+</div>
+</div>
+<!-- Agent Message 1 -->
+<div class="flex gap-2 items-end">
+<div class="w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center shrink-0 border border-outline-variant overflow-hidden">
+<img alt="Agent Avatar Small" class="w-full h-full object-cover" data-alt="A small thumbnail portrait of a male customer support agent in a black polo shirt, identical to the main header avatar, shot against a bright, modern office background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDu2zPRdhGU7kCy2zAgRMuijoiB4-vKrOYcBg9r8cIuSg9HVMqzn61u8ozIQBtdN_4N_RbObEJVMnoZxDvOAjzEZAtwcjLcLQj51O0cRrIBCnbIc2kHnxDVBi0YFlnBmFLqqfw_P8MTe_8gH5o_XjZEiVCUvkMFbLI3cMnmPmKKkQBPtXPpgWGGvRagFaLoTMHNro7VhRMnYvaNlR3BGeJnu9HIqRNjLkshUqszzrHuDiqwTAOwh2VPkA">
+</div>
+<div class="flex flex-col items-start gap-1 max-w-[85%]">
+<div class="bg-surface-container text-on-surface rounded-2xl rounded-tr-sm px-4 py-2 text-body-md font-body-md border border-outline-variant shadow-sm">
+                        أهلاً بك يا فندم. لحظات معي أراجع المخزون في فرع دسوق.
+                    </div>
+<span class="text-label-sm font-label-sm text-on-surface-variant px-1">10:43 ص</span>
+</div>
+</div>
+<!-- Agent Message 2 -->
+<div class="flex gap-2 items-end mt-2">
+<div class="w-8 h-8 rounded-full bg-transparent shrink-0"></div> <!-- Spacer -->
+<div class="flex flex-col items-start gap-1 max-w-[85%]">
+<div class="bg-surface-container text-on-surface rounded-2xl rounded-tr-sm px-4 py-3 text-body-md font-body-md border border-outline-variant shadow-sm">
+                        شكراً لانتظارك. نعم، الموديل (حذاء أكسفورد كلاسيك) مقاس 43 متوفر حالياً في:
+                        <div class="mt-3 p-3 bg-surface rounded-lg border border-outline-variant">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px] shrink-0 mt-0.5">location_on</span>
+<div>
+<div class="text-label-md font-label-md text-primary">فرع شارع المركز</div>
+<div class="text-label-sm font-label-sm text-on-surface-variant mt-1">متاح قطعة واحدة فقط. هل تحب أن أقوم بحجزها لك للاستلام اليوم؟</div>
+</div>
+</div>
+</div>
+</div>
+<span class="text-label-sm font-label-sm text-on-surface-variant px-1">10:45 ص</span>
+</div>
+</div>
+<!-- Customer Message 2 -->
+<div class="flex flex-col items-end gap-1 mt-2">
+<div class="bg-primary text-on-primary rounded-2xl rounded-tl-sm px-4 py-2 max-w-[85%] text-body-md font-body-md shadow-sm">
+                    نعم ياريت. همر استلمه على الساعة 6 مساءً.
+                </div>
+<span class="text-label-sm font-label-sm text-on-surface-variant px-1 flex items-center gap-1">
+                    10:46 ص
+                    <span class="material-symbols-outlined text-[14px]">done_all</span>
+</span>
+</div>
+</div>
+<!-- Input Area -->
+<div class="bg-surface border-t border-outline-variant p-sm shrink-0">
+<div class="flex items-end gap-2 bg-surface-container-low rounded-xl border border-outline focus-within:border-primary transition-colors p-1">
+<button aria-label="Add attachment" class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors shrink-0">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">attach_file</span>
+</button>
+<textarea class="flex-1 bg-transparent border-none focus:ring-0 resize-none py-2.5 text-body-md font-body-md text-on-surface placeholder:text-on-surface-variant/70 min-h-[44px] max-h-[120px]" placeholder="اكتب رسالتك هنا..." rows="1" style="scrollbar-width: thin;"></textarea>
+<button aria-label="Send message" class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center hover:bg-surface-tint transition-colors shrink-0 shadow-sm">
+<span class="material-symbols-outlined rtl:-scale-x-100">send</span>
+</button>
+</div>
+<div class="text-center mt-2">
+<span class="text-[10px] text-on-surface-variant font-label-sm flex justify-center items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">lock</span>
+                    محادثة آمنة ومشفرة
+                </span>
+</div>
+</div>
+</div>
+
+
+</body></html>

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="تسوق أحذية Eldawody الرجالية من الجلد الطبيعي.">
+  <title>الرئيسية — Eldawody</title>
+  <meta name="theme-color" content="#f9f9f9">
+  <script src="../assets/js/theme-init.js"></script>
+  <link rel="icon" href="../assets/images/stitch/6d0f5ec186ce303f.png">
+  <link rel="preload" as="image" type="image/webp" href="../assets/images/home-premium/hero-classic-1536.webp" imagesrcset="../assets/images/home-premium/hero-classic-768.webp 768w, ../assets/images/home-premium/hero-classic-1536.webp 1536w" imagesizes="100vw">
+  <link rel="stylesheet" href="../assets/css/tokens.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/components.css?v=ui-premium3">
+  <link rel="stylesheet" href="../assets/css/pages.css?v=home-motion5">
+  <link rel="stylesheet" href="../assets/css/responsive.css">
+</head>
+<body data-page="home" data-active="home">
+  <a class="skip-link" href="#app-main">انتقل إلى المحتوى</a>
+  <div id="site-shell"></div>
+  <main id="app-main"></main>
+  <div id="after-main"></div>
+  <div id="overlay-root"></div>
+  <div class="toast-root" aria-live="polite"></div>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/theme.js"></script>
+  <script src="../assets/js/components.js?v=ui-premium3"></script>
+  <script src="../assets/js/pages/discovery.js"></script>
+  <script src="../assets/js/navigation.js"></script>
+  <script src="../assets/js/app.js?v=ui-premium3"></script>
+  <script src="../assets/js/pages/home.js?v=12"></script>
+  <script>
+    window.setTimeout(function () {
+      var root = document.querySelector("[data-home-page]");
+      if (!root || root.dataset.autoplayReady === "true") return;
+      var tabs = Array.from(root.querySelectorAll("[data-home-hero-style]"));
+      var image = root.querySelector("[data-home-hero-image]");
+      var source = root.querySelector("[data-home-hero-source]");
+      var title = root.querySelector("[data-home-hero-title]");
+      var copy = root.querySelector("[data-home-hero-copy]");
+      var link = root.querySelector("[data-home-hero-link]");
+      var index = 0;
+      root.dataset.autoplayState = "fallback";
+      window.setInterval(function () {
+        if (document.hidden || !tabs.length) return;
+        index = (index + 1) % tabs.length;
+        var tab = tabs[index];
+        tabs.forEach(function (item, itemIndex) {
+          item.setAttribute("aria-selected", String(itemIndex === index));
+        });
+        root.querySelector("[data-home-hero-media]").classList.add("is-changing");
+        window.setTimeout(function () {
+          source.srcset = tab.dataset.srcset;
+          image.src = tab.dataset.image;
+          image.alt = tab.dataset.alt;
+          title.textContent = tab.dataset.title;
+          copy.textContent = tab.dataset.copy;
+          link.href = tab.dataset.link;
+          root.querySelector("[data-home-hero-media]").classList.remove("is-changing");
+        }, 180);
+      }, 4800);
+      var runway = root.querySelector("[data-home-runway]");
+      var direction = -1;
+      window.setInterval(function () {
+        if (!runway || document.hidden) return;
+        var bounds = runway.getBoundingClientRect();
+        if (bounds.bottom < 0 || bounds.top > innerHeight) return;
+        var max = Math.max(0, runway.scrollWidth - runway.clientWidth);
+        var position = Math.abs(runway.scrollLeft);
+        if (position >= max - 12) direction = 1;
+        if (position <= 12) direction = -1;
+        runway.scrollBy({ left: direction * Math.max(280, runway.clientWidth * .72), behavior: "smooth" });
+      }, 4200);
+    }, 600);
+  </script>
+</body>
+</html>

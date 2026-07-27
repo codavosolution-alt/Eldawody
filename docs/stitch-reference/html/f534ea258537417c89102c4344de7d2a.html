@@ -1,0 +1,422 @@
+<!DOCTYPE html><html dir="rtl" lang="ar"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>06D — Product Details — Desktop Light</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed-dim": "#c6c6c6",
+                        "surface": "#f9f9f9",
+                        "primary-fixed": "#e2e2e2",
+                        "primary": "#000000",
+                        "tertiary-container": "#1b1b1b",
+                        "surface-variant": "#e2e2e2",
+                        "surface-container-low": "#f3f3f3",
+                        "on-secondary-fixed-variant": "#753401",
+                        "on-secondary": "#ffffff",
+                        "primary-container": "#1b1b1b",
+                        "on-surface-variant": "#4c4546",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed-dim": "#ffb68c",
+                        "on-tertiary-container": "#848484",
+                        "on-primary": "#ffffff",
+                        "surface-tint": "#5e5e5e",
+                        "inverse-primary": "#c6c6c6",
+                        "surface-dim": "#dadada",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container": "#eeeeee",
+                        "tertiary": "#000000",
+                        "error-container": "#ffdad6",
+                        "secondary-container": "#ffa26a",
+                        "on-primary-container": "#848484",
+                        "outline": "#7e7576",
+                        "surface-container-high": "#e8e8e8",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "tertiary-fixed-dim": "#c6c6c6",
+                        "on-primary-fixed-variant": "#474747",
+                        "on-error": "#ffffff",
+                        "on-secondary-fixed": "#321200",
+                        "secondary-fixed": "#ffdbc9",
+                        "outline-variant": "#cfc4c5",
+                        "on-primary-fixed": "#1b1b1b",
+                        "inverse-surface": "#303030",
+                        "error": "#ba1a1a",
+                        "secondary": "#934b19",
+                        "on-surface": "#1b1b1b",
+                        "surface-container-highest": "#e2e2e2",
+                        "on-background": "#1b1b1b",
+                        "on-error-container": "#93000a",
+                        "background": "#f9f9f9",
+                        "surface-bright": "#f9f9f9",
+                        "tertiary-fixed": "#e2e2e2",
+                        "inverse-on-surface": "#f1f1f1",
+                        "on-tertiary-fixed": "#1b1b1b",
+                        "on-secondary-container": "#783603"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "xl": "64px",
+                        "gutter-mobile": "16px",
+                        "gutter-desktop": "24px",
+                        "base": "8px",
+                        "md": "24px",
+                        "margin-desktop": "auto",
+                        "container-max": "1280px",
+                        "lg": "48px",
+                        "sm": "12px",
+                        "margin-mobile": "16px",
+                        "xs": "4px"
+                    },
+                    "fontFamily": {
+                        "title-lg": ["Alexandria"],
+                        "headline-md": ["Alexandria"],
+                        "label-sm": ["Alexandria"],
+                        "display-lg": ["Alexandria"],
+                        "body-md": ["Alexandria"],
+                        "headline-lg-mobile": ["Alexandria"],
+                        "body-lg": ["Alexandria"],
+                        "headline-lg": ["Alexandria"],
+                        "label-md": ["Alexandria"]
+                    },
+                    "fontSize": {
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "500" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+                        "display-lg": ["40px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased min-h-screen flex flex-col">
+<!-- Top Navigation Bar -->
+<header class="bg-background dark:bg-surface-container-low border-b border-outline-variant dark:border-outline w-full sticky top-0 z-40 h-xl flex flex-col justify-center">
+<div class="flex justify-between items-center w-full px-gutter-desktop max-w-container-max mx-auto">
+<!-- Brand -->
+<a class="text-title-lg font-title-lg font-bold text-primary dark:text-primary-fixed tracking-tight" href="#">
+                Eldawody
+            </a>
+<!-- Navigation Links (Desktop) -->
+<nav class="hidden md:flex gap-md items-center">
+<a class="text-on-surface-variant dark:text-on-tertiary-container hover:text-primary dark:hover:text-primary-fixed-dim transition-colors text-label-md font-label-md" href="#">Collections</a>
+<a class="text-on-surface-variant dark:text-on-tertiary-container hover:text-primary dark:hover:text-primary-fixed-dim transition-colors text-label-md font-label-md" href="#">Branches</a>
+<a class="text-on-surface-variant dark:text-on-tertiary-container hover:text-primary dark:hover:text-primary-fixed-dim transition-colors text-label-md font-label-md" href="#">About</a>
+</nav>
+<!-- Trailing Icons -->
+<div class="flex items-center gap-sm text-primary dark:text-primary-fixed-dim">
+<button class="p-2 hover:bg-surface-container-low rounded-full transition-colors group">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors">search</span>
+</button>
+<button class="p-2 hover:bg-surface-container-low rounded-full transition-colors group">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors">favorite</span>
+</button>
+<button class="p-2 hover:bg-surface-container-low rounded-full transition-colors group">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors">shopping_cart</span>
+</button>
+<button class="p-2 hover:bg-surface-container-low rounded-full transition-colors group">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-primary transition-colors">person</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow w-full max-w-container-max mx-auto px-gutter-desktop py-lg flex flex-col gap-xl">
+<!-- Breadcrumb -->
+<nav aria-label="Breadcrumb" class="flex text-label-md font-label-md text-on-surface-variant">
+<ol class="inline-flex items-center space-x-2 space-x-reverse">
+<li class="inline-flex items-center">
+<a class="hover:text-primary transition-colors" href="#">الرئيسية</a>
+</li>
+<li class="">
+<div class="flex items-center">
+<span class="material-symbols-outlined text-sm mx-1">chevron_left</span>
+<a class="hover:text-primary transition-colors" href="#">الأحذية الكلاسيكية</a>
+</div>
+</li>
+<li aria-current="page" class="">
+<div class="flex items-center">
+<span class="material-symbols-outlined text-sm mx-1">chevron_left</span>
+<span class="text-primary font-semibold">حذاء أكسفورد جلد طبيعي</span>
+</div>
+</li>
+</ol>
+</nav>
+<!-- Product Hero Section (2-Column) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-xl items-start">
+<!-- Left: Gallery -->
+<div class="lg:col-span-7 flex flex-col gap-sm">
+<!-- Main Image -->
+<div class="w-full aspect-[4/3] bg-surface-container-low rounded-lg overflow-hidden relative group cursor-zoom-in border border-outline-variant">
+<div class="bg-cover bg-center w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="High-resolution, well-lit studio photography of a premium men's Oxford dress shoe in dark brown genuine leather. The shoe is positioned elegantly on a stark, minimalist white background to emphasize its craftsmanship, precise stitching, and polished finish. Soft, directional lighting highlights the texture of the leather. Professional commercial product photography, sharp focus, 8k resolution, maintaining a refined, masculine aesthetic consistent with a luxury legacy footwear brand." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCB1-GNXl2363pf4drRxi-9ZZpp-YzDcwbNhrjwrqstjcaWRgncJZY3P9irZmboEyZMj0KU-H8UynB7D-BbPN2Z3qcPf1XJUEbeLSw_kD8-srWKb5W2U1AMtWLzHLhDRPaEvg6vbo9JlZMM4vy_fwAgpN1QC9UjK3Fjl__uiFjAcmAtHTUlifBB73QJ7rlzMpoaA7kjBFWuMlrIvKKm0vNnt3SMXiWSmNKTQGTyxUeHLCHHTePzS6U4FQ')"></div>
+<button class="absolute bottom-4 right-4 bg-surface/80 p-2 rounded-full shadow-sm backdrop-blur-sm hover:bg-surface transition-colors">
+<span class="material-symbols-outlined">zoom_in</span>
+</button>
+</div>
+<!-- Thumbnails -->
+<div class="grid grid-cols-4 gap-sm">
+<button class="aspect-square bg-surface-container-low rounded-md overflow-hidden border-2 border-primary">
+<div class="bg-cover bg-center w-full h-full" data-alt="Side profile view of a premium men's Oxford dress shoe in dark brown genuine leather. Professional studio lighting, white background, emphasizing the sleek silhouette and stacked heel." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBCW0lqERODt5IyU0LbqqTs3XAdFEkeEBZko25zZbzBlwHHOHGJCUMc7hh5E75h7rzFLy0d1GIgh5eZNWs_Gdb0qvHJWiSOIOQG4G_dnG_WpHWi2d1JKpxk1XJXKGK7Avwm6LS9yRXAMhV_2VX5upPbOg1lGJV6cZfnBizu5lgp_XxSROdC6V7C69hj91qIitx29qAEEslrCmFEXUfvQ2sygbU9sHSQApKKCvbHKyhbHCTSyvqzIlZgBg')"></div>
+</button>
+<button class="aspect-square bg-surface-container-low rounded-md overflow-hidden border border-outline-variant hover:border-primary transition-colors opacity-70 hover:opacity-100">
+<div class="bg-cover bg-center w-full h-full" data-alt="Top-down view of a premium men's Oxford dress shoe in dark brown genuine leather. Professional studio lighting, white background, emphasizing the lacing pattern and toe cap detailing." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCA9KXSdcEfueFKnFLGsN73qiHNRa-Iq_XQK4C-bgI8kpdSlOrGIyxVoKtLXB9mgcIf6cE_M8tBykT50BRfnx1drxKUem4nQFvQ5oUY8vR8sLKXLtPi7XIPxwwr7uuio1itzSUKxWc3zlvlTx2I_xgGOXXmPo6MV69bqckBvPX_e9DiRPGLgreC1J-5hU8ivylEoPE4IbN9IbnJofxu4_6gyv5VnqsqbXRjRKvq71bOfrERCc96hCaJNA')"></div>
+</button>
+<button class="aspect-square bg-surface-container-low rounded-md overflow-hidden border border-outline-variant hover:border-primary transition-colors opacity-70 hover:opacity-100">
+<div class="bg-cover bg-center w-full h-full" data-alt="Close-up detail shot of the stitching and leather texture on a premium men's Oxford dress shoe. Professional macro photography, well-lit, highlighting the fine craftsmanship and material quality." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAPkQOsOJIRkcFBNDUP_oI6FGPz9TvteuvD87gkqh-qBii7q5880RjmEPj9Iwx6FZB0tut66Oq5k5Jo5JBUi6uL0Z_WZ4xA3rjsyzlChEgomktIYdiVFY9aj8CxX7OMkFFDmkmd6GYwWIE8AgpuOOP6u8WisOl1otpie6uYU7GoFYn12g6vyNyYmWozRM-UXAA5aPKXrzxRvgz3SteoR3vyZ-hEMh3yTWbiqq2kXqdAU6del71nZBS2Mw')"></div>
+</button>
+<button class="aspect-square bg-surface-container-low rounded-md overflow-hidden border border-outline-variant hover:border-primary transition-colors opacity-70 hover:opacity-100">
+<div class="bg-cover bg-center w-full h-full" data-alt="Angled view from the heel of a premium men's Oxford dress shoe in dark brown genuine leather. Studio lighting, white background, showing the sturdy construction of the heel counter." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDplvgoCgtRqisC6fTDdMzAYxZ0t3ktts56KFj_aTTFxURgR6sWkGLmCsar-ty59cOjtlH9NqFFnlg83WNSyTN1vTRRrIIU7uTLO0u9--jH3MP4XekqPeyJ5qQ65uHFLOvm0sBTGcURCRc1epEnOhrC31qqxdyhzb_1rH3kc12kMCcEIrRq3kzGYakWm5FQ3DdmDjxyCdaBe74e-T6A6tfSe8Jmjzp5BpM1_g4y_UkXPrdwiWXWV-0xqA')"></div>
+</button>
+</div>
+</div>
+<!-- Right: Product Info -->
+<div class="lg:col-span-5 flex flex-col gap-lg">
+<!-- Title & Price -->
+<div class="flex flex-col gap-xs">
+<h1 class="text-headline-lg font-headline-lg text-primary tracking-tight">حذاء أكسفورد جلد طبيعي</h1>
+<p class="text-body-lg font-body-lg text-on-surface-variant">صناعة يدوية فاخرة، تصميم كلاسيكي عصري.</p>
+<div class="mt-sm flex items-center gap-sm">
+<span class="text-headline-md font-headline-md text-secondary">2,450 ج.م</span>
+<span class="text-body-md font-body-md text-on-surface-variant line-through">3,000 ج.م</span>
+</div>
+</div>
+<hr class="border-outline-variant">
+<!-- Color Selection -->
+<div class="flex flex-col gap-sm">
+<div class="flex justify-between items-center">
+<span class="text-label-md font-label-md text-primary">اللون: <span class="text-on-surface-variant font-normal">بني داكن</span></span>
+</div>
+<div class="flex gap-sm">
+<button aria-label="بني داكن" class="w-10 h-10 rounded-full bg-[#4A3020] border-2 border-primary ring-2 ring-transparent ring-offset-2 focus:outline-none"></button>
+<button aria-label="أسود" class="w-10 h-10 rounded-full bg-[#1A1A1A] border border-outline-variant hover:border-primary transition-colors focus:outline-none"></button>
+<button aria-label="هافان" class="w-10 h-10 rounded-full bg-[#8B5A2B] border border-outline-variant hover:border-primary transition-colors focus:outline-none"></button>
+</div>
+</div>
+<!-- Size Selection -->
+<div class="flex flex-col gap-sm">
+<div class="flex justify-between items-center">
+<span class="text-label-md font-label-md text-primary">المقاس:</span>
+<a class="text-label-sm font-label-sm text-on-surface-variant underline hover:text-primary transition-colors" href="#">دليل المقاسات</a>
+</div>
+<div class="grid grid-cols-4 gap-sm">
+<button class="py-2 px-4 rounded-md border border-outline-variant text-center text-label-md font-label-md text-on-surface-variant hover:border-primary hover:text-primary transition-colors">40</button>
+<button class="py-2 px-4 rounded-md border border-outline-variant text-center text-label-md font-label-md text-on-surface-variant hover:border-primary hover:text-primary transition-colors">41</button>
+<button class="py-2 px-4 rounded-md border-2 border-primary text-center text-label-md font-label-md text-primary font-bold">42</button>
+<button class="py-2 px-4 rounded-md border border-outline-variant text-center text-label-md font-label-md text-on-surface-variant hover:border-primary hover:text-primary transition-colors">43</button>
+<button class="py-2 px-4 rounded-md border border-outline-variant text-center text-label-md font-label-md text-on-surface-variant hover:border-primary hover:text-primary transition-colors">44</button>
+<button class="py-2 px-4 rounded-md border border-surface-container-high bg-surface-container-low text-center text-label-md font-label-md text-outline cursor-not-allowed opacity-50 relative overflow-hidden" disabled="">
+                            45
+                            <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<div class="w-full h-px bg-outline rotate-45 transform origin-center"></div>
+</div>
+</button>
+</div>
+</div>
+<!-- Branch Availability -->
+<div class="bg-surface-container-low rounded-lg p-md border border-outline-variant flex flex-col gap-sm">
+<h3 class="text-label-md font-label-md text-primary flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">store</span>
+                        التوفر في الفروع
+                    </h3>
+<div class="flex flex-col gap-2 mt-2">
+<div class="flex justify-between items-center text-body-md font-body-md">
+<span class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px] text-outline">location_on</span>
+                                دسوق – شارع المركز
+                            </span>
+<span class="text-[#2E7D32] text-label-sm font-label-sm bg-[#E8F5E9] px-2 py-1 rounded">متوفر</span>
+</div>
+<div class="flex justify-between items-center text-body-md font-body-md">
+<span class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px] text-outline">location_on</span>
+                                دسوق – شارع الشهيد المغربي
+                            </span>
+<span class="text-on-surface-variant text-label-sm font-label-sm bg-surface-container px-2 py-1 rounded">نفدت الكمية</span>
+</div>
+</div>
+</div>
+<!-- Actions -->
+<div class="flex flex-col gap-sm mt-4">
+<div class="flex gap-sm items-center h-[48px]">
+<!-- Quantity -->
+<div class="flex items-center border border-outline-variant rounded-md h-full bg-surface">
+<button class="px-3 hover:bg-surface-container-low transition-colors h-full flex items-center justify-center text-on-surface-variant"><span class="material-symbols-outlined text-[20px]">remove</span></button>
+<span class="px-4 text-label-md font-label-md min-w-[3rem] text-center">1</span>
+<button class="px-3 hover:bg-surface-container-low transition-colors h-full flex items-center justify-center text-on-surface-variant"><span class="material-symbols-outlined text-[20px]">add</span></button>
+</div>
+<!-- Add to Cart -->
+<button class="flex-grow bg-primary text-on-primary rounded-md h-full text-label-md font-label-md hover:bg-primary/90 transition-colors flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[20px]">shopping_bag</span>
+                            أضف إلى السلة
+                        </button>
+<!-- Wishlist -->
+<button class="aspect-square h-full border border-outline-variant rounded-md flex items-center justify-center hover:border-primary hover:text-primary transition-colors bg-surface group">
+<span class="material-symbols-outlined group-hover:font-variation-settings-'FILL'-1 transition-all">favorite</span>
+</button>
+</div>
+<!-- Buy Now -->
+<button class="w-full bg-[#D2B48C] text-on-primary-fixed rounded-md h-[48px] text-label-md font-label-md hover:bg-[#C1A37B] transition-colors shadow-sm text-primary font-bold">
+                        شراء الآن
+                    </button>
+</div>
+</div>
+</div>
+<!-- Details Accordion / Tabs (Bento Style) -->
+<div class="mt-xl grid grid-cols-1 md:grid-cols-3 gap-md">
+<div class="bg-surface-container-low rounded-xl p-lg border border-outline-variant flex flex-col gap-4 col-span-1 md:col-span-2">
+<h3 class="text-title-lg font-title-lg text-primary border-b border-outline-variant pb-2">تفاصيل المنتج</h3>
+<div class="text-body-md font-body-md text-on-surface-variant leading-relaxed">
+<p class="">
+                        يتميز هذا الحذاء الأكسفورد بتصميم كلاسيكي لا تشوبه شائبة، مصنوع يدوياً من أجود أنواع الجلد الطبيعي ليضمن لك الأناقة والراحة المطلقة في جميع المناسبات الرسمية. 
+                    </p>
+<ul class="mt-4 list-disc list-inside space-y-2">
+<li class="">الخامة العلوية: جلد طبيعي 100%</li>
+<li class="">البطانة الداخلية: جلد طبيعي مسامي لراحة القدم</li>
+<li class="">النعل: نعل مطاطي مرن مقاوم للانزلاق</li>
+<li class="">صنع بعناية فائقة لضمان المتانة</li>
+</ul>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-xl p-lg border border-outline-variant flex flex-col gap-4">
+<h3 class="text-title-lg font-title-lg text-primary border-b border-outline-variant pb-2">الشحن والاسترجاع</h3>
+<div class="text-body-md font-body-md text-on-surface-variant space-y-4">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-outline mt-1">local_shipping</span>
+<div>
+<strong class="block text-primary">شحن مجاني</strong>
+<span class="text-sm">للطلبات التي تزيد عن 2000 ج.م</span>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-outline mt-1">autorenew</span>
+<div>
+<strong class="block text-primary">استرجاع سهل</strong>
+<span class="text-sm">خلال 14 يوم من تاريخ الاستلام</span>
+</div>
+</div>
+</div>
+</div>
+</div><section class="mt-xl flex flex-col gap-lg">
+    <div class="flex justify-between items-center">
+        <h2 class="text-headline-md font-headline-md text-primary">منتجات مشابهة</h2>
+        <a href="#" class="text-label-md font-label-md text-secondary hover:underline">عرض الكل</a>
+    </div>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-md">
+        <div class="flex flex-col gap-sm group cursor-pointer">
+            <div class="aspect-square bg-surface-container-low rounded-lg overflow-hidden border border-outline-variant relative">
+                <img src="https://lh3.googleusercontent.com/aida/AP1WRLvLcohTspQQ2sk3LlFcw-iZb6DGannQLc2p53WuXLVwnAsG35eYCvvPN1m9V4KZbwFJYtTJh6P9-XTRFzpxKWiSdKaMOITg1y2AvUa3qQgQvq82KUBrsabE8ZlNNhAMC-3qC1UhEE_jHvnbNDW6lDaLtCgAjcRj1pm5ibiyQpvIESqUVMUSaAxDdjTcQq4I3lAmUZvOFmOgpAalKKKfROqtJ1d5HfcK6Bu2-FST5JZXtwL34fGdUMw7368" alt="لوفر رجالي بني" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+            </div>
+            <div class="flex flex-col">
+                <h3 class="text-label-md font-label-md text-primary">لوفر رجالي بني</h3>
+                <span class="text-body-md font-body-md text-secondary">1,850 ج.م</span>
+            </div>
+        </div>
+        <div class="flex flex-col gap-sm group cursor-pointer">
+            <div class="aspect-square bg-surface-container-low rounded-lg overflow-hidden border border-outline-variant relative">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBql6qmvdy8dncegfTJYRLBnPYtL3qnVW6Xad_6urSGrRUFAbfo9gARQmRtFiPjkBqdMH86f2awIiZlBt5DvYcy6dOR4jEjmnRRIBj9blGvLC0VIhAarTXZwUdd8iQJk0OG1YU7zNcJuC_ruKUSIfaqIUdBzGzH5F3OWUdRaqEoeCMdsKJT6soaJP7hg6NEOoIzXpN77YbqokXafLV90f2q7dr2la_8Xq5QJzJyjnDwaWyyJFxojcv6ng" alt="حذاء كاجوال رجالي أسود" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+            </div>
+            <div class="flex flex-col">
+                <h3 class="text-label-md font-label-md text-primary">حذاء كاجوال رجالي أسود</h3>
+                <span class="text-body-md font-body-md text-secondary">1,650 ج.م</span>
+            </div>
+        </div>
+        <div class="flex flex-col gap-sm group cursor-pointer">
+            <div class="aspect-square bg-surface-container-low rounded-lg overflow-hidden border border-outline-variant relative">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2Ea7ksn5DI4ORfKHq8dtKJNidJ20k9Az518U_ySNyOkqg_PeA5h2I3JlIyvoZBn5uB_ts2h0GFH3cRJ7iFTgySV5t6KyKTiOZieYAIINoeSx_ignqvSbUcIVSrrq9ZHzsAuuYobbzbDYO0GkOK5RrijvSFpFgRjj1dtgOzZ92siDGN55wtHiEbowr7S5yk_lActofTiRLcIWRqDvFFA_xnm50s-08cvkPcX4NKKHIS9x-lm3SZT2tXQ" alt="كوتشي رياضي أبيض" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+            </div>
+            <div class="flex flex-col">
+                <h3 class="text-label-md font-label-md text-primary">كوتشي رياضي أبيض</h3>
+                <span class="text-body-md font-body-md text-secondary">2,100 ج.م</span>
+            </div>
+        </div>
+        <div class="flex flex-col gap-sm group cursor-pointer">
+            <div class="aspect-square bg-surface-container-low rounded-lg overflow-hidden border border-outline-variant relative">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCplpqNJC-UIAQY1_4745v8q4cD9VzzXGVOo-PmYQrSYYmId3ABkTfrOj_Xop4N8jJHH1r-kDo0pyLtsM0WU28I0dAFaXs0y9GijT6uRFAdhPXbsCkMuK7cm5vosuF01R5aZ8_eXOWaq2VcnFmls5TKUwU-nPp52P88KIM61HPI1u64Ve2kNUrHI7aIKg4_UUy58V_dxhi264xEs4B1AyfPDCxQIWebD8D11vfFz25UvMrJRI5PoK8fSg" alt="حذاء صيفي رجالي جلد مفرغ بني" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+            </div>
+            <div class="flex flex-col">
+                <h3 class="text-label-md font-label-md text-primary">حذاء صيفي رجالي جلد مفرغ بني</h3>
+                <span class="text-body-md font-body-md text-secondary">1,950 ج.م</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="mt-xl flex flex-col gap-lg">
+    <div class="flex justify-between items-center">
+        <h2 class="text-headline-md font-headline-md text-primary">شوهد مؤخراً</h2>
+    </div>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-md">
+        <div class="flex flex-col gap-sm group cursor-pointer">
+            <div class="aspect-square bg-surface-container-low rounded-lg overflow-hidden border border-outline-variant relative">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2Ea7ksn5DI4ORfKHq8dtKJNidJ20k9Az518U_ySNyOkqg_PeA5h2I3JlIyvoZBn5uB_ts2h0GFH3cRJ7iFTgySV5t6KyKTiOZieYAIINoeSx_ignqvSbUcIVSrrq9ZHzsAuuYobbzbDYO0GkOK5RrijvSFpFgRjj1dtgOzZ92siDGN55wtHiEbowr7S5yk_lActofTiRLcIWRqDvFFA_xnm50s-08cvkPcX4NKKHIS9x-lm3SZT2tXQ" alt="كوتشي رياضي أبيض" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+            </div>
+            <div class="flex flex-col">
+                <h3 class="text-label-md font-label-md text-primary">كوتشي رياضي أبيض</h3>
+                <span class="text-body-md font-body-md text-secondary">2,100 ج.م</span>
+            </div>
+        </div>
+        <div class="flex flex-col gap-sm group cursor-pointer">
+            <div class="aspect-square bg-surface-container-low rounded-lg overflow-hidden border border-outline-variant relative">
+                <img src="https://lh3.googleusercontent.com/aida/AP1WRLvLcohTspQQ2sk3LlFcw-iZb6DGannQLc2p53WuXLVwnAsG35eYCvvPN1m9V4KZbwFJYtTJh6P9-XTRFzpxKWiSdKaMOITg1y2AvUa3qQgQvq82KUBrsabE8ZlNNhAMC-3qC1UhEE_jHvnbNDW6lDaLtCgAjcRj1pm5ibiyQpvIESqUVMUSaAxDdjTcQq4I3lAmUZvOFmOgpAalKKKfROqtJ1d5HfcK6Bu2-FST5JZXtwL34fGdUMw7368" alt="لوفر رجالي بني" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+            </div>
+            <div class="flex flex-col">
+                <h3 class="text-label-md font-label-md text-primary">لوفر رجالي بني</h3>
+                <span class="text-body-md font-body-md text-secondary">1,850 ج.م</span>
+            </div>
+        </div>
+    </div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-highest dark:bg-tertiary-container mt-lg w-full px-gutter-desktop py-xl max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-4 gap-md">
+<div class="flex flex-col gap-sm col-span-1 md:col-span-1">
+<h2 class="text-headline-md font-headline-md text-primary dark:text-primary-fixed mb-4">Eldawody</h2>
+<p class="text-body-md font-body-md text-on-surface-variant dark:text-on-tertiary-container">© 2024 Eldawody (Eldawody). All rights reserved.</p>
+</div>
+<div class="flex flex-col gap-sm">
+<h3 class="text-label-md font-label-md text-primary font-bold mb-2">التسوق</h3>
+<a class="text-body-md font-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-secondary dark:hover:text-secondary-fixed transition-colors focus:outline-none transition-all" href="#">Classic</a>
+<a class="text-body-md font-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-secondary dark:hover:text-secondary-fixed transition-colors focus:outline-none transition-all" href="#">Genuine Leather</a>
+<a class="text-body-md font-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-secondary dark:hover:text-secondary-fixed transition-colors focus:outline-none transition-all" href="#">Loafers</a>
+<a class="text-body-md font-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-secondary dark:hover:text-secondary-fixed transition-colors focus:outline-none transition-all" href="#">Casual</a>
+</div>
+<div class="flex flex-col gap-sm">
+<h3 class="text-label-md font-label-md text-primary font-bold mb-2">الفروع</h3>
+<a class="text-body-md font-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-secondary dark:hover:text-secondary-fixed transition-colors focus:outline-none transition-all" href="#">دسوق – شارع المركز</a>
+<a class="text-body-md font-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-secondary dark:hover:text-secondary-fixed transition-colors focus:outline-none transition-all" href="#">دسوق – شارع الشهيد المغربي</a>
+</div>
+<div class="flex flex-col gap-sm">
+<h3 class="text-label-md font-label-md text-primary font-bold mb-2">المساعدة</h3>
+<a class="text-body-md font-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-secondary dark:hover:text-secondary-fixed transition-colors focus:outline-none transition-all" href="#">Contact Us</a>
+<a class="text-body-md font-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-secondary dark:hover:text-secondary-fixed transition-colors focus:outline-none transition-all" href="#">الشروط والأحكام</a>
+<a class="text-body-md font-body-md text-on-surface-variant dark:text-on-tertiary-container hover:text-secondary dark:hover:text-secondary-fixed transition-colors focus:outline-none transition-all" href="#">سياسة الخصوصية</a>
+</div>
+</footer>
+<!-- Chatbot Launcher -->
+<button aria-label="تحدث معنا" class="fixed bottom-8 right-8 w-14 h-14 bg-primary text-on-primary rounded-full shadow-[0px_4px_20px_rgba(0,0,0,0.15)] flex items-center justify-center hover:scale-105 transition-transform z-50 focus:outline-none">
+<span class="material-symbols-outlined text-[28px]">chat_bubble</span>
+</button>
+
+
+
+
+
+
+</body></html>

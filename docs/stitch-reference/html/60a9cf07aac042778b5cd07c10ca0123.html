@@ -1,0 +1,176 @@
+<!DOCTYPE html><html dir="rtl" lang="ar"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Eldawody - Size Selection</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-bright": "#f9f9f9",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "on-secondary-fixed": "#321200",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed-dim": "#c6c6c6",
+                        "on-error": "#ffffff",
+                        "inverse-surface": "#303030",
+                        "tertiary-fixed": "#e2e2e2",
+                        "secondary": "#934b19",
+                        "primary": "#000000",
+                        "on-background": "#1b1b1b",
+                        "on-surface-variant": "#4c4546",
+                        "surface": "#f9f9f9",
+                        "on-error-container": "#93000a",
+                        "inverse-primary": "#c6c6c6",
+                        "tertiary": "#000000",
+                        "on-primary-fixed": "#1b1b1b",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-high": "#e8e8e8",
+                        "primary-container": "#1b1b1b",
+                        "primary-fixed-dim": "#c6c6c6",
+                        "on-tertiary-fixed": "#1b1b1b",
+                        "error": "#ba1a1a",
+                        "primary-fixed": "#e2e2e2",
+                        "on-tertiary": "#ffffff",
+                        "surface-dim": "#dadada",
+                        "surface-variant": "#e2e2e2",
+                        "surface-tint": "#5e5e5e",
+                        "outline": "#7e7576",
+                        "on-primary-fixed-variant": "#474747",
+                        "surface-container-low": "#f3f3f3",
+                        "surface-container": "#eeeeee",
+                        "outline-variant": "#cfc4c5",
+                        "on-primary-container": "#848484",
+                        "inverse-on-surface": "#f1f1f1",
+                        "background": "#f9f9f9",
+                        "error-container": "#ffdad6",
+                        "secondary-fixed": "#ffdbc9",
+                        "on-tertiary-container": "#848484",
+                        "on-secondary-container": "#783603",
+                        "surface-container-highest": "#e2e2e2",
+                        "on-secondary-fixed-variant": "#753401",
+                        "on-surface": "#1b1b1b",
+                        "secondary-container": "#ffa26a",
+                        "tertiary-container": "#1b1b1b",
+                        "secondary-fixed-dim": "#ffb68c"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "xs": "4px",
+                        "lg": "48px",
+                        "sm": "12px",
+                        "container-max": "1280px",
+                        "margin-desktop": "auto",
+                        "md": "24px",
+                        "margin-mobile": "16px",
+                        "xl": "64px",
+                        "gutter-mobile": "16px",
+                        "base": "8px",
+                        "gutter-desktop": "24px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Alexandria"],
+                        "label-md": ["Alexandria"],
+                        "headline-lg": ["Alexandria"],
+                        "body-md": ["Alexandria"],
+                        "label-sm": ["Alexandria"],
+                        "title-lg": ["Alexandria"],
+                        "headline-md": ["Alexandria"],
+                        "headline-lg-mobile": ["Alexandria"],
+                        "display-lg": ["Alexandria"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "500" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "display-lg": ["40px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Alexandria', sans-serif; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface h-screen flex flex-col items-center justify-center relative overflow-hidden">
+<!-- Background Content (Blurred out to focus on modal) -->
+<div class="absolute inset-0 grid grid-cols-12 gap-gutter-desktop p-margin-desktop opacity-30 filter blur-sm select-none pointer-events-none">
+<div class="col-span-12 md:col-span-8 flex flex-col gap-lg mt-xl">
+<div class="h-64 bg-surface-container rounded-lg"></div>
+<div class="grid grid-cols-3 gap-md">
+<div class="h-48 bg-surface-container rounded-lg"></div>
+<div class="h-48 bg-surface-container rounded-lg"></div>
+<div class="h-48 bg-surface-container rounded-lg"></div>
+</div>
+</div>
+<div class="col-span-12 md:col-span-4 mt-xl">
+<div class="h-96 bg-surface-container rounded-lg"></div>
+</div>
+</div>
+<!-- Floating Chatbot / Action Panel (Size Selection) -->
+<div class="relative z-10 w-full max-w-md bg-surface-container-lowest border border-outline-variant rounded-xl shadow-[0px_4px_20px_rgba(0,0,0,0.04)] overflow-hidden flex flex-col">
+<!-- Header -->
+<div class="flex items-center justify-between p-md border-b border-outline-variant bg-surface-bright">
+<h2 class="font-title-lg text-title-lg text-on-surface">إضافة إلى السلة</h2>
+<button class="w-12 h-12 flex items-center justify-center text-on-surface-variant hover:bg-surface-container-low rounded-full transition-colors">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<!-- Product Summary -->
+<div class="p-md flex gap-md items-start bg-surface-container-low">
+<div class="w-24 h-24 rounded-lg bg-surface flex-shrink-0 border border-outline-variant overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A detailed close-up shot of a single premium black leather casual shoe for men, presented against a pristine white background. The lighting is soft and studio-quality, highlighting the fine texture and grain of the genuine leather. The aesthetic is modern corporate, emphasizing clean lines and understated luxury." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6maeFjrTB1hBYwtsGIz0rjRtLlaio6jW-bOqJMrfztISc-zFAKdxmTizKa2x5-87icdm79l-z96xfi1bsn-lgOIMESVF8J_n_dO6Z1lFLE8Qj8MU0f8QkMm9NhWBg8SjGHeU7JayHM_OrEeMflBfpwZtU9u_pTc799IwGz5_pwNcE7aRwWg620nrIEpE85SLcD4tz646Jh2drJ3VEJiCikVheK8AJaOxfCFpddFikwdkSR7dJWCYu2Q">
+</div>
+<div class="flex flex-col gap-xs"><span class="font-label-sm text-label-sm text-on-surface-variant">حذاء كاجوال رجالي أسود</span><h3 class="font-headline-md text-headline-md text-on-surface">حذاء كاجوال رجالي أسود</h3><span class="font-title-lg text-title-lg text-secondary mt-base">2,700 ج.م</span></div>
+</div>
+<!-- Scrollable Content -->
+<div class="p-md flex flex-col gap-lg overflow-y-auto max-h-[614px]">
+<!-- Size Selection -->
+<div>
+<div class="flex justify-between items-center mb-sm">
+<label class="font-label-md text-label-md text-on-surface">اختر المقاس</label>
+<button class="font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface underline">مش متأكد؟ اعرف مقاسك</button>
+</div>
+<div class="grid grid-cols-4 gap-sm"><button class="h-12 border border-outline-variant rounded-DEFAULT flex items-center justify-center font-body-md text-body-md text-surface-tint bg-surface-container-high cursor-not-allowed">40</button><button class="h-12 border border-outline-variant rounded-DEFAULT flex items-center justify-center font-body-md text-body-md text-on-surface hover:border-primary transition-colors">41</button><button class="h-12 border-2 border-primary bg-primary text-on-primary rounded-DEFAULT flex items-center justify-center font-body-md text-body-md">42</button><button class="h-12 border border-outline-variant rounded-DEFAULT flex items-center justify-center font-body-md text-body-md text-on-surface hover:border-primary transition-colors">43</button><button class="h-12 border border-outline-variant rounded-DEFAULT flex items-center justify-center font-body-md text-body-md text-on-surface hover:border-primary transition-colors">44</button></div><p class="text-label-sm text-on-surface-variant mt-sm">الموديل مقاسه معتدل، اختار مقاسك المعتاد</p>
+</div>
+<!-- Quantity -->
+<div>
+<label class="font-label-md text-label-md text-on-surface block mb-sm">الكمية</label>
+<div class="flex items-center w-32 border border-outline-variant rounded-DEFAULT h-12 bg-surface">
+<button class="w-10 h-full flex items-center justify-center text-on-surface hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-sm">remove</span>
+</button>
+<span class="flex-1 text-center font-body-md text-body-md">1</span>
+<button class="w-10 h-full flex items-center justify-center text-on-surface hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-sm">add</span>
+</button>
+</div>
+</div>
+<hr class="border-outline-variant">
+<!-- Availability & Delivery -->
+<div class="flex flex-col gap-sm"><h4 class="font-label-md text-label-md text-on-surface">التوافر في الفروع</h4><div class="flex items-center justify-between p-sm bg-surface rounded-DEFAULT border border-outline-variant"><div class="flex items-center gap-xs text-on-surface"><span class="material-symbols-outlined text-on-surface-variant">store</span><span class="font-body-md text-body-md">فرع شارع المركز</span></div><span class="font-label-sm text-label-sm text-on-primary-container bg-surface-container px-2 py-1 rounded">متوفر</span></div><div class="flex items-center justify-between p-sm bg-surface rounded-DEFAULT border border-outline-variant"><div class="flex items-center gap-xs text-on-surface"><span class="material-symbols-outlined text-on-surface-variant">store</span><span class="font-body-md text-body-md">فرع شارع الشهيد المغربي</span></div><span class="font-label-sm text-label-sm text-secondary bg-secondary-fixed px-2 py-1 rounded">متوفر، آخر قطعتين</span></div></div>
+<div class="flex items-start gap-sm p-md bg-surface-container-low rounded-lg mt-base"><span class="material-symbols-outlined text-on-surface-variant">local_shipping</span><div class="flex flex-col"><span class="font-label-md text-label-md text-on-surface">متاح للتوصيل لجميع المحافظات</span><span class="font-body-md text-body-md text-on-surface-variant">التوصيل خلال 2–5 أيام عمل</span></div></div>
+</div>
+<!-- Footer Actions -->
+<div class="p-md border-t border-outline-variant bg-surface-bright mt-auto"><div class="flex flex-col gap-sm"><button class="w-full h-12 bg-primary text-on-primary font-label-md text-label-md rounded-DEFAULT hover:opacity-90 transition-opacity flex items-center justify-center gap-xs"><span class="">أضف إلى السلة — 2,700 ج.م</span><span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">shopping_cart</span></button><button class="w-full h-12 border border-primary text-primary font-label-md text-label-md rounded-DEFAULT hover:bg-surface-container-low transition-colors">اشترِ الآن</button></div></div>
+</div>
+
+
+</body></html>

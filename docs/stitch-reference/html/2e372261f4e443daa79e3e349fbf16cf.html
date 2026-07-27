@@ -1,0 +1,201 @@
+<!DOCTYPE html><html dir="rtl" lang="ar"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Chatbot - Product Recommendations</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                            "surface-bright": "#f9f9f9",
+                            "on-secondary": "#ffffff",
+                            "on-tertiary-fixed-variant": "#474747",
+                            "on-secondary-fixed": "#321200",
+                            "on-primary": "#ffffff",
+                            "tertiary-fixed-dim": "#c6c6c6",
+                            "on-error": "#ffffff",
+                            "inverse-surface": "#303030",
+                            "tertiary-fixed": "#e2e2e2",
+                            "secondary": "#934b19",
+                            "primary": "#000000",
+                            "on-background": "#1b1b1b",
+                            "on-surface-variant": "#4c4546",
+                            "surface": "#f9f9f9",
+                            "on-error-container": "#93000a",
+                            "inverse-primary": "#c6c6c6",
+                            "tertiary": "#000000",
+                            "on-primary-fixed": "#1b1b1b",
+                            "surface-container-lowest": "#ffffff",
+                            "surface-container-high": "#e8e8e8",
+                            "primary-container": "#1b1b1b",
+                            "primary-fixed-dim": "#c6c6c6",
+                            "on-tertiary-fixed": "#1b1b1b",
+                            "error": "#ba1a1a",
+                            "primary-fixed": "#e2e2e2",
+                            "on-tertiary": "#ffffff",
+                            "surface-dim": "#dadada",
+                            "surface-variant": "#e2e2e2",
+                            "surface-tint": "#5e5e5e",
+                            "outline": "#7e7576",
+                            "on-primary-fixed-variant": "#474747",
+                            "surface-container-low": "#f3f3f3",
+                            "surface-container": "#eeeeee",
+                            "outline-variant": "#cfc4c5",
+                            "on-primary-container": "#848484",
+                            "inverse-on-surface": "#f1f1f1",
+                            "background": "#f9f9f9",
+                            "error-container": "#ffdad6",
+                            "secondary-fixed": "#ffdbc9",
+                            "on-tertiary-container": "#848484",
+                            "on-secondary-container": "#783603",
+                            "surface-container-highest": "#e2e2e2",
+                            "on-secondary-fixed-variant": "#753401",
+                            "on-surface": "#1b1b1b",
+                            "secondary-container": "#ffa26a",
+                            "tertiary-container": "#1b1b1b",
+                            "secondary-fixed-dim": "#ffb68c"
+                    },
+                    "borderRadius": {
+                            "DEFAULT": "0.125rem",
+                            "lg": "0.25rem",
+                            "xl": "0.5rem",
+                            "full": "0.75rem"
+                    },
+                    "spacing": {
+                            "xs": "4px",
+                            "lg": "48px",
+                            "sm": "12px",
+                            "container-max": "1280px",
+                            "margin-desktop": "auto",
+                            "md": "24px",
+                            "margin-mobile": "16px",
+                            "xl": "64px",
+                            "gutter-mobile": "16px",
+                            "base": "8px",
+                            "gutter-desktop": "24px"
+                    },
+                    "fontFamily": {
+                            "body-lg": ["Alexandria"],
+                            "label-md": ["Alexandria"],
+                            "headline-lg": ["Alexandria"],
+                            "body-md": ["Alexandria"],
+                            "label-sm": ["Alexandria"],
+                            "title-lg": ["Alexandria"],
+                            "headline-md": ["Alexandria"],
+                            "headline-lg-mobile": ["Alexandria"],
+                            "display-lg": ["Alexandria"]
+                    },
+                    "fontSize": {
+                            "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                            "label-md": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                            "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                            "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                            "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                            "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "500"}],
+                            "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                            "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                            "display-lg": ["40px", {"lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        /* Hide scrollbar for Chrome, Safari and Opera */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        /* Hide scrollbar for IE, Edge and Firefox */
+        .no-scrollbar {
+            -ms-overflow-style: none;  /* IE and Edge */
+            scrollbar-width: none;  /* Firefox */
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex flex-col">
+<!-- Top Navigation Bar -->
+<header class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto h-xl bg-surface dark:bg-surface border-b border-outline-variant flat no shadows md:flex hidden">
+<div class="flex items-center gap-md">
+<span class="font-display-lg text-display-lg font-bold text-primary dark:text-primary-fixed">Eldawody</span>
+<nav class="flex gap-md ml-lg">
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors font-title-lg text-title-lg" href="#">Collections</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors font-title-lg text-title-lg" href="#">Branches</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors font-title-lg text-title-lg" href="#">About</a>
+</nav>
+</div>
+<div class="flex items-center gap-sm">
+<button class="text-primary dark:text-primary-fixed scale-95 active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+<button class="text-primary dark:text-primary-fixed scale-95 active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+</button>
+<button class="text-primary dark:text-primary-fixed scale-95 active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+</button>
+<button class="text-primary dark:text-primary-fixed scale-95 active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+</button>
+</div>
+</header>
+<!-- Mobile Header (Minimal for Chat) -->
+<header class="md:hidden flex items-center justify-between px-margin-mobile h-xl border-b border-outline-variant bg-surface sticky top-0 z-10">
+<button class="text-on-surface p-sm scale-95 active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<span class="font-title-lg text-title-lg text-primary">المساعد الشخصي</span>
+<button class="text-on-surface p-sm scale-95 active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="more_vert">more_vert</span>
+</button>
+</header>
+<!-- Main Chat Content Area -->
+<main class="flex-grow flex flex-col p-margin-mobile gap-lg overflow-y-auto pb-[120px] max-w-[600px] mx-auto w-full">
+<!-- Assistant Message -->
+<div class="flex gap-sm items-end w-full">
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-primary" data-icon="smart_toy">smart_toy</span>
+</div>
+<div class="bg-surface-container-low text-on-surface rounded-2xl rounded-br-none p-md max-w-[85%] shadow-[0px_4px_20px_rgba(0,0,0,0.04)] border border-outline-variant">
+<p class="font-body-md text-body-md">
+                    بناءً على استخدامك وميزانيتك ومقاس 42، دول أنسب اختيارات ليك 👌
+                </p>
+</div>
+</div>
+<!-- Horizontally Scrollable Product Cards -->
+<div class="flex overflow-x-auto gap-md no-scrollbar pb-sm snap-x snap-mandatory -mx-margin-mobile px-margin-mobile">
+<!-- Product Card 1 -->
+<div class="snap-center shrink-0 w-[240px] bg-surface-container-lowest rounded-xl border border-outline-variant overflow-hidden flex flex-col shadow-[0px_4px_20px_rgba(0,0,0,0.04)]"><div class="h-[180px] w-full bg-surface-container relative"><img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDaw1CjBFxbLjJUfXbUqJyxjNslGHZLYaroBEwrwZ98oFYgwSe4TO9RVH4n7l17Mv_4O6qUCufEDMDYYk0NrHvMWqeC9ctN-XYawbg-ElcgHerUg1DpNkr_wmp6aLbs0SUAKTwMYgGH7uykaOyFlOkx_FsS1UvrP3iLbzm3WjuGajQCiukfNrzZqwgk-ysUfg_IdaRmh8ViwO8CsocrxInVDKoU8L0y3yk5HJWBjKNjZTfKAwu9ZlWyHg"><div class="absolute top-sm right-sm bg-secondary text-on-secondary px-xs py-[2px] rounded text-label-sm font-label-sm">اختيار مناسب ليك</div><button class="absolute top-sm left-sm w-8 h-8 rounded-full bg-surface-container-lowest/80 flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors backdrop-blur-sm"><span class="material-symbols-outlined text-[18px]">favorite</span></button></div><div class="p-sm flex flex-col flex-grow"><h3 class="font-label-md text-label-md text-on-surface mb-xs">حذاء كاجوال رجالي أسود</h3><p class="font-label-sm text-label-sm text-outline mb-xs">المقاسات: 41-44</p><p class="font-title-lg text-title-lg text-secondary mb-sm mt-auto">2,700 ج.م</p><div class="flex items-center gap-xs mb-md"><span class="material-symbols-outlined text-outline text-[16px]">storefront</span><span class="font-label-sm text-label-sm text-outline">متوفر في الفرعين</span></div><button class="w-full py-xs px-sm bg-primary text-on-primary rounded font-label-md text-label-md hover:bg-on-surface transition-colors">اختيار المقاس</button></div></div>
+<!-- Product Card 2 -->
+<div class="snap-center shrink-0 w-[240px] bg-surface-container-lowest rounded-xl border border-outline-variant overflow-hidden flex flex-col shadow-[0px_4px_20px_rgba(0,0,0,0.04)]"><div class="h-[180px] w-full bg-surface-container relative"><img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPkHL12yNkobfJ2bRPiSlp00Wd_RH6Mj_Y9gVVVLRSJSReJRQvmhptbBycd2OErsXPwnGhl-z5hJSmUd-o2tcuHfU7Ebc2n8gAd2q3mDzjwwD9bPNPvZJ1BCmbGoGGtZMp-SH5L3YCSke3lmJBcFrOXBec-VkOgzGAyHscshy_LQrScWdIRsTkMY8o8XIGHebJpU2o1p-1h90qsTUcS6hxRAM3u3jVyUWx4fqATHvIGPO38mfx1iDmKw"><div class="absolute top-sm right-sm bg-secondary text-on-secondary px-xs py-[2px] rounded text-label-sm font-label-sm">الأكثر طلبًا</div><button class="absolute top-sm left-sm w-8 h-8 rounded-full bg-surface-container-lowest/80 flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors backdrop-blur-sm"><span class="material-symbols-outlined text-[18px]">favorite</span></button></div><div class="p-sm flex flex-col flex-grow"><h3 class="font-label-md text-label-md text-on-surface mb-xs">سنيكرز رجالي مريح كحلي</h3><p class="font-label-sm text-label-sm text-outline mb-xs">المقاسات: 40-44</p><p class="font-title-lg text-title-lg text-secondary mb-sm mt-auto">2,950 ج.م</p><div class="flex items-center gap-xs mb-md"><span class="material-symbols-outlined text-outline text-[16px]">storefront</span><span class="font-label-sm text-label-sm text-outline">متوفر في فرع شارع المركز</span></div><button class="w-full py-xs px-sm bg-primary text-on-primary rounded font-label-md text-label-md hover:bg-on-surface transition-colors">اختيار المقاس</button></div></div>
+<!-- Product Card 3 -->
+<div class="snap-center shrink-0 w-[240px] bg-surface-container-lowest rounded-xl border border-outline-variant overflow-hidden flex flex-col shadow-[0px_4px_20px_rgba(0,0,0,0.04)]"><div class="h-[180px] w-full bg-surface-container relative"><img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfq58pAlkp-YwnXt9WsyiAqpxhWcaJu7AP_UT_gs9TJzp5fmCDBDf1GVfHS-1Xy3ImEdIsUcCPO7A0zd78UoC1wv_ow2d3oI9KvdZdbvEjpc3Je6aA7-aHTTvKjlAaKFVGgVLw72_bX4HUkQ0WECQwc6eXyK9HoPrhCzbf_TXIIFkZlV5-ffNzC5Y5lPS1UKBABuvt4Uo2fxzXMOiAz02l8clwNy02sfiLrV8iGcZO_bT2-Mxpexgjcg"><div class="absolute top-sm right-sm bg-secondary text-on-secondary px-xs py-[2px] rounded text-label-sm font-label-sm">جديد</div><button class="absolute top-sm left-sm w-8 h-8 rounded-full bg-surface-container-lowest/80 flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors backdrop-blur-sm"><span class="material-symbols-outlined text-[18px]">favorite</span></button></div><div class="p-sm flex flex-col flex-grow"><h3 class="font-label-md text-label-md text-on-surface mb-xs">كوتشي رجالي رياضي أبيض</h3><p class="font-label-sm text-label-sm text-outline mb-xs">المقاسات: 41-45</p><p class="font-title-lg text-title-lg text-secondary mb-sm mt-auto">3,000 ج.م</p><div class="flex items-center gap-xs mb-md"><span class="material-symbols-outlined text-outline text-[16px]">storefront</span><span class="font-label-sm text-label-sm text-outline">متوفر في الفرعين</span></div><button class="w-full py-xs px-sm bg-primary text-on-primary rounded font-label-md text-label-md hover:bg-on-surface transition-colors">اختيار المقاس</button></div></div>
+</div>
+<!-- Quick Replies -->
+<div class="flex flex-wrap gap-sm mt-auto">
+<button class="py-sm px-md rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface font-label-md text-label-md hover:bg-surface-container transition-colors shadow-[0px_4px_20px_rgba(0,0,0,0.04)]">
+                غيّر اختياراتي
+            </button>
+<button class="py-sm px-md rounded-full border border-outline-variant bg-surface-container-lowest text-on-surface font-label-md text-label-md hover:bg-surface-container transition-colors shadow-[0px_4px_20px_rgba(0,0,0,0.04)]">
+                اعرض اختيارات أكتر
+            </button>
+</div>
+</main>
+<!-- Chat Input Area (Sticky Bottom) -->
+<div class="fixed bottom-0 left-0 w-full bg-surface-container-lowest border-t border-outline-variant p-margin-mobile z-20 pb-md md:hidden">
+<div class="flex items-center gap-sm bg-surface-container-low rounded-full px-md py-sm border border-outline-variant">
+<input class="flex-grow bg-transparent border-none focus:ring-0 text-on-surface font-body-md text-body-md placeholder:text-outline-variant outline-none" dir="rtl" placeholder="اكتب رسالة..." type="text">
+<button class="text-primary p-xs rounded-full hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined" data-icon="send">send</span>
+</button>
+</div>
+</div>
+
+
+
+
+</body></html>

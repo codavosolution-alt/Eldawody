@@ -1,0 +1,241 @@
+<!DOCTYPE html><html dir="rtl" lang="ar"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Checkout - Eldawody</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-container": "#1b1b1b",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed": "#e2e2e2",
+                        "primary-fixed-dim": "#c6c6c6",
+                        "on-primary-fixed": "#1b1b1b",
+                        "surface-container-low": "#f3f3f3",
+                        "surface-bright": "#f9f9f9",
+                        "on-background": "#1b1b1b",
+                        "on-surface-variant": "#4c4546",
+                        "secondary": "#934b19",
+                        "secondary-fixed-dim": "#ffb68c",
+                        "surface-tint": "#5e5e5e",
+                        "inverse-primary": "#c6c6c6",
+                        "surface-dim": "#dadada",
+                        "on-secondary": "#ffffff",
+                        "surface-container-highest": "#e2e2e2",
+                        "surface": "#f9f9f9",
+                        "outline": "#7e7576",
+                        "inverse-surface": "#303030",
+                        "on-error": "#ffffff",
+                        "on-primary-container": "#848484",
+                        "on-primary-fixed-variant": "#474747",
+                        "inverse-on-surface": "#f1f1f1",
+                        "on-primary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "on-tertiary-container": "#848484",
+                        "surface-container-high": "#e8e8e8",
+                        "tertiary": "#000000",
+                        "secondary-fixed": "#ffdbc9",
+                        "on-secondary-fixed-variant": "#753401",
+                        "primary-fixed": "#e2e2e2",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed-dim": "#c6c6c6",
+                        "tertiary-container": "#1b1b1b",
+                        "on-secondary-container": "#783603",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container": "#eeeeee",
+                        "on-tertiary-fixed": "#1b1b1b",
+                        "primary": "#000000",
+                        "surface-variant": "#e2e2e2",
+                        "background": "#f9f9f9",
+                        "secondary-container": "#ffa26a",
+                        "on-surface": "#1b1b1b",
+                        "outline-variant": "#cfc4c5",
+                        "on-secondary-fixed": "#321200",
+                        "on-error-container": "#93000a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "xs": "4px",
+                        "lg": "48px",
+                        "gutter-mobile": "16px",
+                        "base": "8px",
+                        "xl": "64px",
+                        "container-max": "1280px",
+                        "margin-mobile": "16px",
+                        "sm": "12px",
+                        "margin-desktop": "auto",
+                        "md": "24px",
+                        "gutter-desktop": "24px"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Alexandria"],
+                        "label-md": ["Alexandria"],
+                        "body-lg": ["Alexandria"],
+                        "headline-lg": ["Alexandria"],
+                        "display-lg": ["Alexandria"],
+                        "headline-lg-mobile": ["Alexandria"],
+                        "headline-md": ["Alexandria"],
+                        "body-md": ["Alexandria"],
+                        "title-lg": ["Alexandria"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "display-lg": ["40px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "500" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Alexandria', sans-serif; background-color: #f9f9f9; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .ambient-shadow { box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.04); }
+    </style>
+</head>
+<body class="text-on-background bg-background min-h-screen flex flex-col">
+<!-- Header (Simplified Transactional) -->
+<header class="w-full bg-surface-container-low border-b border-outline-variant py-md">
+<div class="max-w-container-max mx-auto px-gutter-desktop flex justify-center items-center">
+<span class="text-title-lg font-title-lg font-bold text-primary">Eldawody</span>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow w-full max-w-container-max mx-auto px-gutter-desktop py-xl">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-xl">
+<!-- Left Column: Order Summary (Sticky) -->
+<div class="lg:col-span-4 order-2 lg:order-1">
+<div class="sticky top-xl bg-surface-container-low rounded-lg p-md border border-outline-variant ambient-shadow">
+<h2 class="text-title-lg font-title-lg mb-md text-primary">ملخص الطلب</h2>
+<!-- Items -->
+<div class="flex flex-col gap-md mb-md pb-md border-b border-outline-variant">
+<!-- Item 1 -->
+<div class="flex items-center gap-sm">
+<div class="w-16 h-16 rounded overflow-hidden bg-surface-variant flex-shrink-0">
+<img alt="لوفر رجالي مريح بيج" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLsbc4lYnFH1JwMgGZltsthqJHXJaEJJO-Tcg5sDXtiiZLH9PCqD3MnC8BWWwECUEcBaHUTh4frVajFydw3MpX__ygeJjssuwdrvCoRJUofp7U3jX2J9ohj8RIrlgjN3pDH21mxHLg9icNDKRCsye773nQ4roeSuJxmeAYk3d8FBH2RaV2wcq7itMUg0j1pvmILDP6u2W27IVMVh2EPCSVbO77xnzvhzfYIsGCZcr2UHB9YMQcoiQmtErmxC">
+</div>
+<div class="flex-grow">
+<p class="text-label-md font-label-md text-on-surface">لوفر رجالي مريح بيج</p>
+<p class="text-label-sm font-label-sm text-on-surface-variant">المقاس: 42 | الكمية: 1</p>
+</div>
+<div class="text-left">
+<p class="text-label-md font-label-md text-secondary">2,450 ج.م</p>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="flex items-center gap-sm">
+<div class="w-16 h-16 rounded overflow-hidden bg-surface-variant flex-shrink-0">
+<img alt="كوتشي رجالي رياضي أبيض" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLtCGLGtvd6GvFUlIln24KF0KSH0Ku0WzwmwivaBpXUBNtQKqAsWedhCj9z5IQzl_dgAvy0rTVuLY10N8PRU2vtHqcs6rFQc0SG1Mnqo7SRB9J07_jWPT6f-KmoQg2EILiQ8Fd8eswoKRS69pCDGZN2tvdgUaYhleDSOGasotgeUAVXKUL4uWR3pU0f5vXefSmCMdsdV1YUYU20K_tNTaiJT1fESjM2yVx6KV0CZVKnlaeQO_bde_U6sfFUs">
+</div>
+<div class="flex-grow">
+<p class="text-label-md font-label-md text-on-surface">كوتشي رجالي رياضي أبيض</p>
+<p class="text-label-sm font-label-sm text-on-surface-variant">المقاس: 42 | الكمية: 1</p>
+</div>
+<div class="text-left">
+<p class="text-label-md font-label-md text-secondary">3,000 ج.م</p>
+</div>
+</div>
+</div>
+<!-- Totals -->
+<div class="flex flex-col gap-sm mb-lg">
+<div class="flex justify-between items-center text-body-md font-body-md text-on-surface-variant">
+<span class="">المنتجات</span>
+<span class="">5,450 ج.م</span>
+</div>
+<div class="flex justify-between items-center text-body-md font-body-md text-on-surface-variant"><span class="">الشحن</span><span class="">يُحدد في الخطوة التالية</span></div>
+<div class="flex justify-between items-center text-title-lg font-title-lg text-primary pt-sm border-t border-outline-variant"><span class="">الإجمالي الحالي</span><span class="">5,450 ج.م</span></div>
+</div>
+</div>
+</div>
+<!-- Right Column: Form (Main RTL form) -->
+<div class="lg:col-span-8 order-1 lg:order-2">
+<!-- Breadcrumbs/Steps -->
+<div class="flex items-center gap-sm mb-lg text-label-md font-label-md">
+<span class="text-primary border-b-2 border-primary pb-1">1. بياناتك</span>
+<span class="material-symbols-outlined text-outline-variant text-sm" style="font-size: 16px;">chevron_left</span>
+<span class="text-on-surface-variant">2. التوصيل</span>
+<span class="material-symbols-outlined text-outline-variant text-sm" style="font-size: 16px;">chevron_left</span>
+<span class="text-on-surface-variant">3. الدفع</span>
+</div>
+<h1 class="text-headline-lg font-headline-lg mb-md text-primary">بيانات الاتصال</h1>
+<p class="text-body-md font-body-md text-on-surface-variant mb-lg">يرجى إدخال بياناتك للمتابعة.</p>
+<form class="flex flex-col gap-md">
+<!-- Full Name -->
+<div class="flex flex-col gap-xs">
+<label class="text-label-md font-label-md text-on-surface" for="fullName">الاسم بالكامل</label>
+<input class="bg-surface-container-low border border-outline-variant rounded p-sm focus:outline-none focus:border-primary text-body-md font-body-md" id="fullName" placeholder="أدخل اسمك بالكامل" type="text" value="أحمد محمد">
+</div>
+<!-- Phone Number -->
+<div class="flex flex-col gap-xs">
+<label class="text-label-md font-label-md text-on-surface" for="phone">رقم الهاتف</label>
+<div class="flex flex-col sm:flex-row gap-sm items-start sm:items-center">
+<input class="bg-surface-container-low border border-outline-variant rounded p-sm focus:outline-none focus:border-primary text-body-md font-body-md w-full text-right sm:text-left" dir="ltr" id="phone" placeholder="01X XXXX XXXX" type="tel" value="01012345678">
+<label class="flex items-center gap-xs cursor-pointer text-label-sm font-label-sm text-on-surface-variant whitespace-nowrap mt-2 sm:mt-0">
+<input checked="" class="rounded border-outline-variant text-primary focus:ring-primary w-4 h-4" type="checkbox">
+<span class="">نفس الرقم على واتساب</span>
+</label>
+</div>
+</div>
+<!-- Email -->
+<div class="flex flex-col gap-xs">
+<label class="text-label-md font-label-md text-on-surface" for="email">البريد الإلكتروني (اختياري)</label>
+<input class="bg-surface-container-low border border-outline-variant rounded p-sm focus:outline-none focus:border-primary text-body-md font-body-md text-right sm:text-left" dir="ltr" id="email" placeholder="example@email.com" type="email" value="ahmed.mahmoud@example.com">
+</div>
+<!-- Save Data Checkbox -->
+<label class="flex items-center gap-sm cursor-pointer mt-sm">
+<input checked="" class="rounded border-outline-variant text-primary focus:ring-primary w-5 h-5" type="checkbox">
+<span class="text-body-md font-body-md text-on-surface">حفظ هذه البيانات للمرات القادمة</span>
+</label>
+<!-- CTA -->
+<div class="mt-xl flex justify-end">
+<button class="bg-primary text-on-primary text-label-md font-label-md py-sm px-xl rounded hover:bg-surface-tint transition-colors w-full sm:w-auto" type="button">
+                            متابعة لطريقة الاستلام
+                        </button>
+</div>
+</form>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-highest mt-lg w-full px-gutter-desktop py-xl max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-4 gap-md">
+<div class="flex flex-col gap-sm">
+<span class="text-headline-md font-headline-md text-primary mb-sm">Eldawody</span>
+<p class="text-body-md font-body-md text-on-surface-variant">© 2026 Eldawody. جميع الحقوق محفوظة.</p>
+</div>
+<div class="flex flex-col gap-sm">
+<span class="text-label-md font-label-md text-primary font-bold mb-xs">الأقسام</span>
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Classic</a>
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Genuine Leather</a>
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Loafers</a>
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Casual</a>
+</div>
+<div class="flex flex-col gap-sm">
+<span class="text-label-md font-label-md text-primary font-bold mb-xs">الفروع</span>
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-secondary transition-colors flex items-center gap-xs" href="#"><span class="material-symbols-outlined text-sm" style="font-size: 16px;">location_on</span>دسوق – شارع المركز</a>
+<a class="text-label-md font-label-md text-on-surface-variant hover:text-secondary transition-colors flex items-center gap-xs" href="#"><span class="material-symbols-outlined text-sm" style="font-size: 16px;">location_on</span>دسوق – شارع الشهيد المغربي</a>
+</div>
+<div class="flex flex-col gap-sm"><span class="text-label-md font-label-md text-primary font-bold mb-xs">من نحن</span><a class="text-label-md font-label-md text-on-surface-variant hover:text-secondary transition-colors" href="#">تواصل معنا</a></div>
+</footer>
+
+
+
+
+</body></html>

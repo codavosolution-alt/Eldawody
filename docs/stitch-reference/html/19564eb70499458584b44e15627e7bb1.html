@@ -1,0 +1,266 @@
+<!DOCTYPE html><html class="light" dir="rtl" lang="ar"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Eldawody - Order Tracking</title>
+<!-- Google Fonts: Alexandria -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@100..900&amp;display=swap" rel="stylesheet">
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24;
+        }
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "primary-container": "#1b1b1b",
+                      "error-container": "#ffdad6",
+                      "tertiary-fixed": "#e2e2e2",
+                      "primary-fixed-dim": "#c6c6c6",
+                      "on-primary-fixed": "#1b1b1b",
+                      "surface-container-low": "#f3f3f3",
+                      "surface-bright": "#f9f9f9",
+                      "on-background": "#1b1b1b",
+                      "on-surface-variant": "#4c4546",
+                      "secondary": "#934b19",
+                      "secondary-fixed-dim": "#ffb68c",
+                      "surface-tint": "#5e5e5e",
+                      "inverse-primary": "#c6c6c6",
+                      "surface-dim": "#dadada",
+                      "on-secondary": "#ffffff",
+                      "surface-container-highest": "#e2e2e2",
+                      "surface": "#f9f9f9",
+                      "outline": "#7e7576",
+                      "inverse-surface": "#303030",
+                      "on-error": "#ffffff",
+                      "on-primary-container": "#848484",
+                      "on-primary-fixed-variant": "#474747",
+                      "inverse-on-surface": "#f1f1f1",
+                      "on-primary": "#ffffff",
+                      "error": "#ba1a1a",
+                      "on-tertiary-fixed-variant": "#474747",
+                      "on-tertiary-container": "#848484",
+                      "surface-container-high": "#e8e8e8",
+                      "tertiary": "#000000",
+                      "secondary-fixed": "#ffdbc9",
+                      "on-secondary-fixed-variant": "#753401",
+                      "primary-fixed": "#e2e2e2",
+                      "on-tertiary": "#ffffff",
+                      "tertiary-fixed-dim": "#c6c6c6",
+                      "tertiary-container": "#1b1b1b",
+                      "on-secondary-container": "#783603",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-container": "#eeeeee",
+                      "on-tertiary-fixed": "#1b1b1b",
+                      "primary": "#000000",
+                      "surface-variant": "#e2e2e2",
+                      "background": "#f9f9f9",
+                      "secondary-container": "#ffa26a",
+                      "on-surface": "#1b1b1b",
+                      "outline-variant": "#cfc4c5",
+                      "on-secondary-fixed": "#321200",
+                      "on-error-container": "#93000a"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "xs": "4px",
+                      "lg": "48px",
+                      "gutter-mobile": "16px",
+                      "base": "8px",
+                      "xl": "64px",
+                      "container-max": "1280px",
+                      "margin-mobile": "16px",
+                      "sm": "12px",
+                      "margin-desktop": "auto",
+                      "md": "24px",
+                      "gutter-desktop": "24px"
+              },
+              "fontFamily": {
+                      "label-sm": ["Alexandria"],
+                      "label-md": ["Alexandria"],
+                      "body-lg": ["Alexandria"],
+                      "headline-lg": ["Alexandria"],
+                      "display-lg": ["Alexandria"],
+                      "headline-lg-mobile": ["Alexandria"],
+                      "headline-md": ["Alexandria"],
+                      "body-md": ["Alexandria"],
+                      "title-lg": ["Alexandria"]
+              },
+              "fontSize": {
+                      "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                      "label-md": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                      "display-lg": ["40px", {"lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                      "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "500"}]
+              }
+            }
+          }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background min-h-screen pb-24 font-body-md">
+<!-- Top Navigation Placeholder (Hidden Nav, Show App Bar) -->
+<header class="sticky top-0 z-40 bg-background border-b border-outline-variant px-gutter-mobile py-sm flex justify-between items-center shadow-[0px_4px_20px_rgba(0,0,0,0.02)]">
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<h1 class="font-headline-md text-headline-md text-primary font-bold">تتبع الطلب</h1>
+<div class="w-10"></div> <!-- Spacer for centering -->
+</header>
+<main class="px-gutter-mobile py-md flex flex-col gap-lg max-w-container-max mx-auto">
+<!-- Tracking Form -->
+<section class="bg-surface p-md rounded-xl border border-outline-variant flex flex-col gap-md">
+<h2 class="font-title-lg text-title-lg">تابع طلبك</h2>
+<div class="flex flex-col gap-sm">
+<div>
+<label class="font-label-md text-label-md text-on-surface-variant mb-xs block">رقم الطلب</label>
+<input class="w-full bg-surface-container-low border border-outline-variant rounded-DEFAULT px-sm py-sm focus:border-primary focus:ring-0 transition-colors font-body-md" placeholder="مثال: ED-12345" type="text" value="ED-10482">
+</div>
+<div>
+<label class="font-label-md text-label-md text-on-surface-variant mb-xs block">رقم الهاتف</label>
+<input class="w-full bg-surface-container-low border border-outline-variant rounded-DEFAULT px-sm py-sm focus:border-primary focus:ring-0 transition-colors font-body-md text-left" dir="ltr" placeholder="01xxxxxxxxx" type="tel" value="010xxxxxxx">
+</div>
+<button class="w-full bg-primary text-on-primary font-label-md text-label-md py-sm rounded-DEFAULT hover:opacity-90 transition-opacity mt-xs">عرض حالة الطلب</button>
+</div>
+</section>
+<!-- Order Result: ED-10482 -->
+<section class="flex flex-col gap-md">
+<!-- Status Card -->
+<div class="bg-surface border border-outline-variant rounded-xl p-md flex justify-between items-center shadow-[0px_4px_20px_rgba(0,0,0,0.04)]">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">الطلب #ED-10482</span>
+<span class="font-headline-md text-headline-md-mobile text-secondary mt-xs">جارٍ التجهيز</span>
+</div>
+<div class="w-12 h-12 bg-secondary-container/20 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary" data-icon="inventory_2">inventory_2</span>
+</div>
+</div>
+<!-- Details List -->
+<div class="bg-surface border border-outline-variant rounded-xl p-md flex flex-col gap-sm">
+<div class="flex justify-between items-center py-xs border-b border-outline-variant last:border-0">
+<span class="font-body-md text-on-surface-variant">تاريخ الطلب</span>
+<span class="font-label-md text-label-md">٢٥ يوليو ٢٠٢٦</span>
+</div>
+<div class="flex justify-between items-center py-xs border-b border-outline-variant last:border-0">
+<span class="font-body-md text-on-surface-variant">الموعد المتوقع</span>
+<span class="font-label-md text-label-md">خلال ٢–٥ أيام عمل</span>
+</div>
+<div class="flex justify-between items-center py-xs border-b border-outline-variant last:border-0">
+<span class="font-body-md text-on-surface-variant">رقم التواصل</span>
+<span class="font-label-md text-label-md" dir="ltr">01012345678</span>
+</div>
+<div class="flex flex-col py-xs border-b border-outline-variant last:border-0 gap-xs">
+<span class="font-body-md text-on-surface-variant">عنوان التوصيل</span>
+<span class="font-label-md text-label-md">القاهرة، مدينة نصر، ١٢ شارع الطيران، مبنى ٤٥، الدور ٣، شقة ١٢</span>
+</div>
+<div class="flex justify-between items-center py-xs border-b border-outline-variant last:border-0"><span class="font-body-md text-on-surface-variant">المنتجات</span><span class="font-label-md text-label-md">٥,٤٥٠ ج.م</span></div><div class="flex justify-between items-center py-xs border-b border-outline-variant last:border-0"><span class="font-body-md text-on-surface-variant">الشحن</span><span class="font-label-md text-label-md">٦٥ ج.م</span></div><div class="flex justify-between items-center py-xs border-b border-outline-variant last:border-0 mt-xs"><span class="font-body-md text-on-surface-variant">الإجمالي</span><span class="font-title-lg text-title-lg font-bold">٥,٥١٥ ج.م</span></div>
+</div>
+<!-- Vertical Timeline -->
+<div class="bg-surface border border-outline-variant rounded-xl p-md">
+<h3 class="font-title-lg text-title-lg mb-md">مسار الطلب</h3>
+<div class="flex flex-col relative">
+<!-- Timeline Line -->
+<div class="absolute right-6 top-6 bottom-6 w-0.5 bg-surface-container-high z-0"></div>
+<div class="absolute right-6 top-6 h-1/2 w-0.5 bg-primary z-0"></div> <!-- Active Progress Line -->
+<!-- Step 1: Received -->
+<div class="flex items-start gap-md mb-md relative z-10">
+<div class="w-12 h-12 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0 border-4 border-surface shadow-sm">
+<span class="material-symbols-outlined text-[20px]" data-icon="check">check</span>
+</div>
+<div class="flex flex-col pt-xs">
+<span class="font-label-md text-label-md">تم استلام الطلب</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">١٥ أكتوبر - ١٠:٠٠ ص</span>
+</div>
+</div>
+<!-- Step 2: Confirmed -->
+<div class="flex items-start gap-md mb-md relative z-10">
+<div class="w-12 h-12 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0 border-4 border-surface shadow-sm">
+<span class="material-symbols-outlined text-[20px]" data-icon="check">check</span>
+</div>
+<div class="flex flex-col pt-xs">
+<span class="font-label-md text-label-md">جارٍ تأكيد الطلب</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">١٥ أكتوبر - ١١:٣٠ ص</span>
+</div>
+</div>
+<!-- Step 3: Preparing (Active) -->
+<div class="flex items-start gap-md mb-md relative z-10">
+<div class="w-12 h-12 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0 border-4 border-surface shadow-sm ring-2 ring-secondary/20">
+<span class="material-symbols-outlined text-[20px] animate-pulse" data-icon="package">package</span>
+</div>
+<div class="flex flex-col pt-xs">
+<span class="font-title-lg text-title-lg text-secondary">جارٍ التجهيز</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">يتم تجهيز طلبك في المستودع</span>
+</div>
+</div>
+<!-- Step 4: Out for Delivery (Upcoming) -->
+<div class="flex items-start gap-md mb-md relative z-10">
+<div class="w-12 h-12 rounded-full bg-surface-container text-on-surface-variant flex items-center justify-center shrink-0 border-4 border-surface">
+<span class="material-symbols-outlined text-[20px]" data-icon="local_shipping">local_shipping</span>
+</div>
+<div class="flex flex-col pt-xs opacity-50">
+<span class="font-label-md text-label-md">خرج للتوصيل</span>
+</div>
+</div>
+<!-- Step 5: Delivered (Upcoming) -->
+<div class="flex items-start gap-md relative z-10">
+<div class="w-12 h-12 rounded-full bg-surface-container text-on-surface-variant flex items-center justify-center shrink-0 border-4 border-surface">
+<span class="material-symbols-outlined text-[20px]" data-icon="home">home</span>
+</div>
+<div class="flex flex-col pt-xs opacity-50">
+<span class="font-label-md text-label-md">تم التسليم</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Support Actions -->
+<div class="grid grid-cols-1 gap-sm mt-sm">
+<a class="bg-[#25D366]/10 text-[#075E54] border border-[#25D366]/30 flex items-center justify-center gap-sm py-sm rounded-DEFAULT font-label-md text-label-md hover:bg-[#25D366]/20 transition-colors" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="chat">chat</span>
+                    تواصل عبر واتساب (01299971018)
+                </a>
+<div class="grid grid-cols-2 gap-sm">
+<button class="bg-surface border border-outline-variant text-primary flex items-center justify-center gap-sm py-sm rounded-DEFAULT font-label-md text-label-md hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[18px]" data-icon="help">help</span>
+                        طلب مساعدة
+                    </button>
+<button class="bg-surface border border-outline-variant text-primary flex items-center justify-center gap-sm py-sm rounded-DEFAULT font-label-md text-label-md hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[18px]" data-icon="policy">policy</span>
+                        الاسترجاع
+                    </button>
+</div>
+</div>
+</section>
+<section class="flex flex-col gap-md mt-md"><h3 class="font-title-lg text-title-lg">منتجات مقترحة</h3><div class="grid grid-cols-2 gap-sm"><div class="bg-surface rounded-xl border border-outline-variant overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/AP1WRLsbc4lYnFH1JwMgGZltsthqJHXJaEJJO-Tcg5sDXtiiZLH9PCqD3MnC8BWWwECUEcBaHUTh4frVajFydw3MpX__ygeJjssuwdrvCoRJUofp7U3jX2J9ohj8RIrlgjN3pDH21mxHLg9icNDKRCsye773nQ4roeSuJxmeAYk3d8FBH2RaV2wcq7itMUg0j1pvmILDP6u2W27IVMVh2EPCSVbO77xnzvhzfYIsGCZcr2UHB9YMQcoiQmtErmxC" alt="Beige Loafers" class="w-full h-40 object-cover"><div class="p-sm"><p class="font-label-md text-label-md">حذاء لوفر بيج</p></div></div><div class="bg-surface rounded-xl border border-outline-variant overflow-hidden"><img src="https://lh3.googleusercontent.com/aida/AP1WRLtCGLGtvd6GvFUlIln24KF0KSH0Ku0WzwmwivaBpXUBNtQKqAsWedhCj9z5IQzl_dgAvy0rTVuLY10N8PRU2vtHqcs6rFQc0SG1Mnqo7SRB9J07_jWPT6f-KmoQg2EILiQ8Fd8eswoKRS69pCDGZN2tvdgUaYhleDSOGasotgeUAVXKUL4uWR3pU0f5vXefSmCMdsdV1YUYU20K_tNTaiJT1fESjM2yVx6KV0CZVKnlaeQO_bde_U6sfFUs" alt="White Sneakers" class="w-full h-40 object-cover"><div class="p-sm"><p class="font-label-md text-label-md">حذاء رياضي أبيض</p></div></div></div><div class="text-center py-md border-t border-outline-variant mt-md"><p class="font-label-sm text-label-sm text-on-surface-variant">© ٢٠٢٦ Eldawody. جميع الحقوق محفوظة.</p></div></section></main>
+<!-- Bottom Nav Bar (Shared Component Semantic Interpretation) -->
+<!-- The user is in a focused journey (Tracking), but standard bottom nav is requested for global presence -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-gutter-mobile py-base md:hidden bg-surface dark:bg-surface-container border-t border-outline-variant shadow-sm"><a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-tertiary-container hover:text-primary transition-colors active:bg-surface-container-high dark:active:bg-tertiary-container w-16 h-14 rounded-lg" href="#"><span class="material-symbols-outlined text-[24px]" data-icon="storefront">storefront</span><span class="font-label-sm text-label-sm mt-1">المتجر</span></a><a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-tertiary-container hover:text-primary transition-colors active:bg-surface-container-high dark:active:bg-tertiary-container w-16 h-14 rounded-lg" href="#"><span class="material-symbols-outlined text-[24px]" data-icon="location_on">location_on</span><span class="font-label-sm text-label-sm mt-1">الفروع</span></a><a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-tertiary-container hover:text-primary transition-colors active:bg-surface-container-high dark:active:bg-tertiary-container w-16 h-14 rounded-lg" href="#"><span class="material-symbols-outlined text-[24px]" data-icon="search">search</span><span class="font-label-sm text-label-sm mt-1">البحث</span></a><a class="flex flex-col items-center justify-center text-primary dark:text-secondary-container font-semibold scale-95 transition-transform duration-150 active:bg-surface-container-high dark:active:bg-tertiary-container w-16 h-14 rounded-lg" href="#"><span class="material-symbols-outlined text-[24px] fill" data-icon="person" data-weight="fill">person</span><span class="font-label-sm text-label-sm mt-1">حسابي</span></a></nav>
+
+
+
+
+</body></html>

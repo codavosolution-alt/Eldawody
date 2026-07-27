@@ -1,0 +1,277 @@
+<!DOCTYPE html><html dir="rtl" lang="ar"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Eldawody - فروعنا</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface": "#f9f9f9",
+                        "outline": "#7e7576",
+                        "on-primary-fixed": "#1b1b1b",
+                        "primary-fixed": "#e2e2e2",
+                        "error-container": "#ffdad6",
+                        "surface-container": "#eeeeee",
+                        "on-surface": "#1b1b1b",
+                        "on-background": "#1b1b1b",
+                        "surface-container-high": "#e8e8e8",
+                        "secondary-fixed-dim": "#ffb68c",
+                        "outline-variant": "#cfc4c5",
+                        "on-error": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-container": "#783603",
+                        "secondary": "#934b19",
+                        "on-surface-variant": "#4c4546",
+                        "inverse-primary": "#c6c6c6",
+                        "on-tertiary-fixed": "#1b1b1b",
+                        "surface-dim": "#dadada",
+                        "primary": "#000000",
+                        "surface-variant": "#e2e2e2",
+                        "secondary-fixed": "#ffdbc9",
+                        "tertiary-fixed-dim": "#c6c6c6",
+                        "primary-fixed-dim": "#c6c6c6",
+                        "surface-container-highest": "#e2e2e2",
+                        "on-secondary-fixed-variant": "#753401",
+                        "on-secondary-fixed": "#321200",
+                        "surface-bright": "#f9f9f9",
+                        "background": "#f9f9f9",
+                        "on-tertiary-container": "#848484",
+                        "tertiary-fixed": "#e2e2e2",
+                        "secondary-container": "#ffa26a",
+                        "on-error-container": "#93000a",
+                        "tertiary-container": "#1b1b1b",
+                        "on-primary-fixed-variant": "#474747",
+                        "on-primary": "#ffffff",
+                        "surface-container-low": "#f3f3f3",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "inverse-on-surface": "#f1f1f1",
+                        "primary-container": "#1b1b1b",
+                        "on-tertiary": "#ffffff",
+                        "tertiary": "#000000",
+                        "on-primary-container": "#848484",
+                        "error": "#ba1a1a",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-tint": "#5e5e5e",
+                        "inverse-surface": "#303030"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "md": "24px",
+                        "gutter-mobile": "16px",
+                        "xs": "4px",
+                        "margin-mobile": "16px",
+                        "lg": "48px",
+                        "xl": "64px",
+                        "gutter-desktop": "24px",
+                        "container-max": "1280px",
+                        "base": "8px",
+                        "margin-desktop": "auto",
+                        "sm": "12px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Alexandria"],
+                        "display-lg": ["Alexandria"],
+                        "body-lg": ["Alexandria"],
+                        "headline-md": ["Alexandria"],
+                        "label-sm": ["Alexandria"],
+                        "title-lg": ["Alexandria"],
+                        "label-md": ["Alexandria"],
+                        "headline-lg-mobile": ["Alexandria"],
+                        "body-md": ["Alexandria"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "display-lg": ["40px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "500" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                },
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Alexandria', sans-serif; }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased selection:bg-primary-container selection:text-on-primary-container min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="bg-background border-b border-outline-variant w-full top-0 z-50">
+<div class="flex justify-between items-center w-full px-gutter-desktop max-w-container-max mx-auto h-xl">
+<div class="flex-1 flex justify-start items-center gap-md">
+<nav class="hidden md:flex gap-md">
+<a class="text-on-surface-variant text-label-md font-label-md hover:text-primary transition-colors focus:outline-none" href="#">Collections</a>
+<a class="text-primary text-label-md font-label-md border-b-2 border-primary pb-1 opacity-80 transition-all duration-200 focus:outline-none" href="#">Branches</a>
+<a class="text-on-surface-variant text-label-md font-label-md hover:text-primary transition-colors focus:outline-none" href="#">About</a>
+</nav>
+</div>
+<div class="flex-1 flex justify-center">
+<a class="text-title-lg font-title-lg font-bold text-primary tracking-tight focus:outline-none" href="#"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6A-VjYJGRBnU-SmS6AGUAZMkorHygflOgZCra1KAafJiTfYXMy1vu6EHcwTjXr5Vkb_Uivlh3qgLXHt5IySY0Awyw_pPu3Rin9NslKRnbDVBxl9GntTdvJtep8pOGOEH8fVRzU01cbiyxaHWsIpUmqKNm0Kmggl5Mon7fkTcBbE521caADsgKAcc8KJqHqTRhJQafRCEjskDLHw24d21vkwhiKRr4T5K6yRh0UFayyZSkFI52BxVft22Cmsjd-FoZGo4" alt="Eldawody" class="h-8 w-auto object-contain"></a>
+</div>
+<div class="flex-1 flex justify-end items-center gap-base">
+<button aria-label="favorite" class="w-12 h-12 flex items-center justify-center text-primary hover:bg-surface-container-high rounded-full transition-colors focus:outline-none">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+</button>
+<button aria-label="shopping_cart" class="w-12 h-12 flex items-center justify-center text-primary hover:bg-surface-container-high rounded-full transition-colors focus:outline-none">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+</button>
+<button aria-label="person" class="w-12 h-12 flex items-center justify-center text-primary hover:bg-surface-container-high rounded-full transition-colors focus:outline-none">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow w-full max-w-container-max mx-auto px-gutter-desktop py-xl flex flex-col gap-xl">
+<!-- Header Section -->
+<section class="text-center max-w-3xl mx-auto flex flex-col gap-sm">
+<h1 class="text-display-lg font-display-lg text-primary">فروع Eldawody</h1>
+<p class="text-body-lg font-body-lg text-on-surface-variant">اكتشف فروعنا في مدينة دسوق. نحن دائماً بالقرب منك لتقديم أفضل تشكيلة من الأحذية الجلدية الكلاسيكية والعملية بجودة لا تضاهى.</p>
+</section>
+<!-- Branch Cards Grid -->
+<section class="grid grid-cols-1 md:grid-cols-2 gap-lg">
+<!-- Branch 1: Center St -->
+<article class="bg-surface rounded-xl border border-surface-variant overflow-hidden hover:border-outline transition-colors duration-300 flex flex-col group">
+<div class="h-64 relative bg-surface-container-highest overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A high-quality architectural exterior shot of a premium men's footwear store located on a bustling street in a modern city setting. The store features a sleek black and tan facade with large glass display windows showcasing leather shoes. The lighting is bright and natural, indicating daytime. The scene conveys a sense of traditional craftsmanship mixed with modern retail sophistication, adhering to a masculine, modern corporate aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPMCN4-8dpuIkIVqNV7qTwcVP9v676tZmeZyzMEyMMY0y99vK8KgAk6Ry26tl-oIhZEWaN8Jl0NUbfBrXi6Kh3JYxoOEEGs84bXXn6R53U37no37Y6eS4Ln4vEzOaAiGDrSu7FvduMmyQP3bpTT31reM3a_Wvg7NqAGoj7df1VBnFWcbMVD9YHi_c41O3RnS0nBLTSVbQ2QwnZKJShlwm66tKlvPnVudKQQKZiNVatdoUqByr7vDMB-Q">
+<div class="absolute top-md right-md bg-surface text-primary px-sm py-xs rounded-full border border-surface-variant flex items-center gap-xs shadow-[0px_4px_20px_rgba(0,0,0,0.04)]">
+<span class="material-symbols-outlined text-[16px] text-[#2e7d32]" data-icon="check_circle">check_circle</span>
+<span class="text-label-sm font-label-sm">مفتوح الآن</span>
+</div>
+</div>
+<div class="p-md flex flex-col gap-md flex-grow">
+<div class="flex flex-col gap-xs border-b border-surface-variant pb-md">
+<h2 class="text-headline-md font-headline-md text-primary">فرع شارع المركز</h2>
+<p class="text-body-md font-body-md text-on-surface-variant flex items-start gap-xs">
+<span class="material-symbols-outlined text-outline mt-1" data-icon="location_on">location_on</span>
+                            دسوق، شارع المركز، بجوار البنك الأهلي
+                        </p>
+</div>
+<div class="flex flex-col gap-sm">
+<div class="flex justify-between items-center text-body-md font-body-md text-on-surface-variant">
+<span class="flex items-center gap-xs"><span class="material-symbols-outlined text-outline" data-icon="schedule">schedule</span>ساعات العمل:</span>
+<span class="text-on-surface font-medium">10:00 ص - 11:00 م</span>
+</div>
+<div class="flex justify-between items-center text-body-md font-body-md text-on-surface-variant">
+<span class="flex items-center gap-xs"><span class="material-symbols-outlined text-outline" data-icon="call">call</span>الهاتف:</span>
+<span class="text-on-surface font-medium" dir="ltr">+20 100 123 4567</span>
+</div>
+</div>
+<div class="mt-auto pt-md flex gap-sm">
+<button class="flex-1 bg-primary text-on-primary py-sm px-md rounded-lg text-label-md font-label-md hover:bg-on-surface-variant transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2">
+                            احصل على الاتجاهات
+                        </button>
+<button aria-label="share" class="w-12 h-12 flex items-center justify-center bg-surface-container-high text-primary hover:bg-surface-variant rounded-lg transition-colors focus:outline-none">
+<span class="material-symbols-outlined" data-icon="share">share</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Branch 2: El-Shaheed St -->
+<article class="bg-surface rounded-xl border border-surface-variant overflow-hidden hover:border-outline transition-colors duration-300 flex flex-col group">
+<div class="h-64 relative bg-surface-container-highest overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="An inviting interior view of a high-end men's leather shoe boutique. The store features warm wood shelving, soft spotlighting highlighting the leather textures, and a comfortable seating area for trying on shoes. The color palette is rich browns, blacks, and light gray surfaces. The mood is welcoming, authoritative, and focused on quality craftsmanship, consistent with a premium retail experience." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6mxe7ZcAwN_XRpQnA3yyQKkCwU5jZI_xIDZeJBjIQuUMfkN4K6FO6ZlCWPIIa_hVaHfZ0-hjwH3b6Z0mBNg5PAUJi9V0hjorNbj9TKinQDl62sPgPTPWfo7-teKFrAY8SCEIsr7Sb5BXlaOPYOAM8do1UX3OU0zNYcbUW1M6gsbg-d0q5OTBqhtav2Y0BJumazBePYb-a3eooHuMXi3UJzVOlXKaa33ia2LbBwkU4ObiksGNeJV-KQg">
+<div class="absolute top-md right-md bg-surface text-primary px-sm py-xs rounded-full border border-surface-variant flex items-center gap-xs shadow-[0px_4px_20px_rgba(0,0,0,0.04)]">
+<span class="material-symbols-outlined text-[16px] text-outline" data-icon="info">info</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">يغلق قريباً</span>
+</div>
+</div>
+<div class="p-md flex flex-col gap-md flex-grow">
+<div class="flex flex-col gap-xs border-b border-surface-variant pb-md">
+<h2 class="text-headline-md font-headline-md text-primary">فرع الشهيد المغربي</h2>
+<p class="text-body-md font-body-md text-on-surface-variant flex items-start gap-xs">
+<span class="material-symbols-outlined text-outline mt-1" data-icon="location_on">location_on</span>
+                            دسوق، شارع الشهيد المغربي، أمام صيدلية النور
+                        </p>
+</div>
+<div class="flex flex-col gap-sm">
+<div class="flex justify-between items-center text-body-md font-body-md text-on-surface-variant">
+<span class="flex items-center gap-xs"><span class="material-symbols-outlined text-outline" data-icon="schedule">schedule</span>ساعات العمل:</span>
+<span class="text-on-surface font-medium">10:00 ص - 10:00 م</span>
+</div>
+<div class="flex justify-between items-center text-body-md font-body-md text-on-surface-variant">
+<span class="flex items-center gap-xs"><span class="material-symbols-outlined text-outline" data-icon="call">call</span>الهاتف:</span>
+<span class="text-on-surface font-medium" dir="ltr">+20 100 987 6543</span>
+</div>
+</div>
+<div class="mt-auto pt-md flex gap-sm">
+<button class="flex-1 bg-primary text-on-primary py-sm px-md rounded-lg text-label-md font-label-md hover:bg-on-surface-variant transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2">
+                            احصل على الاتجاهات
+                        </button>
+<button aria-label="share" class="w-12 h-12 flex items-center justify-center bg-surface-container-high text-primary hover:bg-surface-variant rounded-lg transition-colors focus:outline-none">
+<span class="material-symbols-outlined" data-icon="share">share</span>
+</button>
+</div>
+</div>
+</article>
+</section>
+<!-- Services / Comparison Section -->
+<section class="bg-surface-container-low rounded-xl p-lg border border-surface-variant flex flex-col gap-md">
+<h3 class="text-title-lg font-title-lg text-primary border-b border-outline-variant pb-sm">خدمات الفروع</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+<div class="flex items-start gap-md p-md bg-surface rounded-lg border border-surface-variant">
+<div class="w-12 h-12 bg-surface-container-highest rounded-full flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary" data-icon="shopping_bag">shopping_bag</span>
+</div>
+<div>
+<h4 class="text-label-md font-label-md text-primary mb-xs">الاستلام من الفرع</h4>
+<p class="text-body-md font-body-md text-on-surface-variant">تسوق عبر الإنترنت واستلم طلبك من أي فرع مجاناً خلال 24 ساعة.</p>
+</div>
+</div>
+<div class="flex items-start gap-md p-md bg-surface rounded-lg border border-surface-variant">
+<div class="w-12 h-12 bg-surface-container-highest rounded-full flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary" data-icon="inventory">inventory</span>
+</div>
+<div>
+<h4 class="text-label-md font-label-md text-primary mb-xs">التحقق من المخزون</h4>
+<p class="text-body-md font-body-md text-on-surface-variant">يمكنك التأكد من توفر مقاسك واللون المفضل في الفرع الأقرب إليك قبل الزيارة.</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-highest mt-lg w-full">
+<div class="w-full px-gutter-desktop py-xl max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-4 gap-md">
+<div class="flex flex-col gap-md">
+<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1z6g3nQy6ivdMHLwSVKSUBVWf3UmdN3lPyE0w45PG2I6cRKpFD1AfiK6RbLDtcR_UY-uMp06eOfrz-657wdZZGzwIi2qsomib8kwgWmGRtGokwpLPngPioxGmldtlqiIPngHmbr5kjMD4yx0ghTcI6U_f__skNVVEA-a-lzNpDg5ss5k3-rGvJtTX2KvCuTQiUi_DZhv9rglmmm2iqokwdIA1H5Y41x2DEQhBGO3DRScqRmk8dYMQyac0OB0DU5WmblY" alt="Eldawody" class="h-10 w-auto object-contain mb-md">
+<p class="text-body-md font-body-md text-on-surface-variant">© 2024 Eldawody. All rights reserved.</p>
+</div>
+<div class="flex flex-col gap-sm">
+<h4 class="text-label-md font-label-md text-primary mb-xs">تسوق</h4>
+<a class="text-body-md font-body-md text-on-surface-variant hover:text-secondary transition-colors focus:outline-none" href="#">Classic</a>
+<a class="text-body-md font-body-md text-on-surface-variant hover:text-secondary transition-colors focus:outline-none" href="#">Genuine Leather</a>
+<a class="text-body-md font-body-md text-on-surface-variant hover:text-secondary transition-colors focus:outline-none" href="#">Loafers</a>
+<a class="text-body-md font-body-md text-on-surface-variant hover:text-secondary transition-colors focus:outline-none" href="#">Casual</a>
+</div>
+<div class="flex flex-col gap-sm">
+<h4 class="text-label-md font-label-md text-primary mb-xs">الفروع</h4>
+<a class="text-body-md font-body-md text-on-surface-variant hover:text-secondary transition-colors focus:outline-none" href="#">دسوق – شارع المركز</a>
+<a class="text-body-md font-body-md text-on-surface-variant hover:text-secondary transition-colors focus:outline-none" href="#">دسوق – شارع الشهيد المغربي</a>
+</div>
+<div class="flex flex-col gap-sm">
+<h4 class="text-label-md font-label-md text-primary mb-xs">مساعدة</h4>
+<a class="text-body-md font-body-md text-on-surface-variant hover:text-secondary transition-colors focus:outline-none" href="#">Contact Us</a>
+</div>
+</div>
+</footer>
+
+
+
+
+</body></html>

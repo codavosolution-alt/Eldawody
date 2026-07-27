@@ -1,0 +1,365 @@
+<!DOCTYPE html><html class="light" dir="rtl" lang="ar"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>التصنيفات - الداودي</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container-highest": "#e2e2e2",
+                      "error": "#ba1a1a",
+                      "surface-container-high": "#e8e8e8",
+                      "on-surface-variant": "#4c4546",
+                      "primary-fixed-dim": "#c6c6c6",
+                      "surface": "#f9f9f9",
+                      "outline": "#7e7576",
+                      "surface-bright": "#f9f9f9",
+                      "surface-container-lowest": "#ffffff",
+                      "on-tertiary-fixed": "#1b1b1b",
+                      "on-secondary-fixed": "#321200",
+                      "inverse-surface": "#303030",
+                      "background": "#f9f9f9",
+                      "tertiary-fixed-dim": "#c6c6c6",
+                      "secondary-container": "#ffa26a",
+                      "primary": "#000000",
+                      "surface-dim": "#dadada",
+                      "on-surface": "#1b1b1b",
+                      "tertiary": "#000000",
+                      "on-secondary-container": "#783603",
+                      "surface-container-low": "#f3f3f3",
+                      "on-primary-container": "#848484",
+                      "secondary": "#934b19",
+                      "surface-container": "#eeeeee",
+                      "on-primary-fixed-variant": "#474747",
+                      "surface-tint": "#5e5e5e",
+                      "on-secondary-fixed-variant": "#753401",
+                      "on-tertiary-container": "#848484",
+                      "secondary-fixed": "#ffdbc9",
+                      "surface-variant": "#e2e2e2",
+                      "inverse-primary": "#c6c6c6",
+                      "on-error": "#ffffff",
+                      "primary-container": "#1b1b1b",
+                      "secondary-fixed-dim": "#ffb68c",
+                      "on-secondary": "#ffffff",
+                      "tertiary-container": "#1b1b1b",
+                      "on-tertiary": "#ffffff",
+                      "primary-fixed": "#e2e2e2",
+                      "on-tertiary-fixed-variant": "#474747",
+                      "on-error-container": "#93000a",
+                      "error-container": "#ffdad6",
+                      "on-background": "#1b1b1b",
+                      "tertiary-fixed": "#e2e2e2",
+                      "inverse-on-surface": "#f1f1f1",
+                      "on-primary": "#ffffff",
+                      "outline-variant": "#cfc4c5",
+                      "on-primary-fixed": "#1b1b1b"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "margin-desktop": "auto",
+                      "margin-mobile": "16px",
+                      "container-max": "1280px",
+                      "base": "8px",
+                      "xs": "4px",
+                      "gutter-desktop": "24px",
+                      "md": "24px",
+                      "gutter-mobile": "16px",
+                      "sm": "12px",
+                      "xl": "64px",
+                      "lg": "48px"
+              },
+              "fontFamily": {
+                      "label-sm": [
+                              "Alexandria"
+                      ],
+                      "headline-lg": [
+                              "Alexandria"
+                      ],
+                      "label-md": [
+                              "Alexandria"
+                      ],
+                      "title-lg": [
+                              "Alexandria"
+                      ],
+                      "display-lg": [
+                              "Alexandria"
+                      ],
+                      "body-lg": [
+                              "Alexandria"
+                      ],
+                      "headline-lg-mobile": [
+                              "Alexandria"
+                      ],
+                      "body-md": [
+                              "Alexandria"
+                      ],
+                      "headline-md": [
+                              "Alexandria"
+                      ]
+              },
+              "fontSize": {
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "title-lg": [
+                              "20px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "display-lg": [
+                              "40px",
+                              {
+                                      "lineHeight": "52px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+          .material-symbols-outlined {
+              font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+          }
+      </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex flex-col pb-xl md:pb-0">
+<!-- Top Navigation Area -->
+<header class="bg-surface dark:bg-surface border-b border-outline-variant w-full sticky top-0 z-40">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto h-xl">
+<!-- Mobile Menu Icon (hidden on md) -->
+<button class="md:hidden p-sm text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-title-lg">menu</span>
+</button>
+<!-- Brand Logo -->
+<a class="font-display-lg text-display-lg font-bold text-primary dark:text-primary-fixed" href="#">Eldawody</a>
+<!-- Search (Mobile - Right side icon) -->
+<button class="md:hidden p-sm text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-title-lg">search</span>
+</button>
+<!-- Desktop Navigation Links (hidden on mobile) -->
+<nav class="hidden md:flex gap-lg items-center h-full">
+<a class="h-full flex items-center text-primary dark:text-primary-fixed border-b-2 border-primary dark:border-primary-fixed pb-1 font-label-md text-label-md" href="#">المجموعات</a>
+<a class="h-full flex items-center text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors font-label-md text-label-md" href="#">الفروع</a>
+<a class="h-full flex items-center text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors font-label-md text-label-md" href="#">عن Eldawody</a>
+</nav>
+<!-- Trailing Icon Actions (hidden on mobile, replaced by bottom nav mostly) -->
+<div class="hidden md:flex gap-sm items-center">
+<button class="p-sm text-on-surface-variant hover:text-primary transition-colors scale-95 active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-title-lg">favorite</span>
+</button>
+<button class="p-sm text-on-surface-variant hover:text-primary transition-colors scale-95 active:scale-90 transition-transform relative">
+<span class="material-symbols-outlined text-title-lg">shopping_cart</span>
+<span class="absolute top-0 right-0 bg-secondary text-on-secondary rounded-full w-4 h-4 flex items-center justify-center text-[10px] font-bold">0</span>
+</button>
+<button class="p-sm text-on-surface-variant hover:text-primary transition-colors scale-95 active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-title-lg">person</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="flex-grow w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-lg">
+<!-- Page Title -->
+<div class="mb-lg text-center md:text-right">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary mb-xs">التصنيفات</h1>
+<p class="text-on-surface-variant font-body-md text-body-md max-w-2xl mx-auto md:mx-0">استكشف مجموعتنا المختارة بعناية من الأحذية الرجالية.</p>
+</div>
+<!-- Categories Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-mobile md:gap-gutter-desktop">
+<!-- Category: كلاسيك -->
+<a class="group relative overflow-hidden rounded-xl bg-surface-container-low aspect-[4/3] flex items-end p-md transition-transform duration-300 hover:-translate-y-1 hover:shadow-[0px_4px_20px_rgba(0,0,0,0.04)] border border-outline-variant/30" href="#">
+<div class="absolute inset-0 bg-surface-dim/20 z-10 transition-opacity duration-300 group-hover:opacity-0"></div>
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A high-end studio photograph of elegant men's classic leather dress shoes. The shoes are polished to a high shine, resting on a textured dark wood surface. Warm, directional lighting highlights the premium leather grain and fine stitching. The overall mood is sophisticated, masculine, and traditional corporate luxury, matching a light-mode high-contrast aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAuwcVPwpqH514272Iq_uoglnt6X6abkZBuuPwwax7mGUGXTiI2rS387zGSwrXXtFuTxrJKpeCHDC93Ps4AgXwExIq_8DN1-YGJanYrifmyuQXHnlnt3XghfLfiVQlpU5tvYMgXDH-wyudPzPgsrl0zOkdsdHTXmDCwg1CxnBzKa4YKqWYd1-5pgcbEAxdOYhhBV70y1_ZYvqtcXW5V7hpbii262Sk0xf2K8ibt5lJMOviTF_FcsROfw">
+<div class="relative z-20 w-full bg-surface-container-lowest/90 backdrop-blur-sm p-sm rounded-lg border border-outline-variant/20 flex justify-between items-center transform translate-y-0 group-hover:-translate-y-1 transition-all duration-300">
+<h2 class="font-title-lg text-title-lg text-primary">كلاسيك</h2>
+<span class="material-symbols-outlined text-secondary transform group-hover:translate-x-[-4px] transition-transform">arrow_forward</span>
+</div>
+</a>
+<!-- Category: جلد طبيعي -->
+<a class="group relative overflow-hidden rounded-xl bg-surface-container-low aspect-[4/3] flex items-end p-md transition-transform duration-300 hover:-translate-y-1 hover:shadow-[0px_4px_20px_rgba(0,0,0,0.04)] border border-outline-variant/30 md:col-span-2 lg:col-span-1" href="#">
+<div class="absolute inset-0 bg-surface-dim/20 z-10 transition-opacity duration-300 group-hover:opacity-0"></div>
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A close-up, high-resolution lifestyle shot of premium genuine leather men's footwear. The focus is on the rich, tan leather texture and intricate craftsmanship. The setting is a bright, modern artisan workshop with soft, diffused white lighting. The aesthetic is tactile, artisanal, and authentic, emphasizing high-quality materials within a clean, off-white UI context." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBF2W38TsQA41XM6uQRBn5tLWQ2EBWGig9MEF7aM9iO66O-WtviQpGX8s6cRV_HC7duNTDxkZFq-bZsEh-y8e9GjdokcBPSNOh7z0bkP5l8fqBXMsrtpe8pr6XhN3n5eGBfuThs9H838O_Pv4I8vAwzi4HtP3GGyTH8dQUDwpaQ_5dNDa30kI-mgiqjmh9gbTZGI7Vhc2rsTJPbN9mu5_37E6z7hubix3BpFSoGSuzPF6FJw9dkNq_00g">
+<div class="relative z-20 w-full bg-surface-container-lowest/90 backdrop-blur-sm p-sm rounded-lg border border-outline-variant/20 flex justify-between items-center transform translate-y-0 group-hover:-translate-y-1 transition-all duration-300">
+<h2 class="font-title-lg text-title-lg text-primary">جلد طبيعي</h2>
+<span class="material-symbols-outlined text-secondary transform group-hover:translate-x-[-4px] transition-transform">arrow_forward</span>
+</div>
+</a>
+<!-- Category: لوفر وبنص -->
+<a class="group relative overflow-hidden rounded-xl bg-surface-container-low aspect-[4/3] flex items-end p-md transition-transform duration-300 hover:-translate-y-1 hover:shadow-[0px_4px_20px_rgba(0,0,0,0.04)] border border-outline-variant/30" href="#">
+<div class="absolute inset-0 bg-surface-dim/20 z-10 transition-opacity duration-300 group-hover:opacity-0"></div>
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A sophisticated editorial image of men's leather loafers. The shoes are arranged asymmetrically on a light gray concrete plinth against a warm off-white background. Crisp, clean lighting creates subtle ambient shadows. The mood is modern, relaxed yet refined, appealing to adult men seeking smart-casual footwear in a premium retail environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQ66DjtWB1-zKPAk1ew20J_WZXdsxcJjcwWVZaAk2kCPGUvvC1BETNjSJX7-FVN9kpyUI_qbwa3w3nw6yAB-PPr3Rrhf47jw__zItF-U7H0j9mMtgE-pPetaBeLCKlKWCSMScUprt0WassIr0SugOBr_Hnmar_UN9bZa7SW1zRz86onDCdnxBeutFZgYjvtQ2ocB9a3r-ybhBfTokBzRFqGVMuvW-FC5wxXC6ogaveP0hdlJ91ZQGxMg">
+<div class="relative z-20 w-full bg-surface-container-lowest/90 backdrop-blur-sm p-sm rounded-lg border border-outline-variant/20 flex justify-between items-center transform translate-y-0 group-hover:-translate-y-1 transition-all duration-300">
+<h2 class="font-title-lg text-title-lg text-primary">لوفر وبنص</h2>
+<span class="material-symbols-outlined text-secondary transform group-hover:translate-x-[-4px] transition-transform">arrow_forward</span>
+</div>
+</a>
+<!-- Category: كاجوال -->
+<a class="group relative overflow-hidden rounded-xl bg-surface-container-low aspect-[4/3] flex items-end p-md transition-transform duration-300 hover:-translate-y-1 hover:shadow-[0px_4px_20px_rgba(0,0,0,0.04)] border border-outline-variant/30 md:col-span-2 lg:col-span-2" href="#">
+<div class="absolute inset-0 bg-surface-dim/20 z-10 transition-opacity duration-300 group-hover:opacity-0"></div>
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A dynamic product shot of men's casual leather shoes, perhaps desert boots or chukkas, styled on a minimalist set. The environment features subtle neutral tones—light grays and tans—with bright, even studio lighting. The image conveys rugged durability balanced with modern design, perfect for a high-end masculine retail brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1RtWkAB2MSNm0Xei_JY_LznIUTAkNGWS9dbrI-8XJz5ywfUx0_aHqlios3Pt_98MNAAKPCt6Lbl1kTz8OOkLb8UvPTovq1kTH6R6IOO8zv5OKumuAmHlrKsfMFZKMs7-r9GuBupl8K5FKTfnkOmz3NbcZ8zobN3j3PYZwAhHgh6KGJxQW1IBL68CMr4ZKfE_j7RweX9JqXhb8WQBPz8Ksg4BRtGaKCaiQAPdHdAX862POMNiUqg8a2w">
+<div class="relative z-20 w-full bg-surface-container-lowest/90 backdrop-blur-sm p-sm rounded-lg border border-outline-variant/20 flex justify-between items-center transform translate-y-0 group-hover:-translate-y-1 transition-all duration-300">
+<h2 class="font-title-lg text-title-lg text-primary">كاجوال</h2>
+<span class="material-symbols-outlined text-secondary transform group-hover:translate-x-[-4px] transition-transform">arrow_forward</span>
+</div>
+</a>
+<!-- Category: رياضي -->
+<a class="group relative overflow-hidden rounded-xl bg-surface-container-low aspect-[4/3] flex items-end p-md transition-transform duration-300 hover:-translate-y-1 hover:shadow-[0px_4px_20px_rgba(0,0,0,0.04)] border border-outline-variant/30" href="#">
+<div class="absolute inset-0 bg-surface-dim/20 z-10 transition-opacity duration-300 group-hover:opacity-0"></div>
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A sleek, modern photograph of high-end men's leather sneakers or sporty casual shoes. The shoes are presented on a crisp white surface with minimal distractions. The lighting is sharp and technical, emphasizing the premium materials and contemporary silhouette. The aesthetic is clean, athletic, and sophisticated." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6_m3yfuf1x-IMhhVEWgsMWCw6IRXYxlM6ppMo4r3VgYBe61kTR8Ju2ZZk6g22S1W9y6yWpaUXJP2htpS12KK_l_XmQwWwBONFVfnv1zFsx1WDoln1aopMUnZf98WK1iXCjwDw-DAOA8EKgg54URAjoNXs1sB-nTaOzheap5IAYGSjdF607cbp5C6mgIVtkaVQqGozGFpFRlJUEazXe4J_IJfjsEO96-Ea8dKD4ihtwsh66t2tyfz6Tg">
+<div class="relative z-20 w-full bg-surface-container-lowest/90 backdrop-blur-sm p-sm rounded-lg border border-outline-variant/20 flex justify-between items-center transform translate-y-0 group-hover:-translate-y-1 transition-all duration-300">
+<h2 class="font-title-lg text-title-lg text-primary">رياضي</h2>
+<span class="material-symbols-outlined text-secondary transform group-hover:translate-x-[-4px] transition-transform">arrow_forward</span>
+</div>
+</a>
+<!-- Category: صيفي -->
+<a class="group relative overflow-hidden rounded-xl bg-surface-container-low aspect-[4/3] flex items-end p-md transition-transform duration-300 hover:-translate-y-1 hover:shadow-[0px_4px_20px_rgba(0,0,0,0.04)] border border-outline-variant/30" href="#">
+<div class="absolute inset-0 bg-surface-dim/20 z-10 transition-opacity duration-300 group-hover:opacity-0"></div>
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&amp;fit=crop&amp;q=80&amp;w=800" alt="Summer shoes">
+<div class="relative z-20 w-full bg-surface-container-lowest/90 backdrop-blur-sm p-sm rounded-lg border border-outline-variant/20 flex justify-between items-center transform translate-y-0 group-hover:-translate-y-1 transition-all duration-300">
+<h2 class="font-title-lg text-title-lg text-primary">صيفي</h2>
+<span class="material-symbols-outlined text-secondary transform group-hover:translate-x-[-4px] transition-transform">arrow_forward</span>
+</div>
+</a>
+<!-- Category: وصل حديثًا -->
+<a class="group relative overflow-hidden rounded-xl bg-surface-container-low aspect-[4/3] flex items-end p-md transition-transform duration-300 hover:-translate-y-1 hover:shadow-[0px_4px_20px_rgba(0,0,0,0.04)] border border-outline-variant/30" href="#">
+<div class="absolute inset-0 bg-surface-dim/20 z-10 transition-opacity duration-300 group-hover:opacity-0"></div>
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&amp;fit=crop&amp;q=80&amp;w=800" alt="New Arrivals">
+<div class="relative z-20 w-full bg-surface-container-lowest/90 backdrop-blur-sm p-sm rounded-lg border border-outline-variant/20 flex justify-between items-center transform translate-y-0 group-hover:-translate-y-1 transition-all duration-300">
+<h2 class="font-title-lg text-title-lg text-primary">وصل حديثًا</h2>
+<span class="material-symbols-outlined text-secondary transform group-hover:translate-x-[-4px] transition-transform">arrow_forward</span>
+</div>
+</a>
+<!-- Category: العروض -->
+<a class="group relative overflow-hidden rounded-xl bg-surface-container-low aspect-[4/3] flex items-end p-md transition-transform duration-300 hover:-translate-y-1 hover:shadow-[0px_4px_20px_rgba(0,0,0,0.04)] border border-outline-variant/30" href="#">
+<div class="absolute inset-0 bg-surface-dim/20 z-10 transition-opacity duration-300 group-hover:opacity-0"></div>
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&amp;fit=crop&amp;q=80&amp;w=800" alt="Offers">
+<div class="relative z-20 w-full bg-surface-container-lowest/90 backdrop-blur-sm p-sm rounded-lg border border-outline-variant/20 flex justify-between items-center transform translate-y-0 group-hover:-translate-y-1 transition-all duration-300">
+<h2 class="font-title-lg text-title-lg text-primary">العروض</h2>
+<span class="material-symbols-outlined text-secondary transform group-hover:translate-x-[-4px] transition-transform">arrow_forward</span>
+</div>
+</a></div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest dark:bg-surface-container-lowest w-full py-lg px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-4 gap-lg bg-surface-container-low dark:bg-surface-container-low border-t border-outline-variant mt-auto">
+<!-- Brand & Copyright -->
+<div class="flex flex-col gap-sm">
+<span class="font-headline-lg text-headline-lg font-bold text-primary">Eldawody</span>
+<p class="font-body-md text-body-md text-on-surface-variant">© 2024 Eldawody Egyptian Leather. All rights reserved.</p>
+</div>
+<!-- Links Group 1 -->
+<div class="flex flex-col gap-sm">
+<h3 class="font-title-lg text-title-lg text-primary mb-xs">تسوق</h3>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors opacity-80 hover:opacity-100" href="#">Classic</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors opacity-80 hover:opacity-100" href="#">Genuine Leather</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors opacity-80 hover:opacity-100" href="#">Loafers</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors opacity-80 hover:opacity-100" href="#">Casual</a>
+</div>
+<!-- Links Group 2 (Branches) -->
+<div class="flex flex-col gap-sm">
+<h3 class="font-title-lg text-title-lg text-primary mb-xs">فروعنا</h3>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors opacity-80 hover:opacity-100 flex items-center gap-xs" href="#">
+<span class="material-symbols-outlined text-label-md">location_on</span>
+                 Branch: شارع المركز
+             </a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors opacity-80 hover:opacity-100 flex items-center gap-xs" href="#">
+<span class="material-symbols-outlined text-label-md">location_on</span>
+                 Branch: شارع الشهيد المغربي
+             </a>
+</div>
+</footer>
+<!-- Bottom Navigation Bar (Mobile Only) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-xl bg-surface md:hidden border-t border-outline-variant shadow-sm pb-safe">
+<!-- Tab: Shop -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant w-full h-full active:bg-surface-container-high transition-all duration-200 group" href="#">
+<span class="material-symbols-outlined text-title-lg mb-xs group-active:scale-110 transition-transform">home</span>
+<span class="font-label-sm text-label-sm">المتجر</span>
+</a>
+<!-- Tab: Branches -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant w-full h-full active:bg-surface-container-high transition-all duration-200 group" href="#">
+<span class="material-symbols-outlined text-title-lg mb-xs group-active:scale-110 transition-transform">location_on</span>
+<span class="font-label-sm text-label-sm">الفروع</span>
+</a>
+<!-- Tab: Search (Active Tab based on semantic context: Browsing Categories is a form of searching/exploring) -->
+<a class="flex flex-col items-center justify-center text-primary dark:text-primary-fixed font-bold w-full h-full active:bg-surface-container-high transition-all duration-200 group" href="#">
+<span class="material-symbols-outlined text-title-lg mb-xs group-active:scale-110 transition-transform" style="font-variation-settings: 'FILL' 1;">search</span>
+<span class="font-label-sm text-label-sm">بحث</span>
+</a>
+<!-- Tab: Account -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant w-full h-full active:bg-surface-container-high transition-all duration-200 group" href="#">
+<span class="material-symbols-outlined text-title-lg mb-xs group-active:scale-110 transition-transform">person</span>
+<span class="font-label-sm text-label-sm">حسابي</span>
+</a>
+</nav>
+<style>
+        /* Safe area padding for modern mobile devices (e.g., iPhone home indicator) */
+        .pb-safe {
+            padding-bottom: env(safe-area-inset-bottom, 0px);
+        }
+    </style>
+
+
+
+
+</body></html>

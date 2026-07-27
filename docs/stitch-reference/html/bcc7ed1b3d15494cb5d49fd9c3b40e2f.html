@@ -1,0 +1,341 @@
+<!DOCTYPE html><html dir="rtl" lang="ar"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>بياناتي الشخصية - Eldawody</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-tertiary-fixed": "#1b1b1b",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "inverse-primary": "#c6c6c6",
+                        "primary-container": "#1b1b1b",
+                        "primary-fixed-dim": "#c6c6c6",
+                        "on-surface": "#1b1b1b",
+                        "on-error": "#ffffff",
+                        "surface-bright": "#f9f9f9",
+                        "inverse-on-surface": "#f1f1f1",
+                        "on-secondary-fixed-variant": "#753401",
+                        "tertiary-fixed": "#e2e2e2",
+                        "background": "#f9f9f9",
+                        "tertiary-container": "#1b1b1b",
+                        "surface-container": "#eeeeee",
+                        "on-primary-fixed": "#1b1b1b",
+                        "on-primary-container": "#848484",
+                        "surface-tint": "#5e5e5e",
+                        "surface-container-low": "#f3f3f3",
+                        "secondary": "#934b19",
+                        "error": "#ba1a1a",
+                        "primary-fixed": "#e2e2e2",
+                        "tertiary": "#000000",
+                        "inverse-surface": "#303030",
+                        "on-tertiary-container": "#848484",
+                        "outline": "#7e7576",
+                        "error-container": "#ffdad6",
+                        "secondary-fixed": "#ffdbc9",
+                        "on-error-container": "#93000a",
+                        "surface": "#f9f9f9",
+                        "on-surface-variant": "#4c4546",
+                        "on-secondary-container": "#783603",
+                        "secondary-container": "#ffa26a",
+                        "secondary-fixed-dim": "#ffb68c",
+                        "on-primary-fixed-variant": "#474747",
+                        "on-background": "#1b1b1b",
+                        "outline-variant": "#cfc4c5",
+                        "surface-variant": "#e2e2e2",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed-dim": "#c6c6c6",
+                        "surface-dim": "#dadada",
+                        "on-secondary-fixed": "#321200",
+                        "on-secondary": "#ffffff",
+                        "surface-container-highest": "#e2e2e2",
+                        "surface-container-high": "#e8e8e8",
+                        "primary": "#000000",
+                        "on-primary": "#ffffff"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    spacing: {
+                        "gutter-desktop": "24px",
+                        "margin-mobile": "16px",
+                        "xl": "64px",
+                        "container-max": "1280px",
+                        "gutter-mobile": "16px",
+                        "xs": "4px",
+                        "margin-desktop": "auto",
+                        "lg": "48px",
+                        "base": "8px",
+                        "sm": "12px",
+                        "md": "24px"
+                    },
+                    fontFamily: {
+                        "label-sm": ["Alexandria"],
+                        "body-md": ["Alexandria"],
+                        "headline-md": ["Alexandria"],
+                        "label-md": ["Alexandria"],
+                        "body-lg": ["Alexandria"],
+                        "display-lg": ["Alexandria"],
+                        "title-lg": ["Alexandria"],
+                        "headline-lg": ["Alexandria"],
+                        "headline-lg-mobile": ["Alexandria"]
+                    },
+                    fontSize: {
+                        "label-sm": ["12px", { lineHeight: "16px", fontWeight: "500" }],
+                        "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+                        "headline-md": ["24px", { lineHeight: "32px", fontWeight: "600" }],
+                        "label-md": ["14px", { lineHeight: "20px", fontWeight: "600" }],
+                        "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }],
+                        "display-lg": ["40px", { lineHeight: "52px", letterSpacing: "-0.02em", fontWeight: "700" }],
+                        "title-lg": ["20px", { lineHeight: "28px", fontWeight: "500" }],
+                        "headline-lg": ["32px", { lineHeight: "40px", fontWeight: "600" }],
+                        "headline-lg-mobile": ["24px", { lineHeight: "32px", fontWeight: "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Alexandria', sans-serif; background-color: #f9f9f9; }
+        .ambient-shadow { box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.04); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen pb-xl md:pb-0">
+<!-- Top Navigation (Desktop) -->
+<header class="hidden md:flex bg-surface dark:bg-surface border-b border-outline-variant docked full-width top-0 h-xl scale-95 active:scale-90 transition-transform">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto h-xl">
+<!-- Brand -->
+<a class="font-display-lg text-display-lg font-bold text-primary dark:text-primary-fixed" href="#"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBchKct6is8wPd4tPYYjiPtraW0X3SOOlb3HyBV36DRo-3Bkgh06Un6NyWR83ejFJ3JYfWD67k7v9z1b2M-AXeoj38P6eewkggLmpCrf_13WHfmvBSqIz5fGLPzCMJ0k5M1Gea0Pyx8wp9k-C1wrm1ddjBOCEdAMY1O2CKhz5cS37Qf86GQICeRnXmk048UtzVjt0eJLMdzQATUXSBrhIgIQdGaTYSNdEkLkJB0u1yCx7ZkFcF7WFQ7ncsJUDNcVmir-II" alt="الداودي" class="h-8 w-auto object-contain" style="max-width: 150px;"></a>
+<!-- Links -->
+<nav class="flex gap-md">
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors font-title-lg text-title-lg" href="#">Collections</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors font-title-lg text-title-lg" href="#">Branches</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors font-title-lg text-title-lg" href="#">About</a>
+</nav>
+<!-- Actions -->
+<div class="flex gap-sm">
+<button class="p-xs text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+<button class="p-xs text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">shopping_cart</span>
+</button>
+<button class="p-xs text-primary dark:text-primary-fixed border-b-2 border-primary dark:border-primary-fixed pb-1">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Canvas -->
+<main class="max-w-container-max mx-auto px-margin-mobile md:px-gutter-desktop py-lg grid grid-cols-1 md:grid-cols-12 gap-lg">
+<!-- Sidebar Navigation (Desktop) -->
+<aside class="hidden md:block col-span-3">
+<nav class="flex flex-col gap-sm sticky top-xl pt-lg">
+<h2 class="font-title-lg text-title-lg mb-md text-on-surface-variant">حسابي</h2>
+<a class="flex items-center gap-sm p-sm rounded-lg bg-surface-container-high text-primary font-bold" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+                    بياناتي الشخصية
+                </a>
+<a class="flex items-center gap-sm p-sm rounded-lg text-on-surface-variant hover:bg-surface-container-low transition-colors" href="#">
+<span class="material-symbols-outlined">local_mall</span>
+                    طلباتي
+                </a>
+<a class="flex items-center gap-sm p-sm rounded-lg text-on-surface-variant hover:bg-surface-container-low transition-colors" href="#">
+<span class="material-symbols-outlined">location_on</span>
+                    عناويني
+                </a>
+<a class="flex items-center gap-sm p-sm rounded-lg text-on-surface-variant hover:bg-surface-container-low transition-colors" href="#">
+<span class="material-symbols-outlined">logout</span>
+                    تسجيل الخروج
+                </a>
+</nav>
+</aside>
+<!-- Content Area -->
+<div class="col-span-1 md:col-span-9">
+<header class="mb-lg">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg font-bold text-primary mb-xs">بياناتي الشخصية</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">قم بتحديث بياناتك الشخصية وتفضيلات القياس لضمان أفضل تجربة تسوق.</p>
+</header>
+<form class="space-y-lg">
+<!-- Personal Info Card -->
+<section class="bg-surface-container-lowest border border-outline-variant rounded-xl p-md ambient-shadow">
+<h2 class="font-title-lg text-title-lg mb-md pb-sm border-b border-surface-container-low">المعلومات الأساسية</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+<div class="flex flex-col gap-xs">
+<label class="font-label-md text-label-md text-on-surface-variant">الاسم بالكامل</label>
+<input class="bg-surface-container-low border border-outline-variant focus:border-primary rounded-lg p-sm font-body-md text-body-md text-on-surface w-full transition-colors outline-none" type="text" value="أحمد محمد">
+</div>
+<div class="flex flex-col gap-xs">
+<label class="font-label-md text-label-md text-on-surface-variant flex justify-between items-center">
+                                رقم الهاتف
+                                <span class="text-[#008000] flex items-center gap-xs font-label-sm text-label-sm"><span class="material-symbols-outlined text-[16px]">verified</span> موثق</span>
+</label>
+<input class="text-right bg-surface-container-low border border-outline-variant focus:border-primary rounded-lg p-sm font-body-md text-body-md text-on-surface w-full transition-colors outline-none" dir="ltr" readonly="" type="tel" value="01012345678">
+</div>
+<div class="flex flex-col gap-xs md:col-span-2">
+<label class="font-label-md text-label-md text-on-surface-variant">البريد الإلكتروني</label>
+<input class="text-right bg-surface-container-low border border-outline-variant focus:border-primary rounded-lg p-sm font-body-md text-body-md text-on-surface w-full transition-colors outline-none" dir="ltr" type="email" value="ahmed.mahmoud@example.com">
+</div>
+</div>
+</section>
+<!-- Saved Size & Preferences -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+<!-- Sizing -->
+<section class="bg-surface-container-lowest border border-outline-variant rounded-xl p-md ambient-shadow">
+<h2 class="font-title-lg text-title-lg mb-md pb-sm border-b border-surface-container-low flex items-center gap-sm">
+<span class="material-symbols-outlined">straighten</span>
+                            القياس المحفوظ
+                        </h2>
+<div class="space-y-md">
+<div class="flex justify-between items-center">
+<span class="font-body-md text-body-md text-on-surface-variant">مقاس الحذاء</span>
+<span class="font-headline-md text-headline-md font-bold text-primary">EU 42</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="font-body-md text-body-md text-on-surface-variant">عرض القدم</span>
+<span class="bg-surface-container-high px-sm py-xs rounded font-label-md text-label-md text-on-surface">عادية</span>
+</div>
+<button class="w-full mt-sm py-sm border border-primary text-primary rounded-lg font-label-md text-label-md hover:bg-surface-container-low transition-colors" type="button">تعديل القياس</button>
+</div>
+</section>
+<!-- Branch -->
+<section class="bg-surface-container-lowest border border-outline-variant rounded-xl p-md ambient-shadow">
+<h2 class="font-title-lg text-title-lg mb-md pb-sm border-b border-surface-container-low flex items-center gap-sm">
+<span class="material-symbols-outlined">storefront</span>
+                            الفرع المفضل
+                        </h2>
+<div class="flex flex-col h-full justify-between">
+<div class="flex items-start gap-sm mb-md">
+<span class="material-symbols-outlined text-secondary mt-xs">location_on</span>
+<div>
+<p class="font-body-lg text-body-lg font-bold text-on-surface">فرع شارع المركز</p>
+<p class="font-body-md text-body-md text-on-surface-variant">الفرع الأقرب بناءً على موقعك</p>
+</div>
+</div>
+<select class="bg-surface-container-low border border-outline-variant rounded-lg p-sm font-body-md text-body-md w-full outline-none">
+<option selected="">فرع شارع المركز</option>
+<option>فرع شارع الشهيد المغربي</option>
+</select>
+</div>
+</section>
+</div>
+<!-- Communication Preferences -->
+<section class="bg-surface-container-lowest border border-outline-variant rounded-xl p-md ambient-shadow">
+<h2 class="font-title-lg text-title-lg mb-md pb-sm border-b border-surface-container-low">تفضيلات التواصل</h2>
+<div class="space-y-sm">
+<!-- Toggle Item -->
+<div class="flex items-center justify-between p-sm hover:bg-surface-container-low rounded-lg transition-colors">
+<div>
+<p class="font-label-md text-label-md text-on-surface">حالة الطلب</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">تحديثات عن شحن وتوصيل طلباتك</p>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox">
+<div class="w-11 h-6 bg-outline-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] rtl:after:right-[2px] rtl:after:left-auto after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<div class="flex items-center justify-between p-sm hover:bg-surface-container-low rounded-lg transition-colors">
+<div>
+<p class="font-label-md text-label-md text-on-surface">تنبيهات المقاسات</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">إشعار عند توفر مقاسك المحفوظ (EU 42)</p>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox">
+<div class="w-11 h-6 bg-outline-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] rtl:after:right-[2px] rtl:after:left-auto after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<div class="flex items-center justify-between p-sm hover:bg-surface-container-low rounded-lg transition-colors">
+<div>
+<p class="font-label-md text-label-md text-on-surface">العروض الترويجية</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">أحدث التشكيلات والخصومات الحصرية</p>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer" type="checkbox">
+<div class="w-11 h-6 bg-outline-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] rtl:after:right-[2px] rtl:after:left-auto after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<div class="flex items-center justify-between p-sm hover:bg-surface-container-low rounded-lg transition-colors">
+<div>
+<p class="font-label-md text-label-md text-on-surface flex items-center gap-xs">WhatsApp <img class="w-4 h-4" data-alt="A small, stylized, flat vector icon of the WhatsApp logo in monochrome, suitable for a premium UI, high contrast, clean edges, isolated on white background, no text." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0K3r5kDs8Mdo9Qn27HO6ZG-GU4NPECCDGOnssqnJ01j9G7feYKwI5ppqwzQ1cliDte5pZVrREIM_7WNJAap4gl3bDGstvGJHFrnP_x7rc2OfB-1XW23ac1QjvDB5gF9e_ry5useSxqlFjkTdoxFk2QZ_Nzpbnl9EcGsk58KCjde-IqcSnLn9c_xIoHRBDZSpi8PokGqImMZHCj0FwARDhZJnNKGC2UXkzWFJbatXSXTFqRar7wIYsXg"></p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">تلقي الإشعارات عبر واتساب</p>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer" type="checkbox">
+<div class="w-11 h-6 bg-outline-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] rtl:after:right-[2px] rtl:after:left-auto after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+</div>
+</section>
+<!-- Actions -->
+<div class="flex flex-col sm:flex-row justify-end items-center gap-md pt-md">
+<p class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-xs ml-auto">
+<span class="material-symbols-outlined text-[16px]">support_agent</span>
+                        للمساعدة: 01299971018
+                    </p>
+<button class="w-full sm:w-auto px-lg py-sm border border-outline-variant rounded-lg font-label-md text-label-md hover:bg-surface-container-low transition-colors text-on-surface" type="button">إلغاء</button>
+<button class="w-full sm:w-auto px-lg py-sm bg-primary text-on-primary rounded-lg font-label-md text-label-md hover:opacity-90 transition-opacity" type="submit">حفظ التعديلات</button>
+</div>
+</form>
+</div>
+</main>
+<!-- Bottom Navigation (Mobile) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-lg bg-surface md:hidden bg-surface dark:bg-surface border-t border-outline-variant shadow-sm scale-110 transition-all duration-200">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant active:bg-surface-container-high w-full h-full" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-sm text-label-sm mt-xs">Shop</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant active:bg-surface-container-high w-full h-full" href="#">
+<span class="material-symbols-outlined">location_on</span>
+<span class="font-label-sm text-label-sm mt-xs">Branches</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant active:bg-surface-container-high w-full h-full" href="#">
+<span class="material-symbols-outlined">search</span>
+<span class="font-label-sm text-label-sm mt-xs">Search</span>
+</a>
+<a class="flex flex-col items-center justify-center text-primary dark:text-primary-fixed font-bold active:bg-surface-container-high w-full h-full" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-label-sm text-label-sm mt-xs">Account</span>
+</a>
+</nav>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest dark:bg-surface-container-lowest w-full py-lg px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-4 gap-lg bg-surface-container-low dark:bg-surface-container-low border-t border-outline-variant opacity-80 hover:opacity-100 mt-xl">
+<div class="col-span-1 md:col-span-1 flex flex-col gap-sm">
+<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYtf8cf9B42WBJgTP48VPSuLsIOcR-lMjxtGXo7G8N1zSHkg1gnf0Q4GKjVRgG5Y3v_tND5XyOU-quo73FM_fmML6s5kTyxg0NdwqrkwqW8vmjO41lAz6vluDcZPMCssG7LNP2RW0EXhAxkfbUksddJVqzrXJXY7NXXEuuto15ZvqZNMzjtAKdDRD2s1S1BJHj2seO56MJMcqcQK5v-6VV8tUasLo6cvUXY-m5rH8S0X1A_H6bz0-WSCxj02RHAJcTDEc" alt="الداودي" class="h-10 w-auto object-contain mb-sm" style="max-width: 120px;">
+<p class="font-body-md text-body-md text-on-surface-variant">© 2024 Eldawody Egyptian Leather. All rights reserved.</p>
+</div>
+<div class="col-span-1 md:col-span-3 grid grid-cols-2 md:grid-cols-4 gap-md">
+<div class="flex flex-col gap-sm">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors" href="#">Classic</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors" href="#">Genuine Leather</a>
+</div>
+<div class="flex flex-col gap-sm">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors" href="#">Loafers</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors" href="#">Casual</a>
+</div>
+<div class="flex flex-col gap-sm col-span-2 md:col-span-2">
+<p class="font-body-md text-body-md text-on-surface-variant mb-xs font-bold">© 2024 Eldawody Egyptian Leather. All rights reserved.</p>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors flex items-center gap-xs" href="#"><span class="material-symbols-outlined text-[16px]">location_on</span> Branch: شارع المركز</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors flex items-center gap-xs" href="#"><span class="material-symbols-outlined text-[16px]">location_on</span> Branch: شارع الشهيد المغربي</a>
+</div>
+</div>
+</footer>
+
+
+
+
+</body></html>

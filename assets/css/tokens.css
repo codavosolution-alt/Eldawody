@@ -1,0 +1,108 @@
+@font-face {
+  font-family: "Alexandria";
+  src: url("../fonts/alexandria-400.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Alexandria";
+  src: url("../fonts/alexandria-500.ttf") format("truetype");
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Alexandria";
+  src: url("../fonts/alexandria-600.ttf") format("truetype");
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Alexandria";
+  src: url("../fonts/alexandria-700.ttf") format("truetype");
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Material Symbols Outlined";
+  src: url("../fonts/material-symbols-outlined.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+}
+
+:root {
+  color-scheme: light;
+  --font-ui: "Alexandria", Tahoma, Arial, sans-serif;
+  --color-bg: #fbfaf8;
+  --color-surface: #ffffff;
+  --color-surface-soft: #f5f2ee;
+  --color-surface-strong: #eee9e3;
+  --color-text: #171513;
+  --color-muted: #706a64;
+  --color-primary: #000000;
+  --color-on-primary: #ffffff;
+  --color-accent: #8b4b28;
+  --color-accent-soft: #f3e4d9;
+  --color-border: #cec6be;
+  --color-border-soft: #e8e2dc;
+  --color-success: #2f7d4a;
+  --color-success-soft: #e5f4e9;
+  --color-warning: #9a5a15;
+  --color-warning-soft: #fff3df;
+  --color-error: #9f1d1d;
+  --color-error-soft: #ffdad6;
+  --shadow-ambient: 0 10px 35px rgb(30 22 16 / 0.055);
+  --shadow-float: 0 18px 50px rgb(30 22 16 / 0.13);
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --container: 1280px;
+  --header-height: 72px;
+  --bottom-nav-height: 72px;
+  --motion-fast: 160ms;
+  --motion-normal: 240ms;
+  --motion-slow: 460ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ease-emphasized: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-exit: cubic-bezier(0.4, 0, 1, 1);
+  --stagger-step: 55ms;
+  --transition: var(--motion-fast) var(--ease-standard);
+  --page-transition-duration: var(--motion-normal);
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --color-bg: #10100f;
+  --color-surface: #181817;
+  --color-surface-soft: #22211f;
+  --color-surface-strong: #2b2926;
+  --color-text: #f4f1f1;
+  --color-muted: #b7afb0;
+  --color-primary: #f8f8f8;
+  --color-on-primary: #0b0b0b;
+  --color-accent: #d49a70;
+  --color-accent-soft: #412b20;
+  --color-border: #50494a;
+  --color-border-soft: #343030;
+  --color-success: #7bc794;
+  --color-success-soft: #173824;
+  --color-warning: #f0b36f;
+  --color-warning-soft: #3f2b15;
+  --color-error: #ff8a83;
+  --color-error-soft: #4c1f1e;
+  --shadow-ambient: 0 8px 30px rgb(0 0 0 / 0.28);
+  --shadow-float: 0 14px 46px rgb(0 0 0 / 0.42);
+}

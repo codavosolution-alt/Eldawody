@@ -1,0 +1,159 @@
+<!DOCTYPE html><html class="light" dir="rtl" lang="ar"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>استعادة كلمة المرور - Eldawody</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-tertiary-fixed": "#1b1b1b",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "inverse-primary": "#c6c6c6",
+                        "primary-container": "#1b1b1b",
+                        "primary-fixed-dim": "#c6c6c6",
+                        "on-surface": "#1b1b1b",
+                        "on-error": "#ffffff",
+                        "surface-bright": "#f9f9f9",
+                        "inverse-on-surface": "#f1f1f1",
+                        "on-secondary-fixed-variant": "#753401",
+                        "tertiary-fixed": "#e2e2e2",
+                        "background": "#f9f9f9",
+                        "tertiary-container": "#1b1b1b",
+                        "surface-container": "#eeeeee",
+                        "on-primary-fixed": "#1b1b1b",
+                        "on-primary-container": "#848484",
+                        "surface-tint": "#5e5e5e",
+                        "surface-container-low": "#f3f3f3",
+                        "secondary": "#934b19",
+                        "error": "#ba1a1a",
+                        "primary-fixed": "#e2e2e2",
+                        "tertiary": "#000000",
+                        "inverse-surface": "#303030",
+                        "on-tertiary-container": "#848484",
+                        "outline": "#7e7576",
+                        "error-container": "#ffdad6",
+                        "secondary-fixed": "#ffdbc9",
+                        "on-error-container": "#93000a",
+                        "surface": "#f9f9f9",
+                        "on-surface-variant": "#4c4546",
+                        "on-secondary-container": "#783603",
+                        "secondary-container": "#ffa26a",
+                        "secondary-fixed-dim": "#ffb68c",
+                        "on-primary-fixed-variant": "#474747",
+                        "on-background": "#1b1b1b",
+                        "outline-variant": "#cfc4c5",
+                        "surface-variant": "#e2e2e2",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed-dim": "#c6c6c6",
+                        "surface-dim": "#dadada",
+                        "on-secondary-fixed": "#321200",
+                        "on-secondary": "#ffffff",
+                        "surface-container-highest": "#e2e2e2",
+                        "surface-container-high": "#e8e8e8",
+                        "primary": "#000000",
+                        "on-primary": "#ffffff"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    spacing: {
+                        "gutter-desktop": "24px",
+                        "margin-mobile": "16px",
+                        "xl": "64px",
+                        "container-max": "1280px",
+                        "gutter-mobile": "16px",
+                        "xs": "4px",
+                        "margin-desktop": "auto",
+                        "lg": "48px",
+                        "base": "8px",
+                        "sm": "12px",
+                        "md": "24px"
+                    },
+                    fontFamily: {
+                        "label-sm": ["Alexandria"],
+                        "body-md": ["Alexandria"],
+                        "headline-md": ["Alexandria"],
+                        "label-md": ["Alexandria"],
+                        "body-lg": ["Alexandria"],
+                        "display-lg": ["Alexandria"],
+                        "title-lg": ["Alexandria"],
+                        "headline-lg": ["Alexandria"],
+                        "headline-lg-mobile": ["Alexandria"]
+                    },
+                    fontSize: {
+                        "label-sm": ["12px", { lineHeight: "16px", fontWeight: "500" }],
+                        "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+                        "headline-md": ["24px", { lineHeight: "32px", fontWeight: "600" }],
+                        "label-md": ["14px", { lineHeight: "20px", fontWeight: "600" }],
+                        "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }],
+                        "display-lg": ["40px", { lineHeight: "52px", letterSpacing: "-0.02em", fontWeight: "700" }],
+                        "title-lg": ["20px", { lineHeight: "28px", fontWeight: "500" }],
+                        "headline-lg": ["32px", { lineHeight: "40px", fontWeight: "600" }],
+                        "headline-lg-mobile": ["24px", { lineHeight: "32px", fontWeight: "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Alexandria', sans-serif; }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col items-center justify-center py-xl px-margin-mobile md:px-margin-desktop">
+<main class="w-full max-w-[480px] bg-surface-container-lowest rounded-lg border border-outline-variant p-lg shadow-sm">
+<div class="text-center mb-lg">
+<div class="mb-sm flex justify-center"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcj3P3NHA8HZesW2C7JrjBzaalRzVJj07ynsEm53CmtELCDy6rH1egGhjJztXu38P-6Yrz7eTVcPAm2nwtPd4HNpGcz0sDX0GyINwgxkdLSNN5JwZA99uqtt7zhp9EnNUSQROBChTKvt2TYuLBie1YGbW2QMqxyjGuYDzOglCEP7G-4v-DIZGGh6D7bl-NEhRm5wr0XJa1oOo1xMSEkXw4AJs_99vl1ucUEs2-um1xR1Bq6YNMk4wTKMFH5RLRW3n37C8" alt="Eldawody" class="h-10 md:h-12 w-auto object-contain"></div>
+<h2 class="font-headline-md text-headline-md text-on-surface">استعادة كلمة المرور</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-sm">اكتب رقم الموبايل المسجّل، وهنبعتلك رمز تحقق.</p>
+</div>
+<div class="mb-md p-sm bg-surface-container-high rounded border border-outline-variant flex items-start gap-sm">
+<span class="material-symbols-outlined text-on-surface-variant mt-xs" style="font-variation-settings: 'FILL' 1;">info</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant leading-relaxed">رمز التحقق صالح لفترة محدودة، وما تشاركوش مع أي حد.</p>
+</div>
+<!-- Success Alert (Hidden by default for demonstration, but included in structure) -->
+<div class="hidden mb-md p-sm bg-secondary-fixed border border-secondary text-on-secondary-fixed rounded flex items-center gap-sm">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<p class="font-label-sm text-label-sm">تم إرسال رمز التحقق إلى رقمك.</p>
+</div>
+<!-- Error Alert (Visible for demonstration) -->
+<div class="mb-md p-sm bg-error-container border border-error text-on-error-container rounded flex items-center gap-sm">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">error</span>
+<p class="font-label-sm text-label-sm">رقم الهاتف غير مسجّل. تأكد من الرقم أو أنشئ حسابًا جديدًا.</p>
+</div>
+<form action="#" class="space-y-md" method="POST">
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-xs" for="phone">رقم الهاتف</label>
+<div class="relative">
+<span class="absolute inset-y-0 right-0 flex items-center pr-sm text-on-surface-variant">
+<span class="material-symbols-outlined">phone_iphone</span>
+</span>
+<input class="w-full bg-surface-container-low border border-outline-variant rounded focus:border-primary focus:ring-0 py-sm pl-sm pr-10 font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant transition-colors" dir="ltr" id="phone" name="phone" placeholder="01012345678" style="text-align: right;" type="tel">
+</div>
+</div>
+<button class="w-full bg-primary text-on-primary font-label-md text-label-md py-sm rounded hover:bg-inverse-surface transition-colors flex justify-center items-center gap-xs" type="submit">
+                إرسال رمز التحقق
+                <span class="material-symbols-outlined">send</span>
+</button>
+</form>
+<div class="mt-lg text-center border-t border-outline-variant pt-md">
+<a class="inline-flex items-center gap-xs font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors group" href="#">
+<span class="material-symbols-outlined group-hover:-translate-x-1 transition-transform">arrow_forward</span>
+                العودة لتسجيل الدخول
+            </a>
+</div>
+</main>
+
+
+
+
+</body></html>

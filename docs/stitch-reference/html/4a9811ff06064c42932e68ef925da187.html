@@ -1,0 +1,298 @@
+<!DOCTYPE html><html dir="rtl" lang="ar"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>إتمام الطلب - بياناتك | Eldawody</title>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-container": "#1b1b1b",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed": "#e2e2e2",
+                        "primary-fixed-dim": "#c6c6c6",
+                        "on-primary-fixed": "#1b1b1b",
+                        "surface-container-low": "#f3f3f3",
+                        "surface-bright": "#f9f9f9",
+                        "on-background": "#1b1b1b",
+                        "on-surface-variant": "#4c4546",
+                        "secondary": "#934b19",
+                        "secondary-fixed-dim": "#ffb68c",
+                        "surface-tint": "#5e5e5e",
+                        "inverse-primary": "#c6c6c6",
+                        "surface-dim": "#dadada",
+                        "on-secondary": "#ffffff",
+                        "surface-container-highest": "#e2e2e2",
+                        "surface": "#f9f9f9",
+                        "outline": "#7e7576",
+                        "inverse-surface": "#303030",
+                        "on-error": "#ffffff",
+                        "on-primary-container": "#848484",
+                        "on-primary-fixed-variant": "#474747",
+                        "inverse-on-surface": "#f1f1f1",
+                        "on-primary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "on-tertiary-container": "#848484",
+                        "surface-container-high": "#e8e8e8",
+                        "tertiary": "#000000",
+                        "secondary-fixed": "#ffdbc9",
+                        "on-secondary-fixed-variant": "#753401",
+                        "primary-fixed": "#e2e2e2",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed-dim": "#c6c6c6",
+                        "tertiary-container": "#1b1b1b",
+                        "on-secondary-container": "#783603",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container": "#eeeeee",
+                        "on-tertiary-fixed": "#1b1b1b",
+                        "primary": "#000000",
+                        "surface-variant": "#e2e2e2",
+                        "background": "#f9f9f9",
+                        "secondary-container": "#ffa26a",
+                        "on-surface": "#1b1b1b",
+                        "outline-variant": "#cfc4c5",
+                        "on-secondary-fixed": "#321200",
+                        "on-error-container": "#93000a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "xs": "4px",
+                        "lg": "48px",
+                        "gutter-mobile": "16px",
+                        "base": "8px",
+                        "xl": "64px",
+                        "container-max": "1280px",
+                        "margin-mobile": "16px",
+                        "sm": "12px",
+                        "margin-desktop": "auto",
+                        "md": "24px",
+                        "gutter-desktop": "24px"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Alexandria"],
+                        "label-md": ["Alexandria"],
+                        "body-lg": ["Alexandria"],
+                        "headline-lg": ["Alexandria"],
+                        "display-lg": ["Alexandria"],
+                        "headline-lg-mobile": ["Alexandria"],
+                        "headline-md": ["Alexandria"],
+                        "body-md": ["Alexandria"],
+                        "title-lg": ["Alexandria"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "display-lg": ["40px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "500" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        @import url('https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&display=swap');
+        body { font-family: 'Alexandria', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        
+        /* Hide scrollbar for clean mobile look */
+        ::-webkit-scrollbar { width: 0px; background: transparent; }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col overflow-x-hidden selection:bg-surface-variant">
+<!-- Simplified Header for Checkout -->
+<header class="sticky top-0 z-50 bg-surface dark:bg-surface-container-low border-b border-outline-variant dark:border-outline h-xl flex justify-between items-center px-gutter-mobile shadow-[0_4px_20px_rgba(0,0,0,0.04)]">
+<div class="flex items-center gap-sm">
+<a class="text-on-surface-variant hover:text-primary transition-colors flex items-center justify-center p-base" href="#">
+<span aria-hidden="true" class="material-symbols-outlined text-lg" data-icon="arrow_forward">arrow_forward</span>
+<span class="sr-only">العودة إلى السلة</span>
+</a>
+<span class="font-title-lg text-title-lg font-bold text-primary">Eldawody</span>
+</div>
+<div class="flex items-center gap-xs">
+<span class="font-label-sm text-label-sm text-primary bg-surface-container py-[2px] px-sm rounded flex items-center gap-xs">
+<span aria-hidden="true" class="material-symbols-outlined text-[14px]" data-icon="lock" data-weight="fill" style="font-variation-settings: 'FILL' 1;">lock</span>
+                إتمام الطلب بأمان
+            </span>
+</div>
+<a class="text-on-surface-variant hover:text-primary transition-colors flex items-center justify-center p-base" href="#">
+<svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+<path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"></path>
+</svg>
+<span class="sr-only">تواصل معنا عبر واتساب</span>
+</a>
+</header>
+<!-- Main Content -->
+<main class="flex-grow flex flex-col px-margin-mobile pt-md pb-32 max-w-container-max mx-auto w-full relative">
+<!-- Progress Indicator -->
+<div aria-label="مراحل إتمام الطلب" class="mb-lg">
+<ol class="flex items-center w-full relative">
+<!-- Step 1: Active -->
+<li class="flex-1 flex flex-col items-center relative z-10">
+<div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-label-md text-label-md mb-xs shadow-[0_2px_8px_rgba(0,0,0,0.12)] border-2 border-primary">
+                        1
+                    </div>
+<span class="font-label-sm text-label-sm text-primary font-bold">بياناتك</span>
+</li>
+<!-- Connector Line (Background) -->
+<div class="absolute top-4 left-[16.6%] right-[16.6%] h-[2px] bg-surface-variant -z-10"></div>
+<!-- Connector Line (Active Fill - 0% for step 1) -->
+<div class="absolute top-4 right-[16.6%] w-0 h-[2px] bg-primary -z-10 transition-all duration-300"></div>
+<!-- Step 2: Inactive -->
+<li class="flex-1 flex flex-col items-center relative z-10">
+<div class="w-8 h-8 rounded-full bg-surface text-on-surface-variant border border-outline-variant flex items-center justify-center font-label-md text-label-md mb-xs bg-white">
+                        2
+                    </div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">الاستلام</span>
+</li>
+<!-- Step 3: Inactive -->
+<li class="flex-1 flex flex-col items-center relative z-10">
+<div class="w-8 h-8 rounded-full bg-surface text-on-surface-variant border border-outline-variant flex items-center justify-center font-label-md text-label-md mb-xs bg-white">
+                        3
+                    </div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">الدفع</span>
+</li>
+</ol>
+</div>
+<!-- Heading & Intro -->
+<div class="mb-md">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-primary mb-xs">إتمام الطلب</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">كمّل طلبك كزائر في خطوات بسيطة.</p>
+</div>
+<!-- Login Prompt -->
+<div class="bg-surface-container-low rounded-lg p-sm mb-lg border border-outline-variant flex items-center justify-between">
+<span class="font-body-md text-body-md text-on-background flex items-center gap-sm">
+<span aria-hidden="true" class="material-symbols-outlined text-primary text-xl" data-icon="account_circle">account_circle</span>
+                عندك حساب؟
+            </span>
+<a class="font-label-md text-label-md text-secondary underline hover:text-secondary-fixed transition-colors" href="#">سجّل الدخول</a>
+</div>
+<!-- Collapsible Order Summary (Bento-style snippet) -->
+<details class="group bg-surface rounded-xl border border-outline-variant mb-lg overflow-hidden [&amp;_summary::-webkit-details-marker]:hidden shadow-[0_4px_20px_rgba(0,0,0,0.02)]">
+<summary class="flex justify-between items-center p-md cursor-pointer list-none bg-surface-bright hover:bg-surface transition-colors">
+<div class="flex items-center gap-sm">
+<span aria-hidden="true" class="material-symbols-outlined text-primary" data-icon="shopping_bag">shopping_bag</span>
+<span class="font-label-md text-label-md text-primary font-bold">ملخص الطلب (2)</span>
+</div>
+<div class="flex items-center gap-sm">
+<span class="font-title-lg text-title-lg font-bold text-primary">5,450 ج.م</span>
+<span aria-hidden="true" class="material-symbols-outlined text-on-surface-variant transition-transform duration-300 group-open:-rotate-180" data-icon="expand_more">expand_more</span>
+</div>
+</summary>
+<div class="p-md pt-0 border-t border-outline-variant/50 bg-white">
+<ul class="flex flex-col gap-sm pt-sm">
+<!-- Item 1 -->
+<li class="flex gap-sm py-sm border-b border-surface-variant last:border-0">
+<div class="w-16 h-16 rounded-lg overflow-hidden bg-surface-container-low shrink-0 border border-outline-variant">
+<img alt="" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLsbc4lYnFH1JwMgGZltsthqJHXJaEJJO-Tcg5sDXtiiZLH9PCqD3MnC8BWWwECUEcBaHUTh4frVajFydw3MpX__ygeJjssuwdrvCoRJUofp7U3jX2J9ohj8RIrlgjN3pDH21mxHLg9icNDKRCsye773nQ4roeSuJxmeAYk3d8FBH2RaV2wcq7itMUg0j1pvmILDP6u2W27IVMVh2EPCSVbO77xnzvhzfYIsGCZcr2UHB9YMQcoiQmtErmxC">
+</div>
+<div class="flex-grow flex flex-col justify-center">
+<h4 class="font-label-md text-label-md text-on-background line-clamp-1">لوفر رجالي مريح بيج</h4>
+<div class="flex justify-between items-center mt-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant">مقاس 42 • كمية 1</span>
+<span class="font-label-md text-label-md font-bold text-secondary">2,450 ج.م</span>
+</div>
+</div>
+</li>
+<!-- Item 2 -->
+<li class="flex gap-sm py-sm border-b border-surface-variant last:border-0">
+<div class="w-16 h-16 rounded-lg overflow-hidden bg-surface-container-low shrink-0 border border-outline-variant">
+<img alt="" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLtCGLGtvd6GvFUlIln24KF0KSH0Ku0WzwmwivaBpXUBNtQKqAsWedhCj9z5IQzl_dgAvy0rTVuLY10N8PRU2vtHqcs6rFQc0SG1Mnqo7SRB9J07_jWPT6f-KmoQg2EILiQ8Fd8eswoKRS69pCDGZN2tvdgUaYhleDSOGasotgeUAVXKUL4uWR3pU0f5vXefSmCMdsdV1YUYU20K_tNTaiJT1fESjM2yVx6KV0CZVKnlaeQO_bde_U6sfFUs">
+</div>
+<div class="flex-grow flex flex-col justify-center">
+<h4 class="font-label-md text-label-md text-on-background line-clamp-1">كوتشي رجالي رياضي أبيض</h4>
+<div class="flex justify-between items-center mt-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant">مقاس 42 • كمية 1</span>
+<span class="font-label-md text-label-md font-bold text-secondary">3,000 ج.م</span>
+</div>
+</div>
+</li>
+</ul>
+</div>
+</details>
+<!-- Customer Info Form -->
+<form class="flex flex-col gap-md" id="customer-info-form">
+<!-- Full Name -->
+<div class="flex flex-col gap-xs">
+<label class="font-label-md text-label-md text-on-background" for="fullName">الاسم بالكامل <span class="text-error">*</span></label>
+<div class="relative">
+<input class="w-full h-12 bg-surface border border-outline-variant rounded-lg px-sm font-body-md text-body-md text-on-background focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-shadow placeholder:text-on-surface-variant/50" id="fullName" name="fullName" placeholder="الاسم الأول والأخير" required="" type="text" value="أحمد محمد">
+<span aria-hidden="true" class="material-symbols-outlined absolute left-sm top-1/2 -translate-y-1/2 text-on-surface-variant/50" data-icon="person">person</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-1">اكتب الاسم بالكامل لتسهيل عملية التوصيل.</span>
+</div>
+<!-- Mobile Number -->
+<div class="flex flex-col gap-xs">
+<label class="font-label-md text-label-md text-on-background" for="mobileNumber">رقم الموبايل <span class="text-error">*</span></label>
+<div class="relative flex" dir="ltr">
+<span class="flex items-center justify-center bg-surface-container-low border border-r-0 border-outline-variant rounded-l-lg px-sm font-body-md text-body-md text-on-surface-variant w-16 shrink-0 h-12">
+                        +20
+                    </span>
+<input class="w-full h-12 bg-surface border border-outline-variant rounded-r-lg px-sm font-body-md text-body-md text-on-background focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-shadow placeholder:text-on-surface-variant/50 text-left rounded-l-none" dir="ltr" id="mobileNumber" name="mobileNumber" pattern="[0-9]{10}" placeholder="1X XXX XXXX" required="" type="tel" value="1012345678">
+<span aria-hidden="true" class="material-symbols-outlined absolute right-sm top-1/2 -translate-y-1/2 text-on-surface-variant/50" data-icon="call">call</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-1 text-right">أدخل رقم موبايل مصري صحيح مكوّن من 11 رقمًا (بدون الصفر الأول).</span>
+</div>
+<!-- WhatsApp Checkbox -->
+<label class="flex items-start gap-sm cursor-pointer group mt-xs">
+<div class="relative flex items-center justify-center mt-1">
+<input class="peer sr-only" name="useWhatsApp" type="checkbox">
+<div class="w-5 h-5 border-2 border-outline rounded bg-surface transition-colors peer-checked:bg-primary peer-checked:border-primary peer-focus-visible:ring-2 peer-focus-visible:ring-primary/30"></div>
+<span aria-hidden="true" class="material-symbols-outlined absolute text-on-primary text-[16px] opacity-0 peer-checked:opacity-100 transition-opacity pointer-events-none" data-icon="check">check</span>
+</div>
+<span class="font-body-md text-body-md text-on-background group-hover:text-primary transition-colors">
+                    رقم الموبايل عليه واتساب (مفضل للتواصل السريع)
+                </span>
+</label>
+<!-- Optional Email -->
+<div class="flex flex-col gap-xs mt-sm">
+<label class="font-label-md text-label-md text-on-background flex justify-between" for="email">
+<span class="">البريد الإلكتروني</span>
+<span class="text-on-surface-variant font-normal text-xs bg-surface-variant px-2 py-0.5 rounded">اختياري</span>
+</label>
+<div class="relative">
+<input class="w-full h-12 bg-surface border border-outline-variant rounded-lg px-sm font-body-md text-body-md text-on-background focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-shadow placeholder:text-on-surface-variant/50 text-left" dir="ltr" id="email" name="email" placeholder="example@email.com" type="email" value="ahmed.mahmoud@example.com">
+<span aria-hidden="true" class="material-symbols-outlined absolute right-sm top-1/2 -translate-y-1/2 text-on-surface-variant/50" data-icon="mail">mail</span>
+</div>
+</div>
+<!-- Save Info Checkbox -->
+<label class="flex items-start gap-sm cursor-pointer group mt-md p-sm bg-surface-container-lowest rounded-lg border border-outline-variant/50 hover:bg-surface-bright transition-colors shadow-sm">
+<div class="relative flex items-center justify-center mt-0.5">
+<input checked="" class="peer sr-only" name="saveInfo" type="checkbox">
+<div class="w-5 h-5 border-2 border-outline rounded bg-surface transition-colors peer-checked:bg-primary peer-checked:border-primary peer-focus-visible:ring-2 peer-focus-visible:ring-primary/30"></div>
+<span aria-hidden="true" class="material-symbols-outlined absolute text-on-primary text-[16px] opacity-0 peer-checked:opacity-100 transition-opacity pointer-events-none" data-icon="check">check</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-background">حفظ هذه البيانات لطلباتي القادمة</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">يتم حفظها بأمان في المتصفح الخاص بك.</span>
+</div>
+</label>
+</form>
+</main>
+<!-- Sticky Footer Action -->
+<div class="fixed bottom-0 left-0 w-full z-50 bg-surface dark:bg-surface-container border-t border-outline-variant p-margin-mobile shadow-[0_-4px_20px_rgba(0,0,0,0.05)] md:hidden pb-[calc(16px+env(safe-area-inset-bottom))]">
+<button class="w-full h-14 bg-primary text-on-primary rounded-lg font-label-md text-label-md flex justify-center items-center gap-sm hover:bg-primary/90 active:scale-[0.98] transition-all shadow-sm" onclick="document.getElementById('customer-info-form').reportValidity()" type="button">
+<span class="">متابعة لطريقة الاستلام</span>
+<span aria-hidden="true" class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+</div>
+
+
+</body></html>

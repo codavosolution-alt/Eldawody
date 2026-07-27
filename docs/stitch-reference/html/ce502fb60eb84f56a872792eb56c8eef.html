@@ -1,0 +1,234 @@
+<!DOCTYPE html><html dir="rtl" lang="ar"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>الإشعارات - Eldawody</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#1b1b1b",
+                        "background": "#f9f9f9",
+                        "on-tertiary-container": "#848484",
+                        "on-secondary-fixed": "#321200",
+                        "on-error-container": "#93000a",
+                        "tertiary": "#000000",
+                        "on-secondary": "#ffffff",
+                        "outline": "#7e7576",
+                        "surface-tint": "#5e5e5e",
+                        "surface": "#f9f9f9",
+                        "primary-fixed": "#e2e2e2",
+                        "on-surface": "#1b1b1b",
+                        "surface-bright": "#f9f9f9",
+                        "on-secondary-container": "#783603",
+                        "on-primary-fixed-variant": "#474747",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed": "#e2e2e2",
+                        "tertiary-fixed-dim": "#c6c6c6",
+                        "tertiary-container": "#1b1b1b",
+                        "surface-container-highest": "#e2e2e2",
+                        "surface-container": "#eeeeee",
+                        "surface-container-high": "#e8e8e8",
+                        "inverse-surface": "#303030",
+                        "secondary-fixed-dim": "#ffb68c",
+                        "inverse-primary": "#c6c6c6",
+                        "on-tertiary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "error": "#ba1a1a",
+                        "inverse-on-surface": "#f1f1f1",
+                        "secondary": "#934b19",
+                        "on-background": "#1b1b1b",
+                        "secondary-fixed": "#ffdbc9",
+                        "primary": "#000000",
+                        "surface-container-low": "#f3f3f3",
+                        "surface-variant": "#e2e2e2",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "on-error": "#ffffff",
+                        "on-surface-variant": "#4c4546",
+                        "outline-variant": "#cfc4c5",
+                        "on-primary-fixed": "#1b1b1b",
+                        "primary-container": "#1b1b1b",
+                        "secondary-container": "#ffa26a",
+                        "on-primary-container": "#848484",
+                        "surface-dim": "#dadada",
+                        "primary-fixed-dim": "#c6c6c6",
+                        "on-secondary-fixed-variant": "#753401"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-mobile": "16px",
+                        "margin-desktop": "auto",
+                        "xs": "4px",
+                        "lg": "48px",
+                        "gutter-desktop": "24px",
+                        "xl": "64px",
+                        "gutter-mobile": "16px",
+                        "md": "24px",
+                        "container-max": "1280px",
+                        "base": "8px",
+                        "sm": "12px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Alexandria"],
+                        "headline-md": ["Alexandria"],
+                        "title-lg": ["Alexandria"],
+                        "headline-lg": ["Alexandria"],
+                        "display-lg": ["Alexandria"],
+                        "label-sm": ["Alexandria"],
+                        "label-md": ["Alexandria"],
+                        "headline-lg-mobile": ["Alexandria"],
+                        "body-lg": ["Alexandria"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "500"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                        "display-lg": ["40px", {"lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined[data-weight="fill"] {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        /* Hide scrollbar for filter chips */
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex flex-col pb-xl">
+<!-- Top App Bar -->
+<header class="bg-surface sticky top-0 z-40 w-full px-margin-mobile flex items-center justify-between h-xl">
+<button class="w-12 h-12 flex items-center justify-center rounded-full hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-on-surface">arrow_forward</span>
+</button>
+<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcHnBxJRoeA_i9F3Lo6_vHt464f7dajCGV2yj21F-yhyB7q7WePq_BjmeJXjHCwDwqQiIVlS8aQ81ezinHzjfLrjDRjhyxRfJas4G1jEOLDv1DmnQZ7u16R8KmtuqPOOWzfIJqrfGMANroKYgrw1wxHzr0rJPKgGNk-IVd4rV2ShRyrbzD8giUpXoZ9-2P4yxrHtTm56phE2SpJ9L8WjTPDG5-hLvtFHIcB_FKiX6SpAxUDdkswDRL0oR8sgYHOEC_vEI" alt="Eldawody" class="h-8 w-auto object-contain">
+<div class="w-12 h-12"></div> <!-- Spacer for centering -->
+</header>
+<!-- Main Content -->
+<main class="flex-1 w-full max-w-container-max mx-auto md:px-margin-desktop">
+<!-- Filter Chips -->
+<div class="px-margin-mobile py-base overflow-x-auto hide-scrollbar flex gap-sm border-b border-outline-variant bg-surface sticky top-[64px] z-30">
+<button class="px-md py-base rounded-full bg-primary text-on-primary font-label-md text-label-md whitespace-nowrap shrink-0 transition-colors">الكل</button>
+<button class="px-md py-base rounded-full border border-outline bg-surface text-on-surface-variant font-label-md text-label-md whitespace-nowrap shrink-0 hover:bg-surface-container transition-colors">الطلبات</button>
+<button class="px-md py-base rounded-full border border-outline bg-surface text-on-surface-variant font-label-md text-label-md whitespace-nowrap shrink-0 hover:bg-surface-container transition-colors">المنتجات</button>
+<button class="px-md py-base rounded-full border border-outline bg-surface text-on-surface-variant font-label-md text-label-md whitespace-nowrap shrink-0 hover:bg-surface-container transition-colors">الحساب</button>
+<button class="px-md py-base rounded-full border border-outline bg-surface text-on-surface-variant font-label-md text-label-md whitespace-nowrap shrink-0 hover:bg-surface-container transition-colors">العروض</button>
+</div>
+<!-- Notifications List -->
+<div class="flex flex-col">
+<!-- Notification 1: Order Status (Unread) -->
+<div class="p-margin-mobile border-b border-outline-variant bg-surface-container-low relative hover:bg-surface-container transition-colors cursor-pointer flex gap-margin-mobile items-start">
+<div class="absolute top-margin-mobile right-sm w-xs h-xs rounded-full bg-secondary"></div>
+<div class="w-12 h-12 rounded-full bg-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-primary" data-weight="fill">local_shipping</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-xs">
+<h3 class="font-title-lg text-title-lg text-on-surface">تحديث حالة الطلب</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">منذ ٢٠ دقيقة</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">طلبك رقم #ORD-2024-892 في طريقه إليك. يمكنك تتبع الشحنة من خلال صفحة الطلبات.</p>
+</div>
+</div>
+<!-- Notification 2: Exchange Request (Unread) -->
+<div class="p-margin-mobile border-b border-outline-variant bg-surface-container-low relative hover:bg-surface-container transition-colors cursor-pointer flex gap-margin-mobile items-start">
+<div class="absolute top-margin-mobile right-sm w-xs h-xs rounded-full bg-secondary"></div>
+<div class="w-12 h-12 rounded-full bg-surface-variant flex items-center justify-center shrink-0 border border-outline">
+<span class="material-symbols-outlined text-on-surface">swap_horiz</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-xs">
+<h3 class="font-title-lg text-title-lg text-on-surface">تحديث طلب الاستبدال</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">منذ ساعة</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">تم الموافقة على طلب استبدال الحذاء الكلاسيكي. سيقوم مندوبنا بالتواصل معك قريباً.</p>
+</div>
+</div>
+<!-- Notification 3: Product Availability (Read) -->
+<div class="p-margin-mobile border-b border-outline-variant bg-surface hover:bg-surface-container transition-colors cursor-pointer flex gap-margin-mobile items-start">
+<div class="w-12 h-12 rounded-full bg-surface-variant flex items-center justify-center shrink-0 border border-outline">
+<span class="material-symbols-outlined text-on-surface">checkroom</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-xs">
+<h3 class="font-title-lg text-title-lg text-on-surface">توفر منتج: مقاس ٤٢</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">أمس</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">الحذاء الكاجوال البني الذي كنت تبحث عنه متوفر الآن بمقاس ٤٢ في فرع شارع المركز.</p>
+</div>
+</div>
+<!-- Notification 4: Offer (Read) -->
+<div class="p-margin-mobile border-b border-outline-variant bg-surface hover:bg-surface-container transition-colors cursor-pointer flex gap-margin-mobile items-start">
+<div class="w-12 h-12 rounded-full bg-surface-variant flex items-center justify-center shrink-0 border border-outline">
+<span class="material-symbols-outlined text-on-surface">local_offer</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-xs">
+<h3 class="font-title-lg text-title-lg text-on-surface">تشكيلة جديدة وعروض</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">أمس</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">اكتشف تشكيلتنا الجديدة من الأحذية الرسمية مع خصم ١٥٪ على الشراء الأول.</p>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar (Shared Component) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-[72px] bg-surface border-t border-outline-variant shadow-sm md:hidden pb-safe">
+<a class="flex flex-col items-center justify-center text-on-surface-variant w-full h-full active:bg-surface-container-high transition-colors" href="#">
+<span class="material-symbols-outlined mb-xs transition-transform duration-200">home</span>
+<span class="font-label-sm text-label-sm">Shop</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant w-full h-full active:bg-surface-container-high transition-colors" href="#">
+<span class="material-symbols-outlined mb-xs transition-transform duration-200">location_on</span>
+<span class="font-label-sm text-label-sm">Branches</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant w-full h-full active:bg-surface-container-high transition-colors" href="#">
+<span class="material-symbols-outlined mb-xs transition-transform duration-200">search</span>
+<span class="font-label-sm text-label-sm">Search</span>
+</a>
+<a class="flex flex-col items-center justify-center text-primary font-bold w-full h-full active:bg-surface-container-high transition-colors" href="#">
+<div class="relative">
+<span class="material-symbols-outlined mb-xs scale-110 transition-transform duration-200" data-weight="fill">person</span>
+<div class="absolute -top-1 -right-1 w-2 h-2 rounded-full bg-secondary"></div>
+</div>
+<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAu-wW3vx7HI57R126RJ8NcUCb6dLAygnaRMOxBqCaOe9yCch6mk1Ib9nA2S168XoO7Z-YoyznER3rzfxB8QY924wM4T2zRLn3TKfRfueARaTRxdGaPzBtNO02JKN855zUJACYsj7wOdbP4ylRPW1nszk4Pbfy82ba-G5pyhOcTHJqqEgnGDkRyPtMAoFdSTmmavJ3USr8iDds1fDcZsFCVsvqmojDWB-149_gsJ_ofXkiC0QiNU_3pb1igVRYNk5kHqdA" alt="Account" class="h-4 w-auto object-contain mx-auto">
+</a>
+</nav>
+
+
+
+
+</body></html>

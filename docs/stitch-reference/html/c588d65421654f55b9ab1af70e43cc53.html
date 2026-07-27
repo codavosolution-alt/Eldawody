@@ -1,0 +1,310 @@
+<!DOCTYPE html><html dir="rtl" lang="ar"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>مساعد Eldawody - تتبع الطلب</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-high": "#e8e8e8",
+                        "primary-fixed-dim": "#c6c6c6",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed-dim": "#c6c6c6",
+                        "inverse-primary": "#c6c6c6",
+                        "secondary": "#934b19",
+                        "primary-fixed": "#e2e2e2",
+                        "surface-container-highest": "#e2e2e2",
+                        "primary-container": "#1b1b1b",
+                        "surface-dim": "#dadada",
+                        "error-container": "#ffdad6",
+                        "background": "#f9f9f9",
+                        "surface-container-low": "#f3f3f3",
+                        "on-surface-variant": "#4c4546",
+                        "surface-variant": "#e2e2e2",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed-variant": "#753401",
+                        "tertiary": "#000000",
+                        "on-tertiary-container": "#848484",
+                        "on-surface": "#1b1b1b",
+                        "surface-container": "#eeeeee",
+                        "on-primary-fixed": "#1b1b1b",
+                        "tertiary-container": "#1b1b1b",
+                        "on-error": "#ffffff",
+                        "on-secondary-container": "#783603",
+                        "on-error-container": "#93000a",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-container": "#ffa26a",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "inverse-on-surface": "#f1f1f1",
+                        "on-primary-fixed-variant": "#474747",
+                        "on-secondary": "#ffffff",
+                        "outline": "#7e7576",
+                        "on-primary-container": "#848484",
+                        "surface-tint": "#5e5e5e",
+                        "surface": "#f9f9f9",
+                        "secondary-fixed": "#ffdbc9",
+                        "primary": "#000000",
+                        "outline-variant": "#cfc4c5",
+                        "secondary-fixed-dim": "#ffb68c",
+                        "tertiary-fixed": "#e2e2e2",
+                        "on-secondary-fixed": "#321200",
+                        "on-primary": "#ffffff",
+                        "inverse-surface": "#303030",
+                        "on-tertiary-fixed": "#1b1b1b",
+                        "surface-bright": "#f9f9f9",
+                        "on-background": "#1b1b1b"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "xs": "4px",
+                        "margin-mobile": "16px",
+                        "sm": "12px",
+                        "lg": "48px",
+                        "gutter-desktop": "24px",
+                        "gutter-mobile": "16px",
+                        "md": "24px",
+                        "margin-desktop": "auto",
+                        "container-max": "1280px",
+                        "xl": "64px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Alexandria"],
+                        "headline-lg-mobile": ["Alexandria"],
+                        "label-sm": ["Alexandria"],
+                        "headline-lg": ["Alexandria"],
+                        "title-lg": ["Alexandria"],
+                        "headline-md": ["Alexandria"],
+                        "display-lg": ["Alexandria"],
+                        "label-md": ["Alexandria"],
+                        "body-lg": ["Alexandria"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "500" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "display-lg": ["40px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .chat-scroll::-webkit-scrollbar {
+            width: 6px;
+        }
+        .chat-scroll::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .chat-scroll::-webkit-scrollbar-thumb {
+            background-color: #cfc4c5;
+            border-radius: 4px;
+        }
+        .bg-pattern {
+            background-image: radial-gradient(#e2e2e2 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased overflow-hidden min-h-screen">
+<!-- Store Background Context -->
+<div class="fixed inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center absolute inset-0 opacity-20 grayscale" data-alt="A wide angle view of a premium men's leather footwear store interior in Egypt. Warm lighting highlights rich tan and black leather shoes displayed meticulously on dark wood shelving. The atmosphere is sophisticated, quiet, and deeply luxurious. Soft, natural light streams in through a large front window, illuminating the polished floor." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAQGbttkydYyJ-r-fnMAX2sNhTB4ma20RTSa1pEQM3z83CWuGASu38NGdvWZKzIihDh3GqbXwGfxvIXllrj_B1TcCxLSH1idNLxhAQz3-2jx9wBxh9QgGgGwHeC1fNql0yJSyFSi6oNu4MhLVuW1uS2IsWc11UEpai_MTS-3Ij4jzjWwB_SBZL3o5ytD8LELIwA1iVWOoAYeydI6lQwHOIL6eDu8mcPYVMjt0jKVtaHcFnRY70vm8usug')"></div>
+<div class="absolute inset-0 bg-background/90 backdrop-blur-sm"></div>
+</div>
+<!-- Main Content Area -->
+<div class="relative z-10 flex h-screen">
+<!-- Floating Chat Panel (Left side in RTL is right visually, but instructions say 'left', let's stick to literal 'left' for layout, though in RTL it's start. Let's make it a floating panel on the left of the screen for visual balance if background is prominent on right.) -->
+<div class="w-full md:w-[400px] bg-surface h-full shadow-[4px_0_24px_rgba(0,0,0,0.08)] flex flex-col border-r border-outline-variant mr-auto relative z-20">
+<!-- Chat Header -->
+<div class="h-20 flex items-center px-md border-b border-outline-variant bg-surface-container-lowest shrink-0 justify-between">
+<div class="flex items-center gap-sm">
+<div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-[20px]">smart_toy</span>
+</div>
+<div>
+<h2 class="font-title-lg text-title-lg text-on-surface">مساعد Eldawody</h2>
+<div class="flex items-center gap-xs text-secondary">
+<span class="w-2 h-2 rounded-full bg-secondary block animate-pulse"></span>
+<span class="font-label-sm text-label-sm">متصل الآن</span>
+</div>
+</div>
+</div>
+<button class="w-10 h-10 rounded-full flex items-center justify-center hover:bg-surface-container-highest transition-colors text-on-surface-variant">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<!-- Chat History -->
+<div class="flex-1 overflow-y-auto chat-scroll p-md flex flex-col gap-lg bg-surface-container-low/30">
+<!-- Initial Greeting & Options (Context) -->
+<div class="flex flex-col gap-sm max-w-[85%] self-start">
+<div class="flex items-end gap-2">
+<div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-on-primary shrink-0 mb-1">
+<span class="material-symbols-outlined text-[16px]">smart_toy</span>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant p-4 rounded-2xl rounded-br-none shadow-sm text-on-surface text-body-md font-body-md">أهلاً بك في Eldawody. كيف يمكنني مساعدتك اليوم؟</div>
+</div>
+</div>
+<!-- User Selection -->
+<div class="flex flex-col gap-sm max-w-[85%] self-end">
+<div class="bg-primary text-on-primary p-4 rounded-2xl rounded-bl-none shadow-sm text-body-md font-body-md">
+                        فين طلبي؟
+                    </div>
+</div>
+<!-- Bot asks for details -->
+<div class="flex flex-col gap-sm max-w-[85%] self-start">
+<div class="flex items-end gap-2">
+<div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-on-primary shrink-0 mb-1">
+<span class="material-symbols-outlined text-[16px]">smart_toy</span>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant p-4 rounded-2xl rounded-br-none shadow-sm text-on-surface text-body-md font-body-md">
+                            لأتمكن من تتبع طلبك، يرجى تزويدي برقم الطلب ورقم الهاتف المسجل.
+                        </div>
+</div>
+</div>
+<!-- User Provides Details -->
+<div class="flex flex-col gap-sm max-w-[85%] self-end">
+<div class="bg-primary text-on-primary p-4 rounded-2xl rounded-bl-none shadow-sm text-body-md font-body-md">
+                        رقم الطلب: ED-10482<br>
+                        رقم الهاتف: 01012345678
+                    </div>
+</div>
+<!-- Bot Processing & Results -->
+<div class="flex flex-col gap-sm w-full self-start">
+<div class="flex items-start gap-2">
+<div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-on-primary shrink-0 mt-2">
+<span class="material-symbols-outlined text-[16px]">smart_toy</span>
+</div>
+<div class="flex flex-col gap-4 w-full">
+<!-- Bot Message -->
+<div class="bg-surface-container-lowest border border-outline-variant p-4 rounded-2xl rounded-tr-none shadow-sm text-on-surface text-body-md font-body-md w-fit">
+                                جاري البحث عن تفاصيل طلبك... وجدت طلبك! إليك التفاصيل:
+                            </div>
+<!-- Tracking Card Widget -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden shadow-sm w-full max-w-[340px]">
+<!-- Header -->
+<div class="p-4 border-b border-outline-variant bg-surface-container flex justify-between items-start">
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant mb-1">رقم الطلب</p>
+<p class="font-title-lg text-title-lg text-on-surface">ED-10482</p>
+</div>
+<div class="text-left">
+<p class="font-label-sm text-label-sm text-on-surface-variant mb-1">التاريخ</p>
+<p class="font-label-md text-label-md text-on-surface">25 July 2026</p>
+</div>
+</div>
+<!-- Status Summary -->
+<div class="p-4 bg-surface-bright border-b border-outline-variant flex justify-between items-center">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-secondary/10 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[18px]">package_2</span>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">الحالة الحالية</p>
+<p class="font-label-md text-label-md text-secondary font-bold">جارٍ التجهيز</p>
+</div>
+</div>
+<div class="text-left">
+<p class="font-label-sm text-label-sm text-on-surface-variant">الإجمالي</p>
+<p class="font-title-lg text-title-lg text-primary">5,515 ج.م</p>
+</div>
+</div>
+<!-- 5-Stage Timeline -->
+<div class="p-4">
+<div class="relative">
+<!-- Vertical Line -->
+<div class="absolute right-3.5 top-2 bottom-2 w-0.5 bg-surface-container-high"></div>
+<!-- Steps -->
+<div class="flex flex-col gap-6 relative z-10">
+<!-- Step 1: Confirmed (Done) -->
+<div class="flex items-start gap-4">
+<div class="w-7 h-7 rounded-full bg-primary flex items-center justify-center text-on-primary ring-4 ring-surface-container-lowest shrink-0">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</div>
+<div class="pt-1">
+<p class="font-label-md text-label-md text-on-surface">تم تأكيد الطلب</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">25 July - 10:00 AM</p>
+</div>
+</div>
+<!-- Step 2: Processing (Active) -->
+<div class="flex items-start gap-4">
+<div class="w-7 h-7 rounded-full bg-secondary flex items-center justify-center text-on-secondary ring-4 ring-surface-container-lowest shrink-0">
+<span class="material-symbols-outlined text-[14px]">autorenew</span>
+</div>
+<div class="pt-1">
+<p class="font-label-md text-label-md text-secondary font-bold">جارٍ التجهيز</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">جاري تغليف وتجهيز المنتجات.</p>
+</div>
+</div>
+<!-- Step 3: Shipped (Pending) -->
+<div class="flex items-start gap-4">
+<div class="w-7 h-7 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant ring-4 ring-surface-container-lowest shrink-0">
+<span class="material-symbols-outlined text-[14px]">local_shipping</span>
+</div>
+<div class="pt-1 opacity-50">
+<p class="font-label-md text-label-md text-on-surface-variant">تم الشحن</p>
+</div>
+</div>
+<!-- Step 4: Out for delivery (Pending) -->
+<div class="flex items-start gap-4">
+<div class="w-7 h-7 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant ring-4 ring-surface-container-lowest shrink-0">
+<span class="material-symbols-outlined text-[14px]">route</span>
+</div>
+<div class="pt-1 opacity-50">
+<p class="font-label-md text-label-md text-on-surface-variant">في الطريق إليك</p>
+</div>
+</div>
+<!-- Step 5: Delivered (Pending) -->
+<div class="flex items-start gap-4">
+<div class="w-7 h-7 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant ring-4 ring-surface-container-lowest shrink-0">
+<span class="material-symbols-outlined text-[14px]">home</span>
+</div>
+<div class="pt-1 opacity-50">
+<p class="font-label-md text-label-md text-on-surface-variant">تم التوصيل</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Action -->
+<div class="p-3 border-t border-outline-variant bg-surface-container flex justify-center">
+<button class="font-label-md text-label-md text-primary hover:text-secondary transition-colors flex items-center gap-2">
+                                        عرض الفاتورة
+                                        <span class="material-symbols-outlined text-[18px]">receipt_long</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Chat Input Area -->
+<div class="p-md border-t border-outline-variant bg-surface-container-lowest shrink-0">
+<div class="relative flex items-center">
+<input class="w-full bg-surface-container-low border border-outline-variant rounded-full py-3 pr-4 pl-12 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant/60 transition-all" placeholder="اكتب رسالتك هنا..." type="text">
+<button class="absolute left-2 w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center hover:bg-surface-tint transition-colors focus:outline-none">
+<span class="material-symbols-outlined text-[20px] -scale-x-100">send</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+
+
+</body></html>

@@ -1,0 +1,229 @@
+<!DOCTYPE html><html dir="rtl" lang="ar"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>طلباتي - الداودي</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#1b1b1b",
+                        "background": "#f9f9f9",
+                        "on-tertiary-container": "#848484",
+                        "on-secondary-fixed": "#321200",
+                        "on-error-container": "#93000a",
+                        "tertiary": "#000000",
+                        "on-secondary": "#ffffff",
+                        "outline": "#7e7576",
+                        "surface-tint": "#5e5e5e",
+                        "surface": "#f9f9f9",
+                        "primary-fixed": "#e2e2e2",
+                        "on-surface": "#1b1b1b",
+                        "surface-bright": "#f9f9f9",
+                        "on-secondary-container": "#783603",
+                        "on-primary-fixed-variant": "#474747",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed": "#e2e2e2",
+                        "tertiary-fixed-dim": "#c6c6c6",
+                        "tertiary-container": "#1b1b1b",
+                        "surface-container-highest": "#e2e2e2",
+                        "surface-container": "#eeeeee",
+                        "surface-container-high": "#e8e8e8",
+                        "inverse-surface": "#303030",
+                        "secondary-fixed-dim": "#ffb68c",
+                        "inverse-primary": "#c6c6c6",
+                        "on-tertiary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "error": "#ba1a1a",
+                        "inverse-on-surface": "#f1f1f1",
+                        "secondary": "#934b19",
+                        "on-background": "#1b1b1b",
+                        "secondary-fixed": "#ffdbc9",
+                        "primary": "#000000",
+                        "surface-container-low": "#f3f3f3",
+                        "surface-variant": "#e2e2e2",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "on-error": "#ffffff",
+                        "on-surface-variant": "#4c4546",
+                        "outline-variant": "#cfc4c5",
+                        "on-primary-fixed": "#1b1b1b",
+                        "primary-container": "#1b1b1b",
+                        "secondary-container": "#ffa26a",
+                        "on-primary-container": "#848484",
+                        "surface-dim": "#dadada",
+                        "primary-fixed-dim": "#c6c6c6",
+                        "on-secondary-fixed-variant": "#753401"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-mobile": "16px",
+                        "margin-desktop": "auto",
+                        "xs": "4px",
+                        "lg": "48px",
+                        "gutter-desktop": "24px",
+                        "xl": "64px",
+                        "gutter-mobile": "16px",
+                        "md": "24px",
+                        "container-max": "1280px",
+                        "base": "8px",
+                        "sm": "12px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Alexandria"],
+                        "headline-md": ["Alexandria"],
+                        "title-lg": ["Alexandria"],
+                        "headline-lg": ["Alexandria"],
+                        "display-lg": ["Alexandria"],
+                        "label-sm": ["Alexandria"],
+                        "label-md": ["Alexandria"],
+                        "headline-lg-mobile": ["Alexandria"],
+                        "body-lg": ["Alexandria"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "500" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "display-lg": ["40px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Alexandria', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen pb-xl">
+<!-- Top AppBar for Mobile Context (Back Navigation) -->
+<header class="flex items-center justify-between px-margin-mobile h-lg bg-surface border-b border-outline-variant sticky top-0 z-40">
+<button class="w-12 h-12 flex items-center justify-center text-on-surface hover:bg-surface-container rounded-full transition-colors">
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<div class="flex-1 flex justify-center pr-12"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlLnDzRn9LVQZ9FadUhs72BhjqgoYNlbjH32u0vCZPiRKaBU8oMx_YmglVIsRbMAvfzme6o0FQZU8MgoxuGiCuEH0K8HpKUxrR_z7ceJLPrdq-KeT6Ikt96r4AC0yvVN5olj1vSXI8o8og8M73ksISWeuS4NyprELhtemj6JWIS89g65SbOHg91rywkg4ZinlYlOsEdWM7_Ww7AmbkUeL83RCeGRtslDQMfThEffU7LksfZT9CvOZYZp1_hbaDfujnc9U" alt="Eldawody" class="h-10 w-auto object-contain"></div>
+</header>
+<main class="w-full px-margin-mobile pt-md">
+<!-- Tabs -->
+<div class="flex overflow-x-auto hide-scrollbar gap-sm mb-lg pb-xs border-b border-outline-variant">
+<button class="whitespace-nowrap px-md py-base font-label-md text-label-md text-primary border-b-2 border-primary">الكل</button>
+<button class="whitespace-nowrap px-md py-base font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors">الحالية</button>
+<button class="whitespace-nowrap px-md py-base font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors">تم التسليم</button>
+<button class="whitespace-nowrap px-md py-base font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors">الملغاة</button>
+</div>
+<!-- Orders List -->
+<div class="flex flex-col gap-md">
+<!-- Order Card 1: Processing -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-md flex flex-col gap-sm relative overflow-hidden">
+<div class="flex justify-between items-start mb-base">
+<div>
+<h2 class="font-title-lg text-title-lg text-primary">طلب #ED-10482</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">١٢ أكتوبر ٢٠٢٤</p>
+</div>
+<span class="inline-flex items-center gap-xs bg-surface-container-high px-sm py-xs rounded-full">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm text-on-surface">جارٍ التجهيز</span>
+</span>
+</div>
+<div class="flex gap-sm py-sm">
+<img class="w-16 h-16 object-cover rounded-md bg-surface-container border border-outline-variant" data-alt="A close-up studio shot of a classic men's black leather oxford shoe. The lighting is bright and soft, highlighting the premium grain of the leather. The background is a stark, clean off-white studio setting, creating a high-contrast, sophisticated retail aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkQryUr_-E8iXvIxS7Y1V56Z2_Q9tyDzbchYmZcxrzjygDZVVCKEfXgQ_LWNIgglPTsIe5IOwreQvDLqyPuWMe0uYS5kIBXJieqR-oYbaI05b9GL9DzQRJw_-vtKXWpbW4CYEIDvDyIuPXm8iwdNC02dQHtRjbJvnyv_FNS7ThF-xGk_VC0LiNdXtyRIwfBDbQTWfnyGWj8TjaJ6q9CioU2_dyrNFIjAB_D6suGrfExghUGr0bAv3p7g">
+<img class="w-16 h-16 object-cover rounded-md bg-surface-container border border-outline-variant" data-alt="A close-up studio shot of a premium tan leather belt for men. The lighting is bright and clean, emphasizing the smooth texture of the leather and the metallic buckle. The background is a minimalist light gray, conveying a premium corporate aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA281bJumHZSxAgVZEsc5cgFL5HKr0ohDa-RUUVRPPx7ykbKrv8Em83q_Gn03Nvq4MiAGNQmqi_CNnRrNjRM6-nxWLSbOboomlHW2d0iYxhEUlgYf45VeUrwSmnT5_Elv0N34uvfNdh5McrX2rh3k_3gv8uWSscC3Y7Z16raemRtNis49BrxAW-d8b6EobEApM3Rnzkgp_cl2bi6me74kerghd7G7EEd5ewWiaD0By1Wad6TGpfr4M31g">
+</div>
+<div class="flex justify-between items-center mt-base pt-sm border-t border-outline-variant">
+<div class="font-label-md text-label-md">
+<span class="text-on-surface-variant">الإجمالي:</span>
+<span class="text-primary font-bold">٢,٤٥٠ ج.م</span>
+</div>
+<button class="px-md py-sm bg-primary text-on-primary font-label-md text-label-md rounded-DEFAULT hover:bg-inverse-surface transition-colors">متابعة الطلب</button>
+</div>
+</div>
+<!-- Order Card 2: Delivered -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-md flex flex-col gap-sm">
+<div class="flex justify-between items-start mb-base">
+<div>
+<h2 class="font-title-lg text-title-lg text-primary">طلب #ED-10361</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">٠٥ أكتوبر ٢٠٢٤</p>
+</div>
+<span class="inline-flex items-center gap-xs bg-surface-container-high px-sm py-xs rounded-full">
+<span class="material-symbols-outlined text-[14px] text-tertiary" data-icon="check_circle">check_circle</span>
+<span class="font-label-sm text-label-sm text-on-surface">تم التسليم</span>
+</span>
+</div>
+<div class="flex gap-sm py-sm">
+<img class="w-16 h-16 object-cover rounded-md bg-surface-container border border-outline-variant" data-alt="A detailed studio photograph of a pair of rich brown leather men's loafers. The lighting is crisp and professional, casting soft shadows that define the shape of the footwear. Set against a pure white background, embodying a clean, high-end retail look." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZPmObbzMnsDCPLcy8Kv1WcS2Rc_8Wb5bTnEAn04csIXBGdGtDQsMxbsiQfL6CkGgkTo5qviKQjeMoY9NIq_SbZFHTt2jQSvVIbLQtmGI1f_zGm-wBl0dGQOYKMTo0TjnhkEWm3TpNyVLM5PQE962XkcJosVXlQi72bzZDVJwTWd94tkY2LD6RSwUv7y997Itv0s5Qu44MmwOSnmMLI4BSXfUKjT0wIv8dX4H3Z94r7nJOrbvsWk2MGg">
+</div>
+<div class="flex justify-between items-center mt-base pt-sm border-t border-outline-variant">
+<div class="font-label-md text-label-md">
+<span class="text-on-surface-variant">الإجمالي:</span>
+<span class="text-primary font-bold">١,٨٠٠ ج.م</span>
+</div>
+<button class="px-md py-sm border border-primary text-primary font-label-md text-label-md rounded-DEFAULT hover:bg-surface-container-low transition-colors">طلب استبدال</button>
+</div>
+</div>
+<!-- Order Card 3: Cancelled -->
+<div class="bg-surface border border-outline-variant opacity-75 rounded-lg p-md flex flex-col gap-sm">
+<div class="flex justify-between items-start mb-base">
+<div>
+<h2 class="font-title-lg text-title-lg text-on-surface-variant line-through">طلب #ED-10244</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">٢٨ سبتمبر ٢٠٢٤</p>
+</div>
+<span class="inline-flex items-center gap-xs bg-error-container px-sm py-xs rounded-full">
+<span class="material-symbols-outlined text-[14px] text-error" data-icon="cancel">cancel</span>
+<span class="font-label-sm text-label-sm text-error">ملغي</span>
+</span>
+</div>
+<div class="flex justify-between items-center mt-base pt-sm border-t border-outline-variant">
+<div class="font-label-md text-label-md">
+<span class="text-on-surface-variant">الإجمالي:</span>
+<span class="text-on-surface-variant">٩٥٠ ج.م</span>
+</div>
+<button class="text-secondary hover:text-secondary-fixed-dim font-label-md text-label-md transition-colors">تفاصيل الإلغاء</button>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Shared Component styling logic applied) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-lg bg-surface md:hidden border-t border-outline-variant shadow-sm">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant w-1/4 h-full active:bg-surface-container-high transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJX0V1E18OJfgOuWsqfU62klnSCLqbSl34eqV19tde5wt7A6fAZiOIIsM1ypiql7hpYPTTNIFpRzHR5v6PmoQiJnlgcJgtA5Jm8dW__Z4d4qLdFM9doiBnVd_hjF0cW2dCpCsQjA_G1zQsU61hhhOC0g0YK5ufyAcpi89skOifQd7h3omgGtCky4I0QuUTrMQ5SCfYDmmJbeJfLBDUyS9DtLj_o91SGBqTYZzGJ9gfbJdmQllkLa72GLbG0ePmFLTS_Zo" alt="Eldawody" class="h-4 w-auto object-contain mt-xs">
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant w-1/4 h-full active:bg-surface-container-high transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="location_on">location_on</span>
+<span class="font-label-sm text-label-sm mt-xs">Branches</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant w-1/4 h-full active:bg-surface-container-high transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+<span class="font-label-sm text-label-sm mt-xs">Search</span>
+</a>
+<a class="flex flex-col items-center justify-center text-primary dark:text-primary-fixed font-bold w-1/4 h-full scale-110 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="person" data-weight="fill" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-label-sm text-label-sm mt-xs">Account</span>
+</a>
+</nav>
+
+
+
+
+</body></html>

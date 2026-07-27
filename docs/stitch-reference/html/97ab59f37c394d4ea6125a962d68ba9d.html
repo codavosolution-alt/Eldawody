@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chatbot - Added to Cart</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-bright": "#f9f9f9",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "on-secondary-fixed": "#321200",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed-dim": "#c6c6c6",
+                        "on-error": "#ffffff",
+                        "inverse-surface": "#303030",
+                        "tertiary-fixed": "#e2e2e2",
+                        "secondary": "#934b19",
+                        "primary": "#000000",
+                        "on-background": "#1b1b1b",
+                        "on-surface-variant": "#4c4546",
+                        "surface": "#f9f9f9",
+                        "on-error-container": "#93000a",
+                        "inverse-primary": "#c6c6c6",
+                        "tertiary": "#000000",
+                        "on-primary-fixed": "#1b1b1b",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-high": "#e8e8e8",
+                        "primary-container": "#1b1b1b",
+                        "primary-fixed-dim": "#c6c6c6",
+                        "on-tertiary-fixed": "#1b1b1b",
+                        "error": "#ba1a1a",
+                        "primary-fixed": "#e2e2e2",
+                        "on-tertiary": "#ffffff",
+                        "surface-dim": "#dadada",
+                        "surface-variant": "#e2e2e2",
+                        "surface-tint": "#5e5e5e",
+                        "outline": "#7e7576",
+                        "on-primary-fixed-variant": "#474747",
+                        "surface-container-low": "#f3f3f3",
+                        "surface-container": "#eeeeee",
+                        "outline-variant": "#cfc4c5",
+                        "on-primary-container": "#848484",
+                        "inverse-on-surface": "#f1f1f1",
+                        "background": "#f9f9f9",
+                        "error-container": "#ffdad6",
+                        "secondary-fixed": "#ffdbc9",
+                        "on-tertiary-container": "#848484",
+                        "on-secondary-container": "#783603",
+                        "surface-container-highest": "#e2e2e2",
+                        "on-secondary-fixed-variant": "#753401",
+                        "on-surface": "#1b1b1b",
+                        "secondary-container": "#ffa26a",
+                        "tertiary-container": "#1b1b1b",
+                        "secondary-fixed-dim": "#ffb68c"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "xs": "4px",
+                        "lg": "48px",
+                        "sm": "12px",
+                        "container-max": "1280px",
+                        "margin-desktop": "auto",
+                        "md": "24px",
+                        "margin-mobile": "16px",
+                        "xl": "64px",
+                        "gutter-mobile": "16px",
+                        "base": "8px",
+                        "gutter-desktop": "24px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Alexandria"],
+                        "label-md": ["Alexandria"],
+                        "headline-lg": ["Alexandria"],
+                        "body-md": ["Alexandria"],
+                        "label-sm": ["Alexandria"],
+                        "title-lg": ["Alexandria"],
+                        "headline-md": ["Alexandria"],
+                        "headline-lg-mobile": ["Alexandria"],
+                        "display-lg": ["Alexandria"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "500" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "display-lg": ["40px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Alexandria', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface h-screen flex flex-col antialiased">
+<!-- Top App Bar -->
+<header class="bg-surface border-b border-outline-variant flex justify-between items-center w-full px-margin-mobile h-16 shrink-0">
+<div class="flex items-center gap-xs">
+<button class="w-12 h-12 flex items-center justify-center rounded-full hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-primary">arrow_forward</span>
+</button>
+<div class="flex items-center gap-sm">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-surface-variant">smart_toy</span>
+</div>
+<div>
+<h1 class="font-title-lg text-title-lg text-primary">المساعد الذكي</h1>
+<p class="font-label-sm text-label-sm text-secondary">متصل الآن</p>
+</div>
+</div>
+</div>
+<div class="relative">
+<button class="w-12 h-12 flex items-center justify-center rounded-full hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-primary">shopping_cart</span>
+</button>
+<span class="absolute top-2 right-2 flex h-5 w-5 items-center justify-center rounded-full bg-secondary text-on-secondary font-label-sm text-[10px]">1</span>
+</div>
+</header>
+<!-- Chat Area -->
+<main class="flex-1 overflow-y-auto p-margin-mobile flex flex-col gap-md">
+<!-- Assistant Message -->
+<div class="flex gap-sm">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest flex items-center justify-center shrink-0 mt-1">
+<span class="material-symbols-outlined text-on-surface-variant text-sm">smart_toy</span>
+</div>
+<div class="flex flex-col gap-sm max-w-[85%]">
+<div class="bg-surface-container-low rounded-2xl rounded-tr-none p-sm border border-outline-variant">
+<p class="font-body-md text-body-md text-on-surface">
+                        تمام! ضفت حذاء كاجوال رجالي أسود، مقاس 42، للسلة ✅
+                    </p>
+</div>
+<!-- Confirmation Card -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant overflow-hidden w-full shadow-sm">
+<div class="flex p-sm gap-sm items-center border-b border-outline-variant bg-surface-container-low">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-label-md text-label-md text-on-surface">تمت الإضافة للسلة</span>
+</div>
+<div class="p-sm flex gap-sm">
+<div class="w-24 h-24 rounded-lg bg-surface-container overflow-hidden shrink-0">
+<img class="w-full h-full object-cover" data-alt="A high-quality, studio-lit photograph of a premium men's black casual leather shoe. The shoe is positioned elegantly against a pure, bright white background. The lighting emphasizes the fine texture and craftsmanship of the leather. The mood is sophisticated and modern, fitting for a luxury menswear brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAH5Mg0Klt2E7MHmv_GhoHx_t4Mg-IP0bniF-3skAYyn1jkPub9aoNsReCfv2aRYqxwcecogT3obG1X8MXJHyOdfUPKczRPhqq7ljyz3rth6-tBYLlXlHX9V3NfHKfPA_7a-SazzpkuYz5M1L8wivd2UUfnWB6Bbs0ncEN913baC6W7lLjv0ikTJjb_GyEg4EwLsSwQ8r_aFmh_GDH1EVM8dyNZKxnU6YMWj8-qzFhL4Wex5EuKTjUdkQ"/>
+</div>
+<div class="flex flex-col justify-between flex-1 py-xs">
+<div>
+<h3 class="font-title-lg text-title-lg text-primary line-clamp-1">حذاء كاجوال رجالي</h3>
+<div class="flex flex-wrap gap-x-sm gap-y-xs mt-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<div class="w-3 h-3 rounded-full bg-primary border border-outline-variant"></div>
+                                        أسود
+                                    </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant bg-surface-container px-2 py-0.5 rounded">مقاس 42</span>
+</div>
+</div>
+<span class="font-label-md text-label-md text-secondary">2,700 ج.م</span>
+</div>
+</div>
+<div class="p-sm flex flex-col gap-xs pt-0">
+<button class="w-full bg-primary text-on-primary font-label-md text-label-md h-12 rounded-lg flex items-center justify-center gap-xs active:bg-inverse-surface transition-colors">
+                            عرض السلة
+                            <span class="material-symbols-outlined text-[18px]">shopping_cart</span>
+</button>
+<button class="w-full bg-surface-container-lowest border border-primary text-primary font-label-md text-label-md h-12 rounded-lg flex items-center justify-center active:bg-surface-container transition-colors">
+                            إتمام الطلب
+                        </button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Quick Replies & Input Area -->
+<footer class="bg-surface border-t border-outline-variant flex flex-col shrink-0 pb-safe">
+<!-- Quick Replies -->
+<div class="flex overflow-x-auto gap-xs p-margin-mobile pb-sm no-scrollbar">
+<button class="shrink-0 bg-surface-container-low border border-outline-variant text-primary font-label-md text-label-md px-4 h-10 rounded-full flex items-center active:bg-surface-container transition-colors">
+                رشّحلي حذاء تاني
+            </button>
+<button class="shrink-0 bg-surface-container-low border border-outline-variant text-primary font-label-md text-label-md px-4 h-10 rounded-full flex items-center active:bg-surface-container transition-colors">
+                اعرف مقاسي
+            </button>
+</div>
+<!-- Input Field -->
+<div class="px-margin-mobile pb-margin-mobile flex gap-xs items-center">
+<div class="flex-1 bg-surface-container-low rounded-full border border-outline-variant flex items-center px-4 h-12 focus-within:border-primary focus-within:bg-surface-container-lowest transition-colors">
+<input class="flex-1 bg-transparent border-none focus:ring-0 text-on-surface font-body-md text-body-md placeholder:text-on-surface-variant p-0" placeholder="اكتب رسالتك هنا..." type="text"/>
+<button class="w-8 h-8 flex items-center justify-center mr-2 rounded-full hover:bg-surface-container text-on-surface-variant transition-colors">
+<span class="material-symbols-outlined">mic</span>
+</button>
+</div>
+<button class="w-12 h-12 bg-primary text-on-primary rounded-full flex items-center justify-center shrink-0 active:bg-inverse-surface transition-colors">
+<span class="material-symbols-outlined" style="transform: rotate(180deg);">send</span>
+</button>
+</div>
+</footer>
+<!-- Toast Notification -->
+<div class="fixed top-20 left-1/2 -translate-x-1/2 bg-inverse-surface text-inverse-on-surface px-4 py-3 rounded-lg shadow-sm flex items-center gap-sm z-50 transition-opacity duration-300 opacity-100 pointer-events-none w-max max-w-[90vw]" id="toast">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-label-md text-label-md">تمت إضافة المنتج إلى السلة</span>
+</div>
+<script>
+        // Simple script to hide the toast after a few seconds
+        setTimeout(() => {
+            const toast = document.getElementById('toast');
+            if(toast) {
+                toast.classList.add('opacity-0');
+                setTimeout(() => toast.remove(), 300);
+            }
+        }, 3000);
+    </script>
+</body></html>

@@ -1,0 +1,256 @@
+<!DOCTYPE html><html dir="rtl" lang="ar"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>إضافة عنوان جديد - Eldawody</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#1b1b1b",
+                        "background": "#f9f9f9",
+                        "on-tertiary-container": "#848484",
+                        "on-secondary-fixed": "#321200",
+                        "on-error-container": "#93000a",
+                        "tertiary": "#000000",
+                        "on-secondary": "#ffffff",
+                        "outline": "#7e7576",
+                        "surface-tint": "#5e5e5e",
+                        "surface": "#f9f9f9",
+                        "primary-fixed": "#e2e2e2",
+                        "on-surface": "#1b1b1b",
+                        "surface-bright": "#f9f9f9",
+                        "on-secondary-container": "#783603",
+                        "on-primary-fixed-variant": "#474747",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed": "#e2e2e2",
+                        "tertiary-fixed-dim": "#c6c6c6",
+                        "tertiary-container": "#1b1b1b",
+                        "surface-container-highest": "#e2e2e2",
+                        "surface-container": "#eeeeee",
+                        "surface-container-high": "#e8e8e8",
+                        "inverse-surface": "#303030",
+                        "secondary-fixed-dim": "#ffb68c",
+                        "inverse-primary": "#c6c6c6",
+                        "on-tertiary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "error": "#ba1a1a",
+                        "inverse-on-surface": "#f1f1f1",
+                        "secondary": "#934b19",
+                        "on-background": "#1b1b1b",
+                        "secondary-fixed": "#ffdbc9",
+                        "primary": "#000000",
+                        "surface-container-low": "#f3f3f3",
+                        "surface-variant": "#e2e2e2",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "on-error": "#ffffff",
+                        "on-surface-variant": "#4c4546",
+                        "outline-variant": "#cfc4c5",
+                        "on-primary-fixed": "#1b1b1b",
+                        "primary-container": "#1b1b1b",
+                        "secondary-container": "#ffa26a",
+                        "on-primary-container": "#848484",
+                        "surface-dim": "#dadada",
+                        "primary-fixed-dim": "#c6c6c6",
+                        "on-secondary-fixed-variant": "#753401"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-mobile": "16px",
+                        "margin-desktop": "auto",
+                        "xs": "4px",
+                        "lg": "48px",
+                        "gutter-desktop": "24px",
+                        "xl": "64px",
+                        "gutter-mobile": "16px",
+                        "md": "24px",
+                        "container-max": "1280px",
+                        "base": "8px",
+                        "sm": "12px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Alexandria"],
+                        "headline-md": ["Alexandria"],
+                        "title-lg": ["Alexandria"],
+                        "headline-lg": ["Alexandria"],
+                        "display-lg": ["Alexandria"],
+                        "label-sm": ["Alexandria"],
+                        "label-md": ["Alexandria"],
+                        "headline-lg-mobile": ["Alexandria"],
+                        "body-lg": ["Alexandria"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "500" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "display-lg": ["40px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Alexandria', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen pb-[100px]">
+<!-- Top Navigation (Mobile Friendly) -->
+<header class="flex items-center justify-between p-margin-mobile border-b border-outline-variant bg-surface sticky top-0 z-40">
+<button class="w-[48px] h-[48px] flex items-center justify-center rounded bg-surface-container-low hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-on-surface" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-primary">إضافة عنوان جديد</h1>
+<div class="w-[48px] h-[48px] flex items-center justify-center"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCq8ztF7N5KGouZQlzj9BUH_pyym2t5vcsMmzdM1IPBGrqmf8bqodDJY36Rg2sF0BrY1CmkmfoOP2cjncgCbps8AWdE1NohJkX6Lacv8_WdhI2e_REwwyI3zKPUo5kCeZSo_C7mwKExHgsAXi3RXEQ-ClY2JI1ITOhVZflP8vtE3RbcclbLIufVaDu3h83OCbhgdyoEzE62oxfkuIPDqLPHoBQbALjusmv-ACwYjLbGxvg3xpAHndomSN6RzaOKI4SnTR0" alt="Eldawody" class="h-8 w-auto object-contain"></div> <!-- Spacer -->
+</header>
+<!-- Main Content -->
+<main class="p-margin-mobile max-w-[600px] mx-auto">
+<form class="space-y-md">
+<!-- Address Type -->
+<div class="space-y-sm">
+<label class="block font-label-md text-label-md text-on-surface">نوع العنوان</label>
+<div class="flex gap-sm">
+<label class="flex-1 cursor-pointer">
+<input checked="" class="peer sr-only" name="address_type" type="radio" value="home">
+<div class="flex items-center justify-center gap-2 p-3 border border-outline-variant rounded peer-checked:border-primary peer-checked:bg-primary-fixed peer-checked:text-on-primary-fixed transition-colors">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-label-md text-label-md">المنزل</span>
+</div>
+</label>
+<label class="flex-1 cursor-pointer">
+<input class="peer sr-only" name="address_type" type="radio" value="work">
+<div class="flex items-center justify-center gap-2 p-3 border border-outline-variant rounded peer-checked:border-primary peer-checked:bg-primary-fixed peer-checked:text-on-primary-fixed transition-colors">
+<span class="material-symbols-outlined" data-icon="work">work</span>
+<span class="font-label-md text-label-md">العمل</span>
+</div>
+</label>
+<label class="flex-1 cursor-pointer">
+<input class="peer sr-only" name="address_type" type="radio" value="other">
+<div class="flex items-center justify-center gap-2 p-3 border border-outline-variant rounded peer-checked:border-primary peer-checked:bg-primary-fixed peer-checked:text-on-primary-fixed transition-colors">
+<span class="material-symbols-outlined" data-icon="location_on">location_on</span>
+<span class="font-label-md text-label-md">آخر</span>
+</div>
+</label>
+</div>
+</div>
+<!-- Recipient Name -->
+<div class="space-y-xs">
+<label class="block font-label-md text-label-md text-on-surface" for="recipient_name">اسم المستلم</label>
+<input class="w-full p-3 bg-surface-container-low border border-outline-variant rounded focus:border-primary focus:ring-1 focus:ring-primary outline-none font-body-md text-body-md transition-shadow" id="recipient_name" placeholder="أدخل اسم المستلم بالكامل" type="text">
+</div>
+<!-- Phone Number -->
+<div class="space-y-xs">
+<label class="block font-label-md text-label-md text-on-surface" for="phone">رقم الهاتف</label>
+<input class="w-full p-3 bg-surface-container-low border border-outline-variant rounded focus:border-primary focus:ring-1 focus:ring-primary outline-none font-body-md text-body-md transition-shadow text-left" dir="ltr" id="phone" placeholder="+20 123 456 7890" type="tel">
+</div>
+<!-- Governorate & City (Row) -->
+<div class="flex gap-mobile">
+<div class="flex-1 space-y-xs">
+<label class="block font-label-md text-label-md text-on-surface" for="governorate">المحافظة</label>
+<select class="w-full p-3 bg-surface-container-low border border-outline-variant rounded focus:border-primary focus:ring-1 focus:ring-primary outline-none font-body-md text-body-md appearance-none" id="governorate">
+<option selected="" value="cairo">القاهرة (Cairo)</option>
+<option value="alexandria">الإسكندرية</option>
+<option value="giza">الجيزة</option>
+</select>
+</div>
+<div class="flex-1 space-y-xs">
+<label class="block font-label-md text-label-md text-on-surface" for="city">المدينة / المنطقة</label>
+<select class="w-full p-3 bg-surface-container-low border border-outline-variant rounded focus:border-primary focus:ring-1 focus:ring-primary outline-none font-body-md text-body-md appearance-none" id="city">
+<option selected="" value="nasr_city">مدينة نصر</option>
+<option value="heliopolis">مصر الجديدة</option>
+<option value="maadi">المعادي</option>
+</select>
+</div>
+</div>
+<!-- Street Name -->
+<div class="space-y-xs">
+<label class="block font-label-md text-label-md text-on-surface" for="street">اسم الشارع</label>
+<input class="w-full p-3 bg-surface-container-low border border-outline-variant rounded focus:border-primary focus:ring-1 focus:ring-primary outline-none font-body-md text-body-md transition-shadow" id="street" placeholder="اسم الشارع" type="text">
+</div>
+<!-- Building Details (Row) -->
+<div class="grid grid-cols-3 gap-sm">
+<div class="space-y-xs">
+<label class="block font-label-md text-label-md text-on-surface" for="building">رقم المبنى</label>
+<input class="w-full p-3 bg-surface-container-low border border-outline-variant rounded focus:border-primary focus:ring-1 focus:ring-primary outline-none font-body-md text-body-md transition-shadow text-center" id="building" type="text">
+</div>
+<div class="space-y-xs">
+<label class="block font-label-md text-label-md text-on-surface" for="floor">الدور</label>
+<input class="w-full p-3 bg-surface-container-low border border-outline-variant rounded focus:border-primary focus:ring-1 focus:ring-primary outline-none font-body-md text-body-md transition-shadow text-center" id="floor" type="text">
+</div>
+<div class="space-y-xs">
+<label class="block font-label-md text-label-md text-on-surface" for="apartment">الشقة</label>
+<input class="w-full p-3 bg-surface-container-low border border-outline-variant rounded focus:border-primary focus:ring-1 focus:ring-primary outline-none font-body-md text-body-md transition-shadow text-center" id="apartment" type="text">
+</div>
+</div>
+<!-- Landmark -->
+<div class="space-y-xs">
+<label class="block font-label-md text-label-md text-on-surface" for="landmark">أقرب علامة مميزة (اختياري)</label>
+<input class="w-full p-3 bg-surface-container-low border border-outline-variant rounded focus:border-primary focus:ring-1 focus:ring-primary outline-none font-body-md text-body-md transition-shadow" id="landmark" placeholder="بجوار صيدلية..." type="text">
+</div>
+<!-- Delivery Instructions -->
+<div class="space-y-xs">
+<label class="block font-label-md text-label-md text-on-surface" for="instructions">تعليمات التوصيل (اختياري)</label>
+<textarea class="w-full p-3 bg-surface-container-low border border-outline-variant rounded focus:border-primary focus:ring-1 focus:ring-primary outline-none font-body-md text-body-md transition-shadow resize-none" id="instructions" placeholder="أي تعليمات خاصة للمندوب..." rows="2"></textarea>
+</div>
+<!-- Default Checkbox -->
+<div class="pt-sm">
+<label class="flex items-center gap-sm cursor-pointer">
+<input class="w-5 h-5 rounded border-outline-variant text-primary focus:ring-primary bg-surface-container-low" type="checkbox">
+<span class="font-body-md text-body-md text-on-surface">اجعل هذا عنواني الافتراضي</span>
+</label>
+</div>
+<!-- Actions -->
+<div class="pt-md flex flex-col gap-sm">
+<button class="w-full py-3 bg-primary text-on-primary rounded font-label-md text-label-md hover:bg-surface-tint transition-colors" type="button">
+                    حفظ العنوان
+                </button>
+<button class="w-full py-3 bg-transparent border border-primary text-primary rounded font-label-md text-label-md hover:bg-surface-container transition-colors" type="button">
+                    إلغاء
+                </button>
+</div>
+</form>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-lg bg-surface md:hidden border-t border-outline-variant shadow-sm pb-safe">
+<a class="flex flex-col items-center justify-center text-on-surface-variant active:bg-surface-container-high scale-110 transition-all duration-200 w-full h-full" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBW2ZR9HMuje43ETI505FhHSRqZh8xMXsJvIHeY28zTKIDeZtVXHgdkGySziix6ObfSWgkfy596p_-W_hfnsGD9oiffb86VCx9BjfMfk2XRI7zrDlsBD4rNEMoEs7zmMgO93TpjoNRrSni37z60rOpEAALqrmOKWW-QtrIYn9HGOkA0Ge3it9CFJG_n3SJkfRbq0Lew6eEQhkq9UM9KYhk24_1YOYuOu7d2FlV9ISz8PrI6zgAaItIo-Jh0bhuBXK8gOKs" alt="Eldawody" class="h-4 w-auto object-contain mt-1">
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant active:bg-surface-container-high scale-110 transition-all duration-200 w-full h-full" href="#">
+<span class="material-symbols-outlined" data-icon="location_on">location_on</span>
+<span class="font-label-sm text-label-sm mt-1">Branches</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant active:bg-surface-container-high scale-110 transition-all duration-200 w-full h-full" href="#">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+<span class="font-label-sm text-label-sm mt-1">Search</span>
+</a>
+<a class="flex flex-col items-center justify-center text-primary font-bold active:bg-surface-container-high scale-110 transition-all duration-200 w-full h-full" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-label-sm text-label-sm mt-1">Account</span>
+</a>
+</nav>
+
+
+
+
+</body></html>

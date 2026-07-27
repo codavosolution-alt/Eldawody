@@ -1,0 +1,345 @@
+<!DOCTYPE html><html class="light" dir="rtl" lang="ar"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>رأيك يهمنا - مساعد الداودي</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container-high": "#e8e8e8",
+                      "primary-fixed-dim": "#c6c6c6",
+                      "error": "#ba1a1a",
+                      "tertiary-fixed-dim": "#c6c6c6",
+                      "inverse-primary": "#c6c6c6",
+                      "secondary": "#934b19",
+                      "primary-fixed": "#e2e2e2",
+                      "surface-container-highest": "#e2e2e2",
+                      "primary-container": "#1b1b1b",
+                      "surface-dim": "#dadada",
+                      "error-container": "#ffdad6",
+                      "background": "#f9f9f9",
+                      "surface-container-low": "#f3f3f3",
+                      "on-surface-variant": "#4c4546",
+                      "surface-variant": "#e2e2e2",
+                      "on-tertiary": "#ffffff",
+                      "on-secondary-fixed-variant": "#753401",
+                      "tertiary": "#000000",
+                      "on-tertiary-container": "#848484",
+                      "on-surface": "#1b1b1b",
+                      "surface-container": "#eeeeee",
+                      "on-primary-fixed": "#1b1b1b",
+                      "tertiary-container": "#1b1b1b",
+                      "on-error": "#ffffff",
+                      "on-secondary-container": "#783603",
+                      "on-error-container": "#93000a",
+                      "surface-container-lowest": "#ffffff",
+                      "secondary-container": "#ffa26a",
+                      "on-tertiary-fixed-variant": "#474747",
+                      "inverse-on-surface": "#f1f1f1",
+                      "on-primary-fixed-variant": "#474747",
+                      "on-secondary": "#ffffff",
+                      "outline": "#7e7576",
+                      "on-primary-container": "#848484",
+                      "surface-tint": "#5e5e5e",
+                      "surface": "#f9f9f9",
+                      "secondary-fixed": "#ffdbc9",
+                      "primary": "#000000",
+                      "outline-variant": "#cfc4c5",
+                      "secondary-fixed-dim": "#ffb68c",
+                      "tertiary-fixed": "#e2e2e2",
+                      "on-secondary-fixed": "#321200",
+                      "on-primary": "#ffffff",
+                      "inverse-surface": "#303030",
+                      "on-tertiary-fixed": "#1b1b1b",
+                      "surface-bright": "#f9f9f9",
+                      "on-background": "#1b1b1b"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "xs": "4px",
+                      "margin-mobile": "16px",
+                      "sm": "12px",
+                      "lg": "48px",
+                      "gutter-desktop": "24px",
+                      "gutter-mobile": "16px",
+                      "md": "24px",
+                      "margin-desktop": "auto",
+                      "container-max": "1280px",
+                      "xl": "64px",
+                      "base": "8px"
+              },
+              "fontFamily": {
+                      "body-md": [
+                              "Alexandria"
+                      ],
+                      "headline-lg-mobile": [
+                              "Alexandria"
+                      ],
+                      "label-sm": [
+                              "Alexandria"
+                      ],
+                      "headline-lg": [
+                              "Alexandria"
+                      ],
+                      "title-lg": [
+                              "Alexandria"
+                      ],
+                      "headline-md": [
+                              "Alexandria"
+                      ],
+                      "display-lg": [
+                              "Alexandria"
+                      ],
+                      "label-md": [
+                              "Alexandria"
+                      ],
+                      "body-lg": [
+                              "Alexandria"
+                      ]
+              },
+              "fontSize": {
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "title-lg": [
+                              "20px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display-lg": [
+                              "40px",
+                              {
+                                      "lineHeight": "52px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        .material-symbols-outlined {
+          font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        /* Ambient shadow for mobile overlay */
+        .ambient-shadow {
+            box-shadow: 0px -4px 20px rgba(0, 0, 0, 0.04);
+        }
+
+        /* Toast animation */
+        @keyframes slideUpFade {
+            0% { opacity: 0; transform: translateY(20px) translateX(-50%); }
+            100% { opacity: 1; transform: translateY(0) translateX(-50%); }
+        }
+        .toast-enter {
+            animation: slideUpFade 0.3s ease-out forwards;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body-md h-screen w-full flex flex-col md:hidden overflow-hidden relative">
+<!-- Top App Bar (Chat Header) -->
+<header class="w-full flex justify-between items-center px-gutter-mobile h-[64px] border-b border-outline-variant bg-surface-container-low shrink-0 relative z-10">
+<button aria-label="Close Chat" class="w-[48px] h-[48px] flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors focus:outline-none">
+<span class="material-symbols-outlined">close</span>
+</button>
+<div class="flex flex-col items-center justify-center">
+<h1 class="text-title-lg font-title-lg text-primary">مساعد Eldawody</h1>
+<span class="text-label-sm font-label-sm text-secondary flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-secondary block"></span>
+                متصل
+            </span>
+</div>
+<button aria-label="More Options" class="w-[48px] h-[48px] flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors focus:outline-none">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</header>
+<!-- Chat Canvas (Dimmed background for rating overlay) -->
+<main class="flex-1 w-full flex flex-col overflow-y-auto px-gutter-mobile py-md gap-md relative">
+<!-- Mock previous messages -->
+<div class="w-full flex flex-col gap-sm">
+<!-- User message -->
+<div class="self-end max-w-[85%] bg-surface-variant text-on-surface px-md py-sm rounded-t-xl rounded-br-none rounded-bl-xl border border-outline-variant">
+<p class="text-body-md font-body-md">أريد الاستفسار عن مقاسات حذاء لافورز الكلاسيكي.</p>
+<span class="text-label-sm font-label-sm text-on-surface-variant mt-1 block text-left">10:42 ص</span>
+</div>
+<!-- Bot message -->
+<div class="self-start max-w-[85%] bg-surface-container-low text-on-surface px-md py-sm rounded-t-xl rounded-bl-none rounded-br-xl border border-outline-variant">
+<p class="text-body-md font-body-md">حذاء لافورز الكلاسيكي متوفر حالياً بمقاسات من 40 إلى 45 في فرع شارع المركز.</p>
+<span class="text-label-sm font-label-sm text-on-surface-variant mt-1 block text-right">10:43 ص</span>
+</div>
+<!-- User message -->
+<div class="self-end max-w-[85%] bg-surface-variant text-on-surface px-md py-sm rounded-t-xl rounded-br-none rounded-bl-xl border border-outline-variant">
+<p class="text-body-md font-body-md">شكراً لك، سأقوم بزيارة الفرع اليوم.</p>
+<span class="text-label-sm font-label-sm text-on-surface-variant mt-1 block text-left">10:45 ص</span>
+</div>
+<!-- Bot message -->
+<div class="self-start max-w-[85%] bg-surface-container-low text-on-surface px-md py-sm rounded-t-xl rounded-bl-none rounded-br-xl border border-outline-variant">
+<p class="text-body-md font-body-md">على الرحب والسعة! نتمنى لك يوماً سعيداً وزيارة موفقة.</p>
+<span class="text-label-sm font-label-sm text-on-surface-variant mt-1 block text-right">10:46 ص</span>
+</div>
+</div>
+<!-- Dimming Overlay -->
+<div class="absolute inset-0 bg-primary/20 backdrop-blur-[2px] z-20"></div>
+</main>
+<!-- Rating Bottom Sheet / Modal (Anchored to bottom) -->
+<section aria-labelledby="rating-heading" class="absolute bottom-0 left-0 w-full bg-surface rounded-t-xl ambient-shadow z-30 flex flex-col pt-md pb-xl px-gutter-mobile border-t border-outline-variant transform transition-transform duration-300 translate-y-0">
+<!-- Drag Handle Indicator -->
+<div class="w-12 h-1 bg-outline-variant rounded-full mx-auto mb-md"></div>
+<div class="flex flex-col items-center text-center mb-md">
+<h2 class="text-headline-lg-mobile font-headline-lg-mobile text-primary mb-xs" id="rating-heading">رأيك يهمنا</h2>
+<p class="text-body-md font-body-md text-on-surface-variant">قيّم تجربتك مع مساعد Eldawody</p>
+</div>
+<!-- Star Rating (5 Selected) -->
+<div aria-label="تقييم المحادثة بالنجوم" class="flex justify-center gap-sm mb-lg" role="radiogroup">
+<button aria-checked="false" aria-label="1 نجمة" class="text-secondary focus:outline-none focus:ring-2 focus:ring-secondary rounded-full p-1" role="radio">
+<span class="material-symbols-outlined fill text-[40px]" style="font-size: 40px;">star</span>
+</button>
+<button aria-checked="false" aria-label="2 نجمة" class="text-secondary focus:outline-none focus:ring-2 focus:ring-secondary rounded-full p-1" role="radio">
+<span class="material-symbols-outlined fill text-[40px]" style="font-size: 40px;">star</span>
+</button>
+<button aria-checked="false" aria-label="3 نجوم" class="text-secondary focus:outline-none focus:ring-2 focus:ring-secondary rounded-full p-1" role="radio">
+<span class="material-symbols-outlined fill text-[40px]" style="font-size: 40px;">star</span>
+</button>
+<button aria-checked="false" aria-label="4 نجوم" class="text-secondary focus:outline-none focus:ring-2 focus:ring-secondary rounded-full p-1" role="radio">
+<span class="material-symbols-outlined fill text-[40px]" style="font-size: 40px;">star</span>
+</button>
+<button aria-checked="true" aria-label="5 نجوم" class="text-secondary focus:outline-none focus:ring-2 focus:ring-secondary rounded-full p-1" role="radio">
+<span class="material-symbols-outlined fill text-[40px]" style="font-size: 40px;">star</span>
+</button>
+</div>
+<!-- Feedback Chips -->
+<div class="w-full mb-md">
+<p class="text-label-md font-label-md text-on-surface mb-sm">ما الذي أعجبك؟ (اختياري)</p>
+<div class="flex flex-wrap gap-xs">
+<!-- Selected Chips -->
+<button class="px-sm py-2 rounded-full border border-primary bg-primary text-on-primary text-label-md font-label-md transition-colors focus:outline-none focus:ring-2 focus:ring-offset-1 focus:ring-primary">
+                    سرعة الرد
+                </button>
+<button class="px-sm py-2 rounded-full border border-primary bg-primary text-on-primary text-label-md font-label-md transition-colors focus:outline-none focus:ring-2 focus:ring-offset-1 focus:ring-primary">
+                    حل المشكلة
+                </button>
+<!-- Unselected Chips -->
+<button class="px-sm py-2 rounded-full border border-outline bg-transparent text-on-surface hover:bg-surface-container-high text-label-md font-label-md transition-colors focus:outline-none focus:ring-2 focus:ring-offset-1 focus:ring-primary">
+                    سهولة الاستخدام
+                </button>
+<button class="px-sm py-2 rounded-full border border-outline bg-transparent text-on-surface hover:bg-surface-container-high text-label-md font-label-md transition-colors focus:outline-none focus:ring-2 focus:ring-offset-1 focus:ring-primary">
+                    الترشيحات مناسبة
+                </button>
+<button class="px-sm py-2 rounded-full border border-outline bg-transparent text-on-surface hover:bg-surface-container-high text-label-md font-label-md transition-colors focus:outline-none focus:ring-2 focus:ring-offset-1 focus:ring-primary">
+                    أسلوب خدمة العملاء
+                </button>
+</div>
+</div>
+<!-- Comment Field -->
+<div class="w-full mb-lg">
+<label class="sr-only" for="feedback-comment">أضف تعليقاً</label>
+<textarea class="w-full bg-surface-container-high border border-outline-variant rounded-lg px-sm py-sm text-body-md font-body-md text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary resize-none" id="feedback-comment" placeholder="أضف تعليقاً إضافياً (اختياري)..." rows="2">التجربة كانت سهلة والرد واضح.</textarea>
+</div>
+<!-- Actions -->
+<div class="w-full flex gap-sm mt-auto">
+<button class="flex-1 bg-surface-container-high text-primary border border-outline-variant hover:bg-surface-variant rounded-lg py-sm px-md text-label-md font-label-md transition-colors focus:outline-none focus:ring-2 focus:ring-primary">
+                تخطي
+            </button>
+<button class="flex-[2] bg-primary text-on-primary rounded-lg py-sm px-md text-label-md font-label-md hover:bg-primary/90 transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary shadow-sm" onclick="showToast()">
+                إرسال التقييم
+            </button>
+</div>
+</section>
+<!-- Success Toast (Hidden by default, triggered by inline script for demo) -->
+<div class="hidden absolute bottom-[32px] left-1/2 -translate-x-1/2 bg-surface-container-highest border border-outline-variant text-on-surface px-md py-sm rounded-lg shadow-sm z-50 flex items-center gap-2" id="success-toast">
+<span class="material-symbols-outlined text-secondary">check_circle</span>
+<span class="text-label-md font-label-md">شكرًا لتقييمك</span>
+</div>
+<script>
+        function showToast() {
+            const toast = document.getElementById('success-toast');
+            toast.classList.remove('hidden');
+            toast.classList.add('toast-enter');
+            
+            // Optional: Hide the bottom sheet to simulate completion
+            const bottomSheet = document.querySelector('section');
+            bottomSheet.style.transform = 'translateY(100%)';
+            
+            // Optional: Remove dimming overlay
+            const overlay = document.querySelector('.backdrop-blur-\\[2px\\]');
+            if(overlay) overlay.style.opacity = '0';
+
+            setTimeout(() => {
+                toast.classList.remove('toast-enter');
+                toast.classList.add('hidden');
+            }, 3000);
+        }
+    </script>
+
+
+</body></html>

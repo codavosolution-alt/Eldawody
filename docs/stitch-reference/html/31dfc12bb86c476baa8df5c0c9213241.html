@@ -1,0 +1,223 @@
+<!DOCTYPE html><html dir="rtl" lang="ar"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>مساعد Eldawody - المحادثات السابقة</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-high": "#e8e8e8",
+                        "primary-fixed-dim": "#c6c6c6",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed-dim": "#c6c6c6",
+                        "inverse-primary": "#c6c6c6",
+                        "secondary": "#934b19",
+                        "primary-fixed": "#e2e2e2",
+                        "surface-container-highest": "#e2e2e2",
+                        "primary-container": "#1b1b1b",
+                        "surface-dim": "#dadada",
+                        "error-container": "#ffdad6",
+                        "background": "#f9f9f9",
+                        "surface-container-low": "#f3f3f3",
+                        "on-surface-variant": "#4c4546",
+                        "surface-variant": "#e2e2e2",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed-variant": "#753401",
+                        "tertiary": "#000000",
+                        "on-tertiary-container": "#848484",
+                        "on-surface": "#1b1b1b",
+                        "surface-container": "#eeeeee",
+                        "on-primary-fixed": "#1b1b1b",
+                        "tertiary-container": "#1b1b1b",
+                        "on-error": "#ffffff",
+                        "on-secondary-container": "#783603",
+                        "on-error-container": "#93000a",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-container": "#ffa26a",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "inverse-on-surface": "#f1f1f1",
+                        "on-primary-fixed-variant": "#474747",
+                        "on-secondary": "#ffffff",
+                        "outline": "#7e7576",
+                        "on-primary-container": "#848484",
+                        "surface-tint": "#5e5e5e",
+                        "surface": "#f9f9f9",
+                        "secondary-fixed": "#ffdbc9",
+                        "primary": "#000000",
+                        "outline-variant": "#cfc4c5",
+                        "secondary-fixed-dim": "#ffb68c",
+                        "tertiary-fixed": "#e2e2e2",
+                        "on-secondary-fixed": "#321200",
+                        "on-primary": "#ffffff",
+                        "inverse-surface": "#303030",
+                        "on-tertiary-fixed": "#1b1b1b",
+                        "surface-bright": "#f9f9f9",
+                        "on-background": "#1b1b1b"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "xs": "4px",
+                        "margin-mobile": "16px",
+                        "sm": "12px",
+                        "lg": "48px",
+                        "gutter-desktop": "24px",
+                        "gutter-mobile": "16px",
+                        "md": "24px",
+                        "margin-desktop": "auto",
+                        "container-max": "1280px",
+                        "xl": "64px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Alexandria"],
+                        "headline-lg-mobile": ["Alexandria"],
+                        "label-sm": ["Alexandria"],
+                        "headline-lg": ["Alexandria"],
+                        "title-lg": ["Alexandria"],
+                        "headline-md": ["Alexandria"],
+                        "display-lg": ["Alexandria"],
+                        "label-md": ["Alexandria"],
+                        "body-lg": ["Alexandria"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "500" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "display-lg": ["40px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Alexandria', sans-serif; }
+    </style>
+</head>
+<body class="bg-background min-h-screen flex items-center justify-center p-gutter-desktop relative">
+<!-- Mock Background Website Content (to show floating panel context) -->
+<div class="absolute inset-0 z-0 opacity-20 pointer-events-none overflow-hidden">
+<div class="max-w-container-max mx-auto px-gutter-desktop py-xl grid grid-cols-12 gap-md">
+<div class="col-span-12 h-64 bg-surface-container-high rounded-xl mb-lg"></div>
+<div class="col-span-4 h-96 bg-surface-container-high rounded-xl"></div>
+<div class="col-span-4 h-96 bg-surface-container-high rounded-xl"></div>
+<div class="col-span-4 h-96 bg-surface-container-high rounded-xl"></div>
+</div>
+</div>
+<!-- Floating Chatbot Panel -->
+<div class="relative z-10 w-full max-w-[400px] bg-surface rounded-xl shadow-[0px_4px_20px_rgba(0,0,0,0.08)] border border-outline-variant flex flex-col h-[700px] max-h-[921px]">
+<!-- Header -->
+<header class="flex items-center justify-between p-md border-b border-outline-variant bg-surface-container-lowest rounded-t-xl shrink-0">
+<div class="flex items-center gap-sm">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-surface-container hover:bg-surface-container-high transition-colors text-on-surface">
+<span class="material-symbols-outlined" data-icon="arrow_forward" data-weight="regular">arrow_forward</span>
+</button>
+<div>
+<h2 class="font-title-lg text-title-lg text-on-surface">المحادثات السابقة</h2>
+<p class="font-label-sm text-label-sm text-on-surface-variant">مساعد Eldawody</p>
+</div>
+</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container transition-colors text-on-surface-variant">
+<span class="material-symbols-outlined" data-icon="close" data-weight="regular">close</span>
+</button>
+</header>
+<!-- Search and Filters -->
+<div class="p-md shrink-0 border-b border-outline-variant bg-surface">
+<!-- Search Input -->
+<div class="relative mb-sm">
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none" data-icon="search" data-weight="regular">search</span>
+<input class="w-full h-12 pr-10 pl-4 bg-surface-container-high border-none rounded-lg font-label-md text-label-md text-on-surface focus:ring-1 focus:ring-primary placeholder:text-on-surface-variant outline-none transition-shadow" placeholder="ابحث في المحادثات..." type="text">
+</div>
+<!-- Filter Chips -->
+<div class="flex gap-xs overflow-x-auto pb-2 scrollbar-hide">
+<button class="shrink-0 px-4 py-2 bg-primary text-on-primary rounded-full font-label-sm text-label-sm transition-colors">
+                    الكل
+                </button>
+<button class="shrink-0 px-4 py-2 bg-surface-container border border-outline-variant text-on-surface rounded-full font-label-sm text-label-sm hover:bg-surface-container-high transition-colors">
+                    طلبات الشراء
+                </button>
+<button class="shrink-0 px-4 py-2 bg-surface-container border border-outline-variant text-on-surface rounded-full font-label-sm text-label-sm hover:bg-surface-container-high transition-colors">
+                    استفسارات الفروع
+                </button>
+<button class="shrink-0 px-4 py-2 bg-surface-container border border-outline-variant text-on-surface rounded-full font-label-sm text-label-sm hover:bg-surface-container-high transition-colors">
+                    الاسترجاع
+                </button>
+</div>
+</div>
+<!-- Conversation List -->
+<div class="flex-1 overflow-y-auto p-sm flex flex-col gap-xs bg-surface-container-lowest">
+<!-- Date Group Header -->
+<div class="px-sm py-2 mt-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant">هذا الأسبوع</span>
+</div>
+<!-- Card 1 -->
+<button class="w-full text-right p-md bg-surface border border-outline-variant rounded-lg hover:border-primary focus:border-primary outline-none transition-all group">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-label-md text-label-md text-on-surface truncate pr-2">استفسار عن مقاسات أحذية الكلاسيك</h3>
+<span class="shrink-0 font-label-sm text-label-sm text-on-surface-variant whitespace-nowrap">منذ يومين</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2 text-sm">مرحباً، هل يتوفر حذاء أوكسفورد الأسود مقاس 44 في فرع شارع المركز؟</p>
+<div class="mt-3 flex gap-2">
+<span class="inline-flex items-center px-2 py-1 bg-surface-container rounded font-label-sm text-label-sm text-on-surface-variant text-[10px]">استفسار فرع</span>
+</div>
+</button>
+<!-- Card 2 -->
+<button class="w-full text-right p-md bg-surface border border-outline-variant rounded-lg hover:border-primary focus:border-primary outline-none transition-all group">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-label-md text-label-md text-on-surface truncate pr-2">متابعة طلب رقم #45892</h3>
+<span class="shrink-0 font-label-sm text-label-sm text-on-surface-variant whitespace-nowrap">الثلاثاء</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2 text-sm">لقد قمت بطلب حذاء لافورز بني يوم الأحد، أريد معرفة حالة التوصيل.</p>
+<div class="mt-3 flex gap-2">
+<span class="inline-flex items-center px-2 py-1 bg-surface-container rounded font-label-sm text-label-sm text-on-surface-variant text-[10px]">طلب شراء</span>
+</div>
+</button>
+<!-- Date Group Header -->
+<div class="px-sm py-2 mt-4">
+<span class="font-label-sm text-label-sm text-on-surface-variant">الأسبوع الماضي</span>
+</div>
+<!-- Card 3 -->
+<button class="w-full text-right p-md bg-surface border border-outline-variant rounded-lg hover:border-primary focus:border-primary outline-none transition-all group">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-label-md text-label-md text-on-surface truncate pr-2">سياسة الاسترجاع للحذاء الرياضي</h3>
+<span class="shrink-0 font-label-sm text-label-sm text-on-surface-variant whitespace-nowrap">12 أكتوبر</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2 text-sm">كيف يمكنني استرجاع حذاء رياضي لم يكن المقاس مناسباً؟ وهل يمكن التبديل من الفرع؟</p>
+<div class="mt-3 flex gap-2">
+<span class="inline-flex items-center px-2 py-1 bg-surface-container rounded font-label-sm text-label-sm text-on-surface-variant text-[10px]">استرجاع</span>
+</div>
+</button>
+<!-- Load More (Mock) -->
+<div class="p-4 flex justify-center mt-2">
+<button class="font-label-md text-label-md text-secondary hover:text-primary transition-colors flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]" data-icon="refresh" data-weight="regular">refresh</span>
+                    تحميل المزيد
+                </button>
+</div>
+</div>
+<!-- Bottom Action -->
+<div class="p-sm border-t border-outline-variant bg-surface shrink-0">
+<button class="w-full h-12 bg-primary text-on-primary rounded-lg font-label-md text-label-md hover:opacity-90 transition-opacity flex items-center justify-center gap-2">
+<span class="material-symbols-outlined" data-icon="add" data-weight="regular">add</span>
+                محادثة جديدة
+            </button>
+</div>
+</div>
+
+
+</body></html>

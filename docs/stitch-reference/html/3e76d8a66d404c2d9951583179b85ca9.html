@@ -1,0 +1,302 @@
+<!DOCTYPE html><html dir="rtl" lang="ar"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Chatbot Preference Questions - Eldawody</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-bright": "#f9f9f9",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "on-secondary-fixed": "#321200",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed-dim": "#c6c6c6",
+                        "on-error": "#ffffff",
+                        "inverse-surface": "#303030",
+                        "tertiary-fixed": "#e2e2e2",
+                        "secondary": "#934b19",
+                        "primary": "#000000",
+                        "on-background": "#1b1b1b",
+                        "on-surface-variant": "#4c4546",
+                        "surface": "#f9f9f9",
+                        "on-error-container": "#93000a",
+                        "inverse-primary": "#c6c6c6",
+                        "tertiary": "#000000",
+                        "on-primary-fixed": "#1b1b1b",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-high": "#e8e8e8",
+                        "primary-container": "#1b1b1b",
+                        "primary-fixed-dim": "#c6c6c6",
+                        "on-tertiary-fixed": "#1b1b1b",
+                        "error": "#ba1a1a",
+                        "primary-fixed": "#e2e2e2",
+                        "on-tertiary": "#ffffff",
+                        "surface-dim": "#dadada",
+                        "surface-variant": "#e2e2e2",
+                        "surface-tint": "#5e5e5e",
+                        "outline": "#7e7576",
+                        "on-primary-fixed-variant": "#474747",
+                        "surface-container-low": "#f3f3f3",
+                        "surface-container": "#eeeeee",
+                        "outline-variant": "#cfc4c5",
+                        "on-primary-container": "#848484",
+                        "inverse-on-surface": "#f1f1f1",
+                        "background": "#f9f9f9",
+                        "error-container": "#ffdad6",
+                        "secondary-fixed": "#ffdbc9",
+                        "on-tertiary-container": "#848484",
+                        "on-secondary-container": "#783603",
+                        "surface-container-highest": "#e2e2e2",
+                        "on-secondary-fixed-variant": "#753401",
+                        "on-surface": "#1b1b1b",
+                        "secondary-container": "#ffa26a",
+                        "tertiary-container": "#1b1b1b",
+                        "secondary-fixed-dim": "#ffb68c"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "xs": "4px",
+                        "lg": "48px",
+                        "sm": "12px",
+                        "container-max": "1280px",
+                        "margin-desktop": "auto",
+                        "md": "24px",
+                        "margin-mobile": "16px",
+                        "xl": "64px",
+                        "gutter-mobile": "16px",
+                        "base": "8px",
+                        "gutter-desktop": "24px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Alexandria"],
+                        "label-md": ["Alexandria"],
+                        "headline-lg": ["Alexandria"],
+                        "body-md": ["Alexandria"],
+                        "label-sm": ["Alexandria"],
+                        "title-lg": ["Alexandria"],
+                        "headline-md": ["Alexandria"],
+                        "headline-lg-mobile": ["Alexandria"],
+                        "display-lg": ["Alexandria"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "500" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "display-lg": ["40px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Alexandria', sans-serif; }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col relative overflow-hidden">
+<!-- Ambient Background Element -->
+<div class="absolute inset-0 z-0 pointer-events-none overflow-hidden">
+<div class="absolute -top-1/4 -right-1/4 w-[1000px] h-[1000px] bg-surface-container-high rounded-full opacity-30 blur-[100px]"></div>
+<div class="absolute -bottom-1/4 -left-1/4 w-[800px] h-[800px] bg-secondary-fixed rounded-full opacity-20 blur-[80px]"></div>
+</div>
+<!-- TopNavBar -->
+<nav class="bg-surface border-b border-outline-variant docked full-width top-0 z-50">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto h-xl">
+<div class="flex items-center gap-md">
+<a class="font-display-lg text-display-lg font-bold text-primary" href="#">Eldawody</a>
+<div class="hidden md:flex gap-md mr-lg">
+<a class="font-title-lg text-title-lg text-on-surface-variant hover:text-primary transition-colors" href="#">Collections</a>
+<a class="font-title-lg text-title-lg text-on-surface-variant hover:text-primary transition-colors" href="#">Branches</a>
+<a class="font-title-lg text-title-lg text-on-surface-variant hover:text-primary transition-colors" href="#">About</a>
+</div>
+</div>
+<div class="flex items-center gap-md">
+<div class="hidden md:flex bg-surface-container-low border border-outline-variant rounded px-sm py-xs items-center">
+<span class="material-symbols-outlined text-outline">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-body-md font-body-md text-on-surface mr-sm w-48" placeholder="Search..." type="text">
+</div>
+<button class="text-on-surface-variant hover:text-primary transition-colors scale-95 active:scale-90 transition-transform">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary transition-colors scale-95 active:scale-90 transition-transform">
+<span class="material-symbols-outlined">shopping_cart</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary transition-colors scale-95 active:scale-90 transition-transform">
+<span class="material-symbols-outlined">person</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-grow z-10 w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto py-lg flex justify-center items-center">
+<!-- Chatbot Panel -->
+<div class="w-full max-w-2xl bg-surface-container-lowest border border-outline-variant rounded-xl shadow-[0px_4px_20px_rgba(0,0,0,0.04)] overflow-hidden flex flex-col h-[700px]">
+<!-- Chat Header -->
+<div class="bg-surface-container-low border-b border-outline-variant p-md flex items-center justify-between">
+<div class="flex items-center gap-sm">
+<div class="w-10 h-10 bg-primary text-on-primary rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">smart_toy</span>
+</div>
+<div>
+<h2 class="font-headline-md text-headline-md text-primary m-0">مساعد Eldawody</h2>
+<p class="font-label-sm text-label-sm text-on-surface-variant m-0">متصل الآن - يساعد Eldawody في اختيار حذائك المناسب</p>
+</div>
+</div>
+<button class="text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<!-- Chat Area -->
+<div class="flex-grow overflow-y-auto p-md flex flex-col gap-md bg-surface-bright">
+<!-- Time Separator -->
+<div class="flex justify-center my-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant bg-surface-container rounded-full px-sm py-xs">اليوم, ١٠:٣٠ ص</span>
+</div>
+<!-- Bot Message 1: Usage -->
+<div class="flex flex-col gap-xs items-start max-w-[80%]">
+<div class="flex items-end gap-sm">
+<div class="bg-surface-container-high text-on-surface p-sm rounded-lg rounded-tr-none border border-outline-variant">
+<p class="font-body-md text-body-md m-0">أكيد! هسألك كام سؤال بسيط علشان أرشّحلك الأنسب.</p>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-outline mx-sm">١٠:٣٠ ص</span>
+</div>
+<!-- User Message 1: Answer Usage -->
+<div class="flex flex-col gap-xs items-end self-end max-w-[80%]">
+<div class="flex items-end gap-sm">
+<div class="bg-primary text-on-primary p-sm rounded-lg rounded-tl-none">
+<p class="font-body-md text-body-md m-0">مشاوير وخروجات</p>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-outline mx-sm">١٠:٣١ ص</span>
+</div>
+<!-- Bot Message 2: Budget -->
+<div class="flex flex-col gap-xs items-start max-w-[80%]">
+<div class="flex items-end gap-sm">
+<div class="bg-surface-container-high text-on-surface p-sm rounded-lg rounded-tr-none border border-outline-variant">
+<p class="font-body-md text-body-md m-0">اختيار ممتاز. ما هي الميزانية التقريبية التي تفضلها؟</p>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-outline mx-sm">١٠:٣١ ص</span>
+</div>
+<!-- User Message 2: Answer Budget -->
+<div class="flex flex-col gap-xs items-end self-end max-w-[80%]">
+<div class="flex items-end gap-sm">
+<div class="bg-primary text-on-primary p-sm rounded-lg rounded-tl-none">
+<p class="font-body-md text-body-md m-0">من 2,500 إلى 3,200 ج.م</p>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-outline mx-sm">١٠:٣٢ ص</span>
+</div>
+<!-- Bot Message 3: Color -->
+<div class="flex flex-col gap-xs items-start max-w-[80%]">
+<div class="flex items-end gap-sm">
+<div class="bg-surface-container-high text-on-surface p-sm rounded-lg rounded-tr-none border border-outline-variant">
+<p class="font-body-md text-body-md m-0">عظيم. هل هناك لون معين تفضله للأحذية الكاجوال؟</p>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-outline mx-sm">١٠:٣٢ ص</span>
+</div>
+<!-- User Message 3: Answer Color -->
+<div class="flex flex-col gap-xs items-end self-end max-w-[80%]">
+<div class="flex items-end gap-sm">
+<div class="bg-primary text-on-primary p-sm rounded-lg rounded-tl-none">
+<p class="font-body-md text-body-md m-0">أسود أو كحلي</p>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-outline mx-sm">١٠:٣٣ ص</span>
+</div>
+<!-- Bot Message 4: Size Selection (Current Active State) -->
+<div class="flex flex-col gap-xs items-start max-w-[80%]">
+<div class="flex items-end gap-sm">
+<div class="bg-surface-container-high text-on-surface p-sm rounded-lg rounded-tr-none border border-outline-variant">
+<p class="font-body-md text-body-md m-0 mb-sm">أخيراً، برجاء اختيار مقاس الحذاء المناسب لك:</p>
+<!-- Interactive Size Selector Grid within chat bubble -->
+<div class="grid grid-cols-4 gap-sm">
+<button class="w-10 h-10 rounded border border-outline-variant bg-surface text-on-surface font-label-md text-label-md hover:bg-surface-container transition-colors flex items-center justify-center">40</button>
+<button class="w-10 h-10 rounded border border-outline-variant bg-surface text-on-surface font-label-md text-label-md hover:bg-surface-container transition-colors flex items-center justify-center">41</button>
+<!-- Active Size 42 -->
+<button class="w-10 h-10 rounded border-2 border-primary bg-primary text-on-primary font-label-md text-label-md shadow-sm flex items-center justify-center">42</button>
+<button class="w-10 h-10 rounded border border-outline-variant bg-surface text-on-surface font-label-md text-label-md hover:bg-surface-container transition-colors flex items-center justify-center">43</button>
+<button class="w-10 h-10 rounded border border-outline-variant bg-surface text-on-surface font-label-md text-label-md hover:bg-surface-container transition-colors flex items-center justify-center">44</button>
+<button class="w-10 h-10 rounded border border-outline-variant bg-surface text-on-surface font-label-md text-label-md hover:bg-surface-container transition-colors flex items-center justify-center">45</button>
+<button class="w-10 h-10 rounded border border-outline-variant bg-surface text-on-surface font-label-md text-label-md hover:bg-surface-container transition-colors flex items-center justify-center">46</button>
+</div>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-outline mx-sm">١٠:٣٣ ص</span>
+</div>
+</div>
+<!-- Chat Footer / Input Area -->
+<div class="bg-surface-container-lowest border-t border-outline-variant p-md">
+<!-- Action Button since preferences are mostly collected -->
+<button class="w-full bg-primary text-on-primary font-label-md text-label-md h-12 rounded hover:bg-primary-container transition-colors flex items-center justify-center gap-sm">
+                    اعرض الترشيحات
+                    <span class="material-symbols-outlined">arrow_forward</span>
+</button><button class="w-full mt-sm border border-outline-variant text-on-surface font-label-md text-label-md h-12 rounded hover:bg-surface-container transition-colors flex items-center justify-center gap-sm"><span class="material-symbols-outlined">straighten</span>مش متأكد من مقاسي</button>
+<!-- Fallback standard input (disabled looking to focus on action) -->
+<div class="mt-sm flex gap-sm opacity-50 pointer-events-none hidden">
+<input class="flex-grow bg-surface-container-low border border-outline-variant rounded px-sm py-xs font-body-md text-body-md text-on-surface focus:ring-0 focus:border-primary" placeholder="اكتب رسالتك هنا..." type="text">
+<button class="bg-surface-container-high text-on-surface w-10 h-10 rounded flex items-center justify-center border border-outline-variant">
+<span class="material-symbols-outlined">send</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full bg-surface-container-lowest border-t border-outline-variant z-10">
+<div class="w-full py-lg px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-4 gap-lg">
+<div class="flex flex-col gap-sm">
+<span class="font-headline-lg text-headline-lg font-bold text-primary">Eldawody</span>
+<p class="font-body-md text-body-md text-on-surface-variant">© 2024 Eldawody Egyptian Leather. All rights reserved.</p>
+</div>
+<div class="flex flex-col gap-sm">
+<span class="font-title-lg text-title-lg font-semibold text-primary">Collections</span>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Classic</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Genuine Leather</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Loafers</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Casual</a>
+</div>
+<div class="flex flex-col gap-sm">
+<span class="font-title-lg text-title-lg font-semibold text-primary">Branches</span>
+<div class="flex items-center gap-xs font-body-md text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">location_on</span>
+                    Branch: شارع المركز
+                </div>
+<div class="flex items-center gap-xs font-body-md text-body-md text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">location_on</span>
+                    Branch: شارع الشهيد المغربي
+                </div>
+</div>
+<div class="flex flex-col gap-sm">
+<span class="font-title-lg text-title-lg font-semibold text-primary">Connect</span>
+<div class="flex gap-sm">
+<a class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-on-surface hover:bg-surface-variant transition-colors" href="#">
+<span class="material-symbols-outlined">mail</span>
+</a>
+</div>
+</div>
+</div>
+</footer>
+
+
+
+
+</body></html>

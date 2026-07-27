@@ -1,0 +1,269 @@
+<!DOCTYPE html><html dir="rtl" lang="ar"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Eldawody - الأسئلة الشائعة</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-dim": "#dadada",
+                        "secondary-container": "#ffa26a",
+                        "primary-container": "#1b1b1b",
+                        "on-tertiary": "#ffffff",
+                        "on-surface": "#1b1b1b",
+                        "tertiary-container": "#1b1b1b",
+                        "surface": "#f9f9f9",
+                        "on-surface-variant": "#4c4546",
+                        "background": "#f9f9f9",
+                        "outline": "#7e7576",
+                        "on-primary-fixed-variant": "#474747",
+                        "surface-container-highest": "#e2e2e2",
+                        "surface-variant": "#e2e2e2",
+                        "surface-container-low": "#f3f3f3",
+                        "error": "#ba1a1a",
+                        "secondary-fixed": "#ffdbc9",
+                        "secondary": "#934b19",
+                        "primary-fixed": "#e2e2e2",
+                        "on-tertiary-container": "#848484",
+                        "outline-variant": "#cfc4c5",
+                        "inverse-on-surface": "#f1f1f1",
+                        "inverse-surface": "#303030",
+                        "on-error": "#ffffff",
+                        "primary-fixed-dim": "#c6c6c6",
+                        "on-error-container": "#93000a",
+                        "tertiary": "#000000",
+                        "tertiary-fixed-dim": "#c6c6c6",
+                        "surface-bright": "#f9f9f9",
+                        "secondary-fixed-dim": "#ffb68c",
+                        "primary": "#000000",
+                        "on-background": "#1b1b1b",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "on-secondary-fixed-variant": "#753401",
+                        "on-primary-fixed": "#1b1b1b",
+                        "surface-container-high": "#e8e8e8",
+                        "on-secondary-fixed": "#321200",
+                        "error-container": "#ffdad6",
+                        "on-secondary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-tint": "#5e5e5e",
+                        "on-primary-container": "#848484",
+                        "on-tertiary-fixed": "#1b1b1b",
+                        "on-primary": "#ffffff",
+                        "on-secondary-container": "#783603",
+                        "tertiary-fixed": "#e2e2e2",
+                        "surface-container": "#eeeeee",
+                        "inverse-primary": "#c6c6c6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "gutter-mobile": "16px",
+                        "md": "24px",
+                        "sm": "12px",
+                        "margin-mobile": "16px",
+                        "container-max": "1280px",
+                        "lg": "48px",
+                        "gutter-desktop": "24px",
+                        "base": "8px",
+                        "xs": "4px",
+                        "xl": "64px",
+                        "margin-desktop": "auto"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Alexandria"],
+                        "label-md": ["Alexandria"],
+                        "headline-md": ["Alexandria"],
+                        "body-md": ["Alexandria"],
+                        "label-sm": ["Alexandria"],
+                        "display-lg": ["Alexandria"],
+                        "title-lg": ["Alexandria"],
+                        "headline-lg-mobile": ["Alexandria"],
+                        "headline-lg": ["Alexandria"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+                        "display-lg": ["40px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "500" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Alexandria', sans-serif; background-color: #f9f9f9; color: #1b1b1b; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        .accordion-content { transition: max-height 0.3s ease-out, opacity 0.3s ease-out; max-height: 0; opacity: 0; overflow: hidden; }
+        .accordion-content.open { max-height: 500px; opacity: 1; }
+        .accordion-icon { transition: transform 0.3s ease; }
+        .accordion-btn[aria-expanded="true"] .accordion-icon { transform: rotate(180deg); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background pb-[72px]">
+<!-- TopNavBar (Hidden on Mobile as per constraints, but included structurally if needed for responsive context. Here we implement a simplified mobile header) -->
+<header class="sticky top-0 z-50 bg-surface border-b border-outline-variant flex justify-between items-center w-full px-margin-mobile h-16 md:hidden">
+<div class="flex items-center gap-sm">
+<button aria-label="Back" class="p-xs text-on-surface">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-primary">الأسئلة الشائعة</h1>
+</div>
+<div class="flex items-center h-full"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBP4bj9lVW03Y-CCO_terjVxG37-0KujvmlaPyBbl3ioZlzpKW7VRlBhv_7mnJxlIYyUUt7aRpoxnmObmDYKWr3NT6GR1PsYzT-gdBM8u_HP4kCIBPuAovJkcc4uoxTFmhwrL-6vxm4k16rfgM6FPJJgM7lmCzAZX44Xpmc-4bnNdBkGJc3IqGNp3QK8CRLBGg8y-N81mW4F6PxkrWWgNRy_MyT8Aa-nQzws6aEp_cRc3ZTpJmG_T4ZF39Pq0Ba7VS16fY" alt="ELDAWODY Symbol" class="h-8 w-auto object-contain"></div>
+</header>
+<main class="w-full max-w-container-max mx-auto px-margin-mobile py-md flex flex-col gap-lg">
+<!-- Search Section -->
+<section class="w-full">
+<div class="relative w-full">
+<span class="material-symbols-outlined absolute right-sm top-1/2 -translate-y-1/2 text-on-surface-variant">search</span>
+<input class="w-full bg-surface-container-low border border-outline-variant rounded-DEFAULT py-sm pr-[40px] pl-sm font-body-md text-body-md text-on-surface focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary placeholder-on-surface-variant transition-colors" placeholder="بم يمكننا مساعدتك؟" type="text">
+</div>
+</section>
+<!-- Categories (Horizontal Scroll) -->
+<section class="w-full overflow-x-auto no-scrollbar -mx-margin-mobile px-margin-mobile">
+<div class="flex gap-sm w-max">
+<button class="bg-primary text-on-primary border border-primary rounded-full px-md py-sm font-label-md text-label-md whitespace-nowrap transition-colors">
+                    الكل
+                </button>
+<button class="bg-surface text-on-surface-variant border border-outline-variant rounded-full px-md py-sm font-label-md text-label-md whitespace-nowrap hover:bg-surface-container-low transition-colors">
+                    الطلبات والشحن
+                </button>
+<button class="bg-surface text-on-surface-variant border border-outline-variant rounded-full px-md py-sm font-label-md text-label-md whitespace-nowrap hover:bg-surface-container-low transition-colors">
+                    الاسترجاع والاستبدال
+                </button>
+<button class="bg-surface text-on-surface-variant border border-outline-variant rounded-full px-md py-sm font-label-md text-label-md whitespace-nowrap hover:bg-surface-container-low transition-colors">
+                    المنتجات والخامات
+                </button>
+<button class="bg-surface text-on-surface-variant border border-outline-variant rounded-full px-md py-sm font-label-md text-label-md whitespace-nowrap hover:bg-surface-container-low transition-colors">
+                    الفروع
+                </button>
+</div>
+</section>
+<!-- Accordion FAQ List -->
+<section class="w-full flex flex-col gap-base">
+<!-- FAQ Item 1 -->
+<div class="bg-surface border border-outline-variant rounded-lg overflow-hidden shadow-[0px_4px_20px_rgba(0,0,0,0.04)]">
+<button aria-expanded="false" class="accordion-btn w-full flex justify-between items-center p-md bg-surface text-on-surface hover:bg-surface-container-low transition-colors text-right" onclick="toggleAccordion(this)">
+<span class="font-title-lg text-title-lg font-semibold">كم يستغرق توصيل الطلب؟</span>
+<span class="material-symbols-outlined accordion-icon text-on-surface-variant">expand_more</span>
+</button>
+<div class="accordion-content bg-surface-container-low px-md">
+<p class="py-sm font-body-md text-body-md text-on-surface-variant">
+                        يستغرق التوصيل داخل القاهرة والجيزة من 2 إلى 3 أيام عمل. للمحافظات الأخرى، قد يستغرق من 3 إلى 5 أيام عمل، حسب شركة الشحن.
+                    </p>
+</div>
+</div>
+<!-- FAQ Item 2 -->
+<div class="bg-surface border border-outline-variant rounded-lg overflow-hidden shadow-[0px_4px_20px_rgba(0,0,0,0.04)]">
+<button aria-expanded="false" class="accordion-btn w-full flex justify-between items-center p-md bg-surface text-on-surface hover:bg-surface-container-low transition-colors text-right" onclick="toggleAccordion(this)">
+<span class="font-title-lg text-title-lg font-semibold">ما هي سياسة الاسترجاع والاستبدال؟</span>
+<span class="material-symbols-outlined accordion-icon text-on-surface-variant">expand_more</span>
+</button>
+<div class="accordion-content bg-surface-container-low px-md">
+<p class="py-sm font-body-md text-body-md text-on-surface-variant">
+                        يمكنك استرجاع أو استبدال المنتجات خلال 14 يوماً من تاريخ الاستلام، بشرط أن يكون المنتج بحالته الأصلية وغير مستخدم، مع إرفاق فاتورة الشراء الأصلية.
+                    </p>
+</div>
+</div>
+<!-- FAQ Item 3 -->
+<div class="bg-surface border border-outline-variant rounded-lg overflow-hidden shadow-[0px_4px_20px_rgba(0,0,0,0.04)]">
+<button aria-expanded="false" class="accordion-btn w-full flex justify-between items-center p-md bg-surface text-on-surface hover:bg-surface-container-low transition-colors text-right" onclick="toggleAccordion(this)">
+<span class="font-title-lg text-title-lg font-semibold">كيف أعرف مقاسي الصحيح؟</span>
+<span class="material-symbols-outlined accordion-icon text-on-surface-variant">expand_more</span>
+</button>
+<div class="accordion-content bg-surface-container-low px-md">
+<p class="py-sm font-body-md text-body-md text-on-surface-variant">
+                        يمكنك الاطلاع على دليل المقاسات المتوفر في صفحة كل منتج. نوصي بقياس قدمك بالسم ومطابقتها مع الجدول لضمان المقاس الأمثل للأحذية الجلدية.
+                    </p>
+</div>
+</div>
+<!-- FAQ Item 4 -->
+<div class="bg-surface border border-outline-variant rounded-lg overflow-hidden shadow-[0px_4px_20px_rgba(0,0,0,0.04)]">
+<button aria-expanded="false" class="accordion-btn w-full flex justify-between items-center p-md bg-surface text-on-surface hover:bg-surface-container-low transition-colors text-right" onclick="toggleAccordion(this)">
+<span class="font-title-lg text-title-lg font-semibold">هل يتوفر شحن دولي؟</span>
+<span class="material-symbols-outlined accordion-icon text-on-surface-variant">expand_more</span>
+</button>
+<div class="accordion-content bg-surface-container-low px-md">
+<p class="py-sm font-body-md text-body-md text-on-surface-variant">
+                        حالياً، خدمات الشحن تقتصر على داخل جمهورية مصر العربية. نسعى لتوسيع خدماتنا لتشمل الشحن الدولي قريباً.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Contact CTA -->
+<section class="w-full mt-md bg-surface-container-high rounded-xl p-md flex flex-col items-center text-center gap-sm border border-outline-variant shadow-[0px_4px_20px_rgba(0,0,0,0.04)]">
+<span class="material-symbols-outlined text-[48px] text-on-surface-variant font-light">support_agent</span>
+<h3 class="font-title-lg text-title-lg text-on-surface">لم تجد إجابتك؟</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-sm">فريق خدمة العملاء لدينا جاهز لمساعدتك في أي وقت.</p>
+<button class="w-full bg-primary text-on-primary font-label-md text-label-md py-sm px-md rounded-DEFAULT flex justify-center items-center gap-xs hover:bg-on-surface-variant transition-colors">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+                تواصل معنا
+            </button>
+</section>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-3 md:hidden bg-surface dark:bg-inverse-surface border-t border-outline-variant shadow-sm rounded-t-xl">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant hover:bg-surface-container-low dark:hover:bg-surface-container-highest transition-colors rounded-lg p-2 w-[64px]" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">storefront</span>
+<span class="font-label-sm text-[12px] leading-[16px] font-medium mt-1">Shop</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant hover:bg-surface-container-low dark:hover:bg-surface-container-highest transition-colors rounded-lg p-2 w-[64px]" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">location_on</span>
+<span class="font-label-sm text-[12px] leading-[16px] font-medium mt-1">Branches</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant hover:bg-surface-container-low dark:hover:bg-surface-container-highest transition-colors rounded-lg p-2 w-[64px]" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">search</span>
+<span class="font-label-sm text-[12px] leading-[16px] font-medium mt-1">Search</span>
+</a>
+<a class="flex flex-col items-center justify-center text-secondary dark:text-secondary-fixed-dim font-bold hover:bg-surface-container-low dark:hover:bg-surface-container-highest scale-95 transition-transform duration-150 rounded-lg p-2 w-[64px]" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-label-sm text-[12px] leading-[16px] font-medium mt-1">Account</span>
+</a>
+</nav>
+<script>
+        function toggleAccordion(btn) {
+            const content = btn.nextElementSibling;
+            const isExpanded = btn.getAttribute('aria-expanded') === 'true';
+            
+            // Close all others (optional, for accordion behavior vs collapsible)
+            document.querySelectorAll('.accordion-btn').forEach(otherBtn => {
+                if (otherBtn !== btn) {
+                    otherBtn.setAttribute('aria-expanded', 'false');
+                    otherBtn.nextElementSibling.classList.remove('open');
+                }
+            });
+
+            if (isExpanded) {
+                btn.setAttribute('aria-expanded', 'false');
+                content.classList.remove('open');
+            } else {
+                btn.setAttribute('aria-expanded', 'true');
+                content.classList.add('open');
+            }
+        }
+    </script>
+
+
+
+
+</body></html>

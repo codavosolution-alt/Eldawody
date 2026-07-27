@@ -1,0 +1,201 @@
+<!DOCTYPE html><html dir="rtl" lang="ar"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Eldawody - Password Recovery</title>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Google Fonts: Alexandria -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed": "#1b1b1b",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary-fixed-variant": "#474747",
+                    "inverse-primary": "#c6c6c6",
+                    "primary-container": "#1b1b1b",
+                    "primary-fixed-dim": "#c6c6c6",
+                    "on-surface": "#1b1b1b",
+                    "on-error": "#ffffff",
+                    "surface-bright": "#f9f9f9",
+                    "inverse-on-surface": "#f1f1f1",
+                    "on-secondary-fixed-variant": "#753401",
+                    "tertiary-fixed": "#e2e2e2",
+                    "background": "#f9f9f9",
+                    "tertiary-container": "#1b1b1b",
+                    "surface-container": "#eeeeee",
+                    "on-primary-fixed": "#1b1b1b",
+                    "on-primary-container": "#848484",
+                    "surface-tint": "#5e5e5e",
+                    "surface-container-low": "#f3f3f3",
+                    "secondary": "#934b19",
+                    "error": "#ba1a1a",
+                    "primary-fixed": "#e2e2e2",
+                    "tertiary": "#000000",
+                    "inverse-surface": "#303030",
+                    "on-tertiary-container": "#848484",
+                    "outline": "#7e7576",
+                    "error-container": "#ffdad6",
+                    "secondary-fixed": "#ffdbc9",
+                    "on-error-container": "#93000a",
+                    "surface": "#f9f9f9",
+                    "on-surface-variant": "#4c4546",
+                    "on-secondary-container": "#783603",
+                    "secondary-container": "#ffa26a",
+                    "secondary-fixed-dim": "#ffb68c",
+                    "on-primary-fixed-variant": "#474747",
+                    "on-background": "#1b1b1b",
+                    "outline-variant": "#cfc4c5",
+                    "surface-variant": "#e2e2e2",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-fixed-dim": "#c6c6c6",
+                    "surface-dim": "#dadada",
+                    "on-secondary-fixed": "#321200",
+                    "on-secondary": "#ffffff",
+                    "surface-container-highest": "#e2e2e2",
+                    "surface-container-high": "#e8e8e8",
+                    "primary": "#000000",
+                    "on-primary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "gutter-desktop": "24px",
+                    "margin-mobile": "16px",
+                    "xl": "64px",
+                    "container-max": "1280px",
+                    "gutter-mobile": "16px",
+                    "xs": "4px",
+                    "margin-desktop": "auto",
+                    "lg": "48px",
+                    "base": "8px",
+                    "sm": "12px",
+                    "md": "24px"
+            },
+            "fontFamily": {
+                    "label-sm": ["Alexandria"],
+                    "body-md": ["Alexandria"],
+                    "headline-md": ["Alexandria"],
+                    "label-md": ["Alexandria"],
+                    "body-lg": ["Alexandria"],
+                    "display-lg": ["Alexandria"],
+                    "title-lg": ["Alexandria"],
+                    "headline-lg": ["Alexandria"],
+                    "headline-lg-mobile": ["Alexandria"]
+            },
+            "fontSize": {
+                    "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "display-lg": ["40px", {"lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "500"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "600"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+          font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Alexandria', sans-serif;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col justify-center py-12 sm:px-6 lg:px-8">
+<!-- Main Container -->
+<div class="sm:mx-auto sm:w-full sm:max-w-md">
+<!-- Brand / Header -->
+<div class="text-center mb-8">
+<div class="md:hidden flex justify-center mb-4"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDiWRR2d45VHSIHf3k5-QkvqYKd9LaajnZENGLgGikoxF7EanBADDikZIfWaiHTeScq0k3QWd3TtrXOjzkUMpqixSVijsI8j7VrkSyLO9oZZQb5l_2ZeBHBzozrnutiyrxceH4Ih29Xp2Ao2HTIXk3YcyIO7AvuCDoA9o2fNo1t0pGRYtEpGr_87d7YV7fehp8FAflVJWKurmBHJ0LFyPEcgpXbJVhw7MpM9Hfji5ZlYfLAGLJRofNnpxyNJK9nEEm7CtQ" alt="Eldawody Symbol" class="h-10 w-auto object-contain"></div>
+<div class="hidden md:flex justify-center mb-4"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcEMz6lUtZSfPNA9m_JNcIk5ZgS8BDqTfcbTdteKMBlOj5EChhNsQgB_aSTAqqwblUUgF9-liO9ryHiKRkMb7UZgfv-B5EUjOwryXbx5Z5GzZbyYsvE5inL_3a-5thSW3MClTfVm-Wh2xkeowXX7HYT-t1whyoYOTnx6BSez9Gfxmu6yXhEfHfgsPYFvPFDnLf-0HfUKkGeeFTrzWPHcP3TP665N94hV2jkp_JgfIa27FcL34vILGzZGtsLgHfLBSqlik" alt="Eldawody Wordmark" class="h-12 w-auto object-contain"></div>
+</div>
+<!-- Content Card -->
+<div class="bg-surface-container-lowest py-8 px-4 border border-outline-variant rounded-xl sm:px-10">
+<div class="text-center mb-6">
+<h2 class="font-headline-md text-headline-md text-primary mb-2">استعادة كلمة المرور</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">اكتب رقم الموبايل المسجّل، وهنبعتلك رمز تحقق.</p>
+</div>
+<!-- Form -->
+<form action="#" class="space-y-6" method="POST">
+<!-- Phone Input -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-2" for="phone">رقم الهاتف</label>
+<div class="mt-1 relative rounded-md">
+<div class="absolute inset-y-0 right-0 pr-3 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-on-surface-variant">phone_iphone</span>
+</div>
+<input class="focus:ring-primary focus:border-primary block w-full w-full pr-10 sm:text-sm border-outline-variant rounded-md bg-surface-container-low text-on-surface py-3 font-body-md text-body-md text-right border focus:outline-none" dir="ltr" id="phone" name="phone" placeholder="01012345678" style="text-align: right;" type="tel">
+</div>
+</div>
+<!-- Example Error State (Hidden by default for visual purposes, uncomment to test) -->
+<!--
+                <div class="rounded-md bg-error-container p-4 border border-error">
+                    <div class="flex">
+                        <div class="flex-shrink-0">
+                            <span class="material-symbols-outlined text-error" style="font-variation-settings: 'FILL' 1;">error</span>
+                        </div>
+                        <div class="mr-3">
+                            <h3 class="font-label-md text-label-md text-on-error-container">رقم الهاتف غير مسجّل. تأكد من الرقم أو أنشئ حسابًا جديدًا.</h3>
+                        </div>
+                    </div>
+                </div>
+                -->
+<!-- Success Alert Example -->
+<div class="rounded-md bg-surface-container p-4 border border-secondary border-l-4 border-l-secondary">
+<div class="flex items-center">
+<div class="flex-shrink-0 ml-3">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface font-semibold">تم إرسال رمز التحقق إلى رقمك.</p>
+</div>
+</div>
+</div>
+<!-- Submit Button -->
+<div>
+<button class="w-full flex justify-center py-3 px-4 border border-transparent rounded-md shadow-sm font-label-md text-label-md text-on-primary bg-primary hover:bg-surface-tint focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary transition-colors" type="submit">
+                        إرسال رمز التحقق
+                    </button>
+</div>
+<!-- Information Message -->
+<div class="flex items-start mt-4">
+<span class="material-symbols-outlined text-on-surface-variant ml-2 mt-0.5" style="font-size: 18px;">info</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant">رمز التحقق صالح لفترة محدودة، وما تشاركوش مع أي حد.</p>
+</div>
+<!-- Back to login link -->
+<div class="mt-6 text-center">
+<a class="font-label-md text-label-md text-secondary hover:text-on-secondary-fixed-variant transition-colors flex items-center justify-center gap-2" href="#">
+<span class="material-symbols-outlined" style="font-size: 20px;">arrow_forward</span>
+                        العودة لتسجيل الدخول
+                    </a>
+</div>
+</form>
+</div>
+</div>
+
+
+</body></html>

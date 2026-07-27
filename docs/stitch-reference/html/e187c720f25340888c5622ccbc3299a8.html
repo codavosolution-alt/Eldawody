@@ -1,0 +1,236 @@
+<!DOCTYPE html><html dir="rtl" lang="ar"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>أنشئ حسابك - Eldawody</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#1b1b1b",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "inverse-primary": "#c6c6c6",
+                        "primary-container": "#1b1b1b",
+                        "primary-fixed-dim": "#c6c6c6",
+                        "on-surface": "#1b1b1b",
+                        "on-error": "#ffffff",
+                        "surface-bright": "#f9f9f9",
+                        "inverse-on-surface": "#f1f1f1",
+                        "on-secondary-fixed-variant": "#753401",
+                        "tertiary-fixed": "#e2e2e2",
+                        "background": "#f9f9f9",
+                        "tertiary-container": "#1b1b1b",
+                        "surface-container": "#eeeeee",
+                        "on-primary-fixed": "#1b1b1b",
+                        "on-primary-container": "#848484",
+                        "surface-tint": "#5e5e5e",
+                        "surface-container-low": "#f3f3f3",
+                        "secondary": "#934b19",
+                        "error": "#ba1a1a",
+                        "primary-fixed": "#e2e2e2",
+                        "tertiary": "#000000",
+                        "inverse-surface": "#303030",
+                        "on-tertiary-container": "#848484",
+                        "outline": "#7e7576",
+                        "error-container": "#ffdad6",
+                        "secondary-fixed": "#ffdbc9",
+                        "on-error-container": "#93000a",
+                        "surface": "#f9f9f9",
+                        "on-surface-variant": "#4c4546",
+                        "on-secondary-container": "#783603",
+                        "secondary-container": "#ffa26a",
+                        "secondary-fixed-dim": "#ffb68c",
+                        "on-primary-fixed-variant": "#474747",
+                        "on-background": "#1b1b1b",
+                        "outline-variant": "#cfc4c5",
+                        "surface-variant": "#e2e2e2",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed-dim": "#c6c6c6",
+                        "surface-dim": "#dadada",
+                        "on-secondary-fixed": "#321200",
+                        "on-secondary": "#ffffff",
+                        "surface-container-highest": "#e2e2e2",
+                        "surface-container-high": "#e8e8e8",
+                        "primary": "#000000",
+                        "on-primary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "gutter-desktop": "24px",
+                        "margin-mobile": "16px",
+                        "xl": "64px",
+                        "container-max": "1280px",
+                        "gutter-mobile": "16px",
+                        "xs": "4px",
+                        "margin-desktop": "auto",
+                        "lg": "48px",
+                        "base": "8px",
+                        "sm": "12px",
+                        "md": "24px"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Alexandria"],
+                        "body-md": ["Alexandria"],
+                        "headline-md": ["Alexandria"],
+                        "label-md": ["Alexandria"],
+                        "body-lg": ["Alexandria"],
+                        "display-lg": ["Alexandria"],
+                        "title-lg": ["Alexandria"],
+                        "headline-lg": ["Alexandria"],
+                        "headline-lg-mobile": ["Alexandria"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "display-lg": ["40px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "500" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Alexandria', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col">
+<!-- Navbar Suppressed per instructions for Transactional screen -->
+<!-- Main Content Canvas -->
+<main class="flex-grow flex items-center justify-center p-margin-mobile md:p-lg">
+<div class="w-full max-w-md bg-surface-container-lowest border border-surface-container-high rounded-xl p-md md:p-lg">
+<div class="text-center mb-lg">
+<div class="flex justify-center mb-sm"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBryUz_SmXmCXCgG4yqg8lG0Qfsle75U_RBcRNyQx2SUnLSlsbkDSiBsGu7UPe7FEtfEHKQuYg0V1xq4uQ-IIYaJ422W8mAdSugA7EMFq-h3ZqO1YDM8RjAG4A8U48Q7C-wdq57iWlqNj1XwFN8ZHPlcsfSrQfJ-8d8CQlPPQNx1vZZO4AUH-U4yjOTezZfQ79JfAk5yUYdEBUn0Mj1_jTATB2GitjQHqHlHKelu7TwUUehq1NCCM1cuQWuVMckXMf2Jx0" alt="Eldawody" class="h-10 w-auto object-contain"></div><h1 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-sm">
+                    أنشئ حسابك
+                </h1>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                    احفظ مقاسك وعناوينك وتابع كل طلباتك بسهولة.
+                </p>
+</div>
+<form class="space-y-md">
+<!-- Full Name -->
+<div class="space-y-base">
+<label class="block font-label-md text-label-md text-primary">الاسم بالكامل</label>
+<div class="relative">
+<input class="w-full bg-surface-bright border border-error rounded focus:ring-0 focus:border-primary px-sm py-sm font-body-md text-body-md text-on-surface placeholder-outline-variant outline-none transition-colors" type="text" value="أحمد">
+<span class="absolute left-sm top-1/2 -translate-y-1/2 material-symbols-outlined text-error" data-icon="error">error</span>
+</div>
+<p class="font-label-sm text-label-sm text-error">اكتب الاسم بالكامل</p>
+</div>
+<!-- Phone Number -->
+<div class="space-y-base">
+<label class="block font-label-md text-label-md text-primary">رقم الهاتف</label>
+<div class="relative">
+<input class="w-full text-right bg-surface-bright border border-error rounded focus:ring-0 focus:border-primary px-sm py-sm font-body-md text-body-md text-on-surface placeholder-outline-variant outline-none transition-colors" dir="ltr" type="tel" value="01001234567">
+<span class="absolute left-sm top-1/2 -translate-y-1/2 material-symbols-outlined text-error" data-icon="error">error</span>
+</div>
+<p class="font-label-sm text-label-sm text-error">رقم الهاتف مستخدم بالفعل</p>
+</div>
+<!-- Email (Optional) -->
+<div class="space-y-base">
+<label class="block font-label-md text-label-md text-primary flex justify-between">
+<span class="">البريد الإلكتروني</span>
+<span class="text-on-surface-variant font-normal">اختياري</span>
+</label>
+<input class="w-full text-right bg-surface-bright border border-outline-variant rounded focus:ring-0 focus:border-primary px-sm py-sm font-body-md text-body-md text-on-surface placeholder-outline-variant outline-none transition-colors" dir="ltr" placeholder="example@email.com" type="email">
+</div>
+<!-- Password -->
+<div class="space-y-base">
+<label class="block font-label-md text-label-md text-primary">كلمة المرور</label>
+<div class="relative">
+<input class="w-full text-right bg-surface-bright border border-outline-variant rounded focus:ring-0 focus:border-primary px-sm py-sm font-body-md text-body-md text-on-surface placeholder-outline-variant outline-none transition-colors" dir="ltr" type="password" value="Pass123">
+<button class="absolute left-sm top-1/2 -translate-y-1/2 text-on-surface-variant hover:text-primary transition-colors" type="button">
+<span class="material-symbols-outlined" data-icon="visibility">visibility</span>
+</button>
+</div>
+<!-- Password Strength -->
+<div class="mt-xs">
+<div class="flex gap-1 mb-1">
+<div class="h-1 flex-1 bg-secondary rounded-full"></div>
+<div class="h-1 flex-1 bg-secondary rounded-full"></div>
+<div class="h-1 flex-1 bg-surface-container-highest rounded-full"></div>
+<div class="h-1 flex-1 bg-surface-container-highest rounded-full"></div>
+</div>
+<div class="flex justify-between items-center font-label-sm text-label-sm">
+<span class="text-secondary">متوسطة</span>
+<span class="text-on-surface-variant">8 أحرف على الأقل، حرف ورقم على الأقل.</span>
+</div>
+</div>
+</div>
+<!-- Confirm Password -->
+<div class="space-y-base">
+<label class="block font-label-md text-label-md text-primary">تأكيد كلمة المرور</label>
+<div class="relative">
+<input class="w-full text-right bg-surface-bright border border-outline-variant rounded focus:ring-0 focus:border-primary px-sm py-sm font-body-md text-body-md text-on-surface placeholder-outline-variant outline-none transition-colors" dir="ltr" type="password">
+<button class="absolute left-sm top-1/2 -translate-y-1/2 text-on-surface-variant hover:text-primary transition-colors" type="button">
+<span class="material-symbols-outlined" data-icon="visibility_off">visibility_off</span>
+</button>
+</div>
+</div>
+<!-- Checkboxes -->
+<div class="space-y-sm pt-sm">
+<label class="flex items-start gap-sm cursor-pointer group">
+<div class="relative flex items-center mt-1">
+<input class="peer sr-only" type="checkbox">
+<div class="w-5 h-5 border border-outline rounded bg-surface-bright peer-checked:bg-primary peer-checked:border-primary transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined text-[16px] text-on-primary opacity-0 peer-checked:opacity-100" data-icon="check">check</span>
+</div>
+</div>
+<span class="font-body-md text-body-md text-on-surface select-none group-hover:text-primary transition-colors">
+                            أوافق على سياسة الخصوصية والشروط والأحكام
+                        </span>
+</label>
+<label class="flex items-start gap-sm cursor-pointer group">
+<div class="relative flex items-center mt-1">
+<input checked="" class="peer sr-only" type="checkbox">
+<div class="w-5 h-5 border border-outline rounded bg-surface-bright peer-checked:bg-primary peer-checked:border-primary transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined text-[16px] text-on-primary opacity-0 peer-checked:opacity-100" data-icon="check">check</span>
+</div>
+</div>
+<span class="font-body-md text-body-md text-on-surface select-none group-hover:text-primary transition-colors">
+                            أرغب في استلام العروض والإشعارات
+                        </span>
+</label>
+</div>
+<!-- Submit Button -->
+<div class="pt-md">
+<button class="w-full bg-primary text-on-primary font-label-md text-label-md h-[48px] rounded flex items-center justify-center hover:bg-inverse-surface transition-colors" type="button">
+                        إنشاء الحساب
+                    </button>
+</div>
+</form>
+<div class="mt-lg text-center border-t border-surface-container pt-md">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors flex items-center justify-center gap-xs" href="#">
+                    عندك حساب بالفعل؟ <span class="font-label-md text-label-md text-primary underline decoration-primary/30 underline-offset-4">سجّل الدخول</span>
+</a>
+</div>
+</div>
+</main>
+<!-- BottomNavBar Suppressed per instructions for Transactional screen -->
+<!-- Footer Suppressed per instructions for Transactional screen -->
+
+
+
+
+</body></html>

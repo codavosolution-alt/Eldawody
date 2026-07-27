@@ -1,0 +1,255 @@
+<!DOCTYPE html><html dir="rtl" lang="ar"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>08D — Size Finder — Measurement — Desktop Light</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed-dim": "#c6c6c6",
+                        "surface-variant": "#e2e2e2",
+                        "surface-container": "#eeeeee",
+                        "primary": "#000000",
+                        "secondary-container": "#ffa26a",
+                        "error": "#ba1a1a",
+                        "outline": "#7e7576",
+                        "surface-container-low": "#f3f3f3",
+                        "tertiary-fixed-dim": "#c6c6c6",
+                        "on-tertiary-container": "#848484",
+                        "on-primary-container": "#848484",
+                        "secondary-fixed-dim": "#ffb68c",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "error-container": "#ffdad6",
+                        "on-secondary-fixed-variant": "#753401",
+                        "on-primary": "#ffffff",
+                        "surface-dim": "#dadada",
+                        "on-secondary-fixed": "#321200",
+                        "surface-container-high": "#e8e8e8",
+                        "surface-tint": "#5e5e5e",
+                        "on-surface-variant": "#4c4546",
+                        "inverse-surface": "#303030",
+                        "inverse-on-surface": "#f1f1f1",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-highest": "#e2e2e2",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed": "#e2e2e2",
+                        "on-background": "#1b1b1b",
+                        "inverse-primary": "#c6c6c6",
+                        "primary-fixed": "#e2e2e2",
+                        "tertiary-container": "#1b1b1b",
+                        "secondary-fixed": "#ffdbc9",
+                        "tertiary": "#000000",
+                        "secondary": "#934b19",
+                        "primary-container": "#1b1b1b",
+                        "background": "#f9f9f9",
+                        "outline-variant": "#cfc4c5",
+                        "on-tertiary-fixed": "#1b1b1b",
+                        "on-surface": "#1b1b1b",
+                        "on-primary-fixed-variant": "#474747",
+                        "on-error-container": "#93000a",
+                        "on-secondary-container": "#783603",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed": "#1b1b1b",
+                        "surface-bright": "#f9f9f9",
+                        "on-secondary": "#ffffff",
+                        "surface": "#f9f9f9"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "xl": "64px",
+                        "gutter-desktop": "24px",
+                        "lg": "48px",
+                        "md": "24px",
+                        "margin-desktop": "auto",
+                        "sm": "12px",
+                        "xs": "4px",
+                        "margin-mobile": "16px",
+                        "base": "8px",
+                        "gutter-mobile": "16px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "title-lg": ["Alexandria"],
+                        "label-sm": ["Alexandria"],
+                        "headline-lg-mobile": ["Alexandria"],
+                        "headline-md": ["Alexandria"],
+                        "display-lg": ["Alexandria"],
+                        "body-md": ["Alexandria"],
+                        "body-lg": ["Alexandria"],
+                        "label-md": ["Alexandria"],
+                        "headline-lg": ["Alexandria"]
+                    },
+                    "fontSize": {
+                        "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "500" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "display-lg": ["40px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Alexandria', sans-serif; }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased min-h-screen flex flex-col">
+<!-- Header (Suppressed due to linear/task-focused flow - size finder) -->
+<header class="w-full bg-surface border-b border-outline-variant py-md px-margin-desktop h-xl flex items-center justify-center">
+<a class="font-display-lg text-display-lg font-bold text-primary" href="#">Eldawody</a>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow flex items-center justify-center py-xl px-margin-desktop max-w-container-max mx-auto w-full">
+<div class="bg-surface-container-lowest rounded-xl shadow-sm border border-outline-variant overflow-hidden flex flex-col md:flex-row w-full max-w-5xl">
+<!-- Left Column: Illustration/Instructions -->
+<div class="md:w-1/2 bg-surface-container flex flex-col p-lg border-b md:border-b-0 md:border-l border-outline-variant relative">
+<div class="mb-lg">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-sm">كيفية قياس قدمك</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">للحصول على أدق مقاس، اتبع هذه الخطوات البسيطة.</p>
+</div>
+<div class="flex-grow flex items-center justify-center mb-lg relative">
+<!-- Illustration Placeholder -->
+<img class="w-full max-w-sm h-auto object-contain rounded-lg" data-alt="A clean, minimalist illustration of a bare human foot resting flat on a white piece of paper. The foot is viewed from above, with clear, precise black contour lines defining its shape. A ruler is positioned vertically alongside the foot to indicate measurement. The style is modern corporate, using a light off-white background (#f9f9f9) with subtle tan (#D2B48C) and dark gray (#4c4546) accents to highlight the heel and longest toe points. The overall aesthetic is instructional, precise, and masculine, suitable for a premium leather footwear brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSVLcYIi-LX4bmyyy11fL0DQOvLBMDqbwNki2g2FdBMZrp7kzDGzrERn9MJV_tuRjfJ8jCBpprQBamJuroQvepRgPeM-E3hHlaN9XOgIunx38acB3KUEbKGOKZOXS4bEonxMTMkbBDQTjb7iXoUWZ79XTaY8KLOcwSyobSp0mkqtjJlXpD84BExX91TufwToeI1i8UyngcloQxen4Mk-1i0HHFC55ermIjbphLZHYW4PyJQhpgip1UHQ">
+</div>
+<div class="space-y-md">
+<div class="flex items-start gap-md">
+<div class="flex-shrink-0 w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-label-md text-label-md font-bold">1</div>
+<div>
+<h4 class="font-label-md text-label-md text-primary">ضع قدمك على ورقة</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mt-xs">قف بشكل مستقيم وضع قدمك مسطحة على ورقة بيضاء.</p>
+</div>
+</div>
+<div class="flex items-start gap-md">
+<div class="flex-shrink-0 w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-label-md text-label-md font-bold">2</div>
+<div>
+<h4 class="font-label-md text-label-md text-primary">تحديد الأطراف</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mt-xs">استخدم قلماً لتحديد نهاية أطول إصبع ونهاية الكعب.</p>
+</div>
+</div>
+<div class="flex items-start gap-md">
+<div class="flex-shrink-0 w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-label-md text-label-md font-bold">3</div>
+<div>
+<h4 class="font-label-md text-label-md text-primary">قياس المسافة</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mt-xs">قس المسافة بين النقطتين بالسنتيمتر.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Form -->
+<div class="md:w-1/2 p-lg flex flex-col justify-between">
+<div>
+<!-- Progress Bar -->
+<div class="flex items-center gap-sm mb-lg">
+<div class="h-2 flex-1 bg-primary rounded-full"></div>
+<div class="h-2 flex-1 bg-primary rounded-full"></div>
+<div class="h-2 flex-1 bg-surface-variant rounded-full"></div>
+<span class="font-label-sm text-label-sm text-on-surface-variant mr-md">الخطوة 2 من 3</span>
+</div>
+<h1 class="font-headline-md text-headline-md text-primary mb-lg">أدخل قياساتك</h1>
+<div class="space-y-lg">
+<!-- Foot Length Input -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface-variant mb-sm" for="foot-length">طول القدم (سم)</label>
+<div class="relative">
+<input class="w-full bg-surface-container-low border border-outline-variant rounded-lg px-md py-sm font-body-lg text-body-lg text-primary focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors" id="foot-length" placeholder="مثال: 27.5" step="0.5" type="number" value="26.5">
+<span class="absolute left-md top-1/2 -translate-y-1/2 font-label-md text-label-md text-on-surface-variant">سم</span>
+</div>
+</div>
+<!-- Width Selection -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface-variant mb-sm">عرض القدم</label>
+<div class="grid grid-cols-3 gap-md">
+<label class="cursor-pointer">
+<input class="peer sr-only" name="foot-width" type="radio" value="narrow">
+<div class="text-center py-sm px-md rounded-lg border border-outline-variant bg-surface-container-low peer-checked:bg-primary peer-checked:text-on-primary peer-checked:border-primary transition-colors font-label-md text-label-md">نحيفة</div>
+</label>
+<label class="cursor-pointer">
+<input checked="" class="peer sr-only" name="foot-width" type="radio" value="regular">
+<div class="text-center py-sm px-md rounded-lg border border-outline-variant bg-surface-container-low peer-checked:bg-primary peer-checked:text-on-primary peer-checked:border-primary transition-colors font-label-md text-label-md">عادية</div>
+</label>
+<label class="cursor-pointer">
+<input class="peer sr-only" name="foot-width" type="radio" value="wide">
+<div class="text-center py-sm px-md rounded-lg border border-outline-variant bg-surface-container-low peer-checked:bg-primary peer-checked:text-on-primary peer-checked:border-primary transition-colors font-label-md text-label-md">عريضة</div>
+</label>
+</div>
+</div>
+<!-- Usual Size -->
+<div>
+<label class="block font-label-md text-label-md text-on-surface-variant mb-sm" for="usual-size">مقاسك المعتاد (اختياري)</label>
+<div class="relative">
+<select class="w-full bg-surface-container-low border border-outline-variant rounded-lg px-md py-sm font-body-lg text-body-lg text-primary focus:border-primary focus:ring-1 focus:ring-primary outline-none appearance-none transition-colors cursor-pointer" id="usual-size">
+<option value="40">40</option>
+<option value="41">41</option>
+<option selected="" value="42">42</option>
+<option value="43">43</option>
+<option value="44">44</option>
+<option value="45">45</option>
+</select>
+<span class="material-symbols-outlined absolute left-md top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none">expand_more</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Actions -->
+<div class="mt-xl flex justify-between items-center border-t border-outline-variant pt-lg">
+<button class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors flex items-center gap-xs">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 0;">arrow_forward</span>
+                        رجوع
+                    </button>
+<button class="bg-primary text-on-primary px-xl py-sm rounded-lg font-label-md text-label-md hover:bg-inverse-surface transition-colors">
+                        التالي
+                    </button>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full bg-surface-container-lowest py-lg px-margin-desktop max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-4 gap-lg border-t border-outline-variant">
+<div>
+<div class="font-headline-lg text-headline-lg font-bold text-primary mb-md">Eldawody</div>
+<p class="font-body-md text-body-md text-on-surface-variant">© 2024 Eldawody Egyptian Leather. All rights reserved.</p>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-primary font-bold mb-md">تسوق</h4>
+<ul class="space-y-sm">
+<li class=""><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors opacity-80 hover:opacity-100" href="#">Classic</a></li>
+<li class=""><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors opacity-80 hover:opacity-100" href="#">Genuine Leather</a></li>
+<li class=""><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors opacity-80 hover:opacity-100" href="#">Loafers</a></li>
+<li class=""><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors opacity-80 hover:opacity-100" href="#">Casual</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-primary font-bold mb-md">الفروع</h4>
+<ul class="space-y-sm">
+<li class=""><span class="font-body-md text-body-md text-on-surface-variant opacity-80">Branch: شارع المركز</span></li>
+<li class=""><span class="font-body-md text-body-md text-on-surface-variant opacity-80">Branch: شارع الشهيد المغربي</span></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-primary font-bold mb-md">تواصل معنا</h4>
+<div class="flex gap-md">
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">mail</span></a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">call</span></a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">location_on</span></a>
+</div>
+</div>
+</footer>
+
+
+</body></html>
