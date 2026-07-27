@@ -444,6 +444,16 @@
     });
   }
 
+  function initHeroChatClearance() {
+    const mediaQuery = window.matchMedia("(max-width: 767px)");
+    const sync = () => {
+      document.body.classList.toggle("home-hero-chat-clearance", mediaQuery.matches && window.scrollY < 140);
+    };
+    sync();
+    window.addEventListener("scroll", sync, { passive: true });
+    mediaQuery.addEventListener?.("change", sync);
+  }
+
   root.addEventListener("click", (event) => {
     const occasion = event.target.closest("[data-occasion]");
     if (occasion) selectOccasion(occasion);
@@ -492,6 +502,7 @@
   initReveal();
   initAnnouncement();
   initHero();
+  initHeroChatClearance();
   initMegaMenu();
   initSpotlight();
   initScrollable(root.querySelector("[data-home-runway]"), root.querySelector("[data-runway-prev]"), root.querySelector("[data-runway-next]"), root.querySelector("[data-runway-progress]"), { auto: true, interval: 4200, interactionPause: 7000 });

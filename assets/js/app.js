@@ -5,10 +5,41 @@
   const active = document.body.dataset.active || page;
   const main = document.querySelector("#app-main");
   const isSplash = page === "splash";
+  let arrivingFromSplash = false;
+
+  if (page === "home") {
+    const splashArrivalParam = new URLSearchParams(location.search).get("arrival") === "splash";
+    try {
+      arrivingFromSplash = splashArrivalParam || sessionStorage.getItem("eldawody-splash-arrival") === "1";
+      sessionStorage.removeItem("eldawody-splash-arrival");
+    } catch {
+      arrivingFromSplash = splashArrivalParam;
+    }
+    if (splashArrivalParam) history.replaceState(history.state, "", `${location.pathname}${location.hash}`);
+    if (arrivingFromSplash) document.documentElement.classList.add("splash-home-enter");
+  }
 
   if (!isSplash) E.mountShell(active);
   const renderer = window.PageRenderers?.[page];
   if (main && renderer) main.innerHTML = renderer();
+  if (arrivingFromSplash) {
+    document.body.insertAdjacentHTML("afterbegin", `<div class="home-entry-curtain" aria-hidden="true">
+      <span class="home-entry-curtain__brand"><img src="${E.asset(D.images.symbol)}" alt=""><b lang="en" dir="ltr">Eldawody</b></span>
+    </div>`);
+    const entryCurtain = document.querySelector(".home-entry-curtain");
+    document.querySelector(".skip-link")?.insertAdjacentElement("afterend", entryCurtain);
+    const entryStage = document.createElement("div");
+    entryStage.className = "home-entry-circle-stage";
+    [document.querySelector("#site-shell"), main, document.querySelector("#after-main")].forEach((node) => {
+      if (node) entryStage.append(node);
+    });
+    entryCurtain?.insertAdjacentElement("afterend", entryStage);
+    window.setTimeout(() => {
+      while (entryStage.firstChild) entryStage.parentNode?.insertBefore(entryStage.firstChild, entryStage);
+      entryStage.remove();
+      entryCurtain?.remove();
+    }, 1320);
+  }
   if (page === "product") document.body.classList.add("has-sticky-buy");
   if (main && !renderer) {
     main.innerHTML = `<section class="section"><div class="container status-state"><span class="status-state__icon">404</span><h1>الصفحة غير موجودة</h1><p class="muted">لم نتمكن من العثور على الصفحة المطلوبة.</p><a class="button" href="${E.url("pages/home.html")}">العودة للرئيسية</a></div></section>`;
@@ -64,11 +95,33 @@
     if (states[systemState]) main.innerHTML = states[systemState];
   }
 
+  let splashExitTimer = null;
+  let splashCounterTimer = null;
   const splashTimer = page === "splash" ? window.setTimeout(() => {
-    if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      window.location.href = E.url("pages/home.html");
+    try {
+      sessionStorage.setItem("eldawody-splash-arrival", "1");
+    } catch {
+      // The visual transition still works through the View Transitions API.
     }
-  }, 1900) : null;
+    window.location.href = E.url("pages/home.html?arrival=splash");
+  }, 2000) : null;
+
+  if (page === "splash") {
+    let remainingSeconds = 2;
+    splashCounterTimer = window.setInterval(() => {
+      remainingSeconds = Math.max(1, remainingSeconds - 1);
+      const counter = document.querySelector(".splash__counter");
+      if (counter) counter.textContent = String(remainingSeconds).padStart(2, "0");
+      if (remainingSeconds === 1) window.clearInterval(splashCounterTimer);
+    }, 1000);
+    splashExitTimer = window.setTimeout(() => {
+      document.querySelector(".splash")?.classList.add("is-exiting");
+    }, 1700);
+  }
+
+  if (arrivingFromSplash) {
+    window.setTimeout(() => document.documentElement.classList.remove("splash-home-enter"), 1420);
+  }
 
   function updateCounts() {
     const count = E.getCart().reduce((sum, item) => sum + Number(item.quantity || 1), 0);
@@ -844,5 +897,7 @@
   updateCounts();
   window.addEventListener("beforeunload", () => {
     if (splashTimer) window.clearTimeout(splashTimer);
+    if (splashExitTimer) window.clearTimeout(splashExitTimer);
+    if (splashCounterTimer) window.clearInterval(splashCounterTimer);
   });
 })();

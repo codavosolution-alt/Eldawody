@@ -18,12 +18,21 @@
   R.splash = function () {
     document.body.classList.remove("has-bottom-nav");
     return `<section class="splash" aria-label="شاشة البداية">
+      <div class="splash__ambient splash__ambient--one" aria-hidden="true"></div>
+      <div class="splash__ambient splash__ambient--two" aria-hidden="true"></div>
       <div class="splash__content">
         <h1 class="visually-hidden">Eldawody</h1>
-        <img class="splash__logo" src="${E.asset(D.images.wordmark)}" alt="Eldawody">
-        <div class="loading-dots" aria-label="جارٍ التحميل"><span></span><span></span><span></span></div>
-        <a class="button button--secondary" href="${E.url("pages/home.html")}">الدخول إلى المتجر</a>
+        <div class="splash__brand" aria-hidden="true">
+          <span class="splash__symbol-wrap"><img class="splash__symbol" src="${E.asset(D.images.symbol)}" alt=""></span>
+          <span class="splash__wordmark" lang="en" dir="ltr">Eldawody</span>
+        </div>
+        <div class="splash__loader" role="status" aria-live="polite">
+          <span class="splash__loading-copy">جاري تجهيز تجربتك</span>
+          <span class="splash__progress" aria-hidden="true"><i></i></span>
+          <span class="splash__counter" aria-hidden="true">02</span>
+        </div>
       </div>
+      <span class="splash__signature" lang="en" dir="ltr">MEN'S FOOTWEAR · EST. 1976</span>
     </section>`;
   };
 
